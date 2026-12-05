@@ -251,8 +251,15 @@ work around an unavailable operation.
   Keep shared canon decisions production-scoped and unit selections local.
 - Apply the selected execution profile's native-draft rules in every review
   mode. Where required, use both explicit 480p resolution and native `draft: true`;
-  plain 480p is not native Draft mode. Record draft task IDs through
-  `.agents/scripts/draft_ledger.py` and promote only selected eligible drafts.
+  plain 480p is not native Draft mode. Persist every returned provider ID through
+  `operation_store`; future registered native drafts are captured automatically
+  in `drafts.json` on acknowledgment or terminal response, including failure.
+  Retain failed, rejected, superseded and expired attempts. IDs are immutable;
+  retries use new operations and versioned assets. Existing history is not
+  backfilled. Use `.agents/scripts/draft_ledger.py` for take/approval/final links
+  and explicit recovery if ledger capture fails; the registry is already saved,
+  so never resubmit to repair the ledger. Promote only selected eligible drafts
+  within the provider's seven-day window, following the draft contract.
 - Register prepared operations through
   `.agents/scripts/prepare_request.py --register` before submission and record
   provider task IDs promptly. Unknown acceptance is a recovery state, not a
