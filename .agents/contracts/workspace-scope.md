@@ -2,7 +2,7 @@
 
 ## Installed Capabilities
 
-This repository contains exactly the 39 skills listed in the
+This repository contains exactly the 40 skills listed in the
 [catalog](../catalog/skills.json) and [README](../../README.md). It supports
 independent prompt writing, story development, boards, motion-design domains,
 deterministic graphics, subtitles, review and registered production.
@@ -20,6 +20,12 @@ motion, design, Studio and selectively retained audio helpers now live inside
 `hyperframes`. This consolidation does not install `media-use` or change
 the retained renderer 0.8.141, production owner, workflow values or privacy
 controls. See the [runtime boundary](hyperframes-runtime.md).
+
+`lemo-opuscar` adds an unchanged upstream bootstrap skill for explicitly
+selected code-rendered films and reusable visual styles. Its external runtime,
+style library and dependencies are not bundled or installed. Follow its
+[workspace boundary](lemo-opuscar.md); existing production owners and renderer
+choices remain intact.
 
 `narrated-animated-short` and `illustrated-story-short` are opt-in creative
 planners that hand authorized production to `film-production`, not new runtime

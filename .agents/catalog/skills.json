@@ -100,6 +100,15 @@
       "upstream_hash": null,
       "overlay_notes": null
     },
+    "lemo-opuscar": {
+      "kind": "vendored",
+      "description": "Direct and produce a short film made entirely in code, in one of the styles of the Lemo-Opuscar library (e.g. Impasto Oil Painting \u6cb9\u753b\u539a\u6d82, Watercolor Brush \u6c34\u5f69\u7b14\u5237, Ukiyo-e \u6d6e\u4e16\u7ed8, Satellite Briefing \u536b\u661f\u7b80\u62a5, Exploded Teardown \u4ea7\u54c1\u62c6\u89e3). Use when the user asks for a video, film, short, promo, explainer or animation (\u89c6\u9891\u3001\u77ed\u7247\u3001\u52a8\u753b\u3001\u5ba3\u4f20\u7247) in a named style, including explainers built from real material such as satellite imagery, laser scans, CAD files or archive scans (\u6570\u636e\u89e3\u8bf4\u3001\u79d1\u666e\u3001\u4ea7\u54c1\u62c6\u89e3), and new films cut from real archive footage and documents (\u526a\u8f91\u7eaa\u5b9e, e.g. \u7528\u6863\u6848\u5f71\u50cf\u526a\u4e00\u652f\u65b0\u95fb\u7247); when they want a film about their own topic and haven't chosen a style (help them choose); when they want to change a style into their own, make their own style from a blank page, or use a style they saved (\u6539\u98ce\u683c\u3001\u4ece\u7a7a\u767d\u5f00\u59cb\u3001\u6211\u7684\u98ce\u683c); when they start the skill without saying what they want; or when they ask which film styles there are. Not for plain editing, trimming or converting the user's existing video files.",
+      "readme_summary": "Opt-in code-rendered films and reusable library styles; unchanged upstream bootstrap, with separately authorized runtime setup.",
+      "dependencies": [],
+      "source_revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+      "upstream_hash": "17c2f1c2a337becf28ec1e23eec46b42a6f0ffa2691b40d8b97b35d043b79f65",
+      "overlay_notes": "Unchanged two-file bundle from lemomo-ai/lemo-opuscar. Destination-only opt-in routing and execution boundaries live in contracts/lemo-opuscar.md; upstream docs do not override workspace policy. External runtime follows main and is not installed or pinned by this import. Applicable licenses are preserved in support/lemo-opuscar."
+    },
     "narrated-animated-short": {
       "kind": "orchestrator",
       "description": "Orchestrate original narration-first animated shorts across visual styles. Use when a premise, script, or recorded voiceover drives animated images, camera moves, and timed reveals with Seedream, Seedance, and Seed TTS 3. Hand authorized production to film-production for HyperFrames Studio delivery.",

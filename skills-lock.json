@@ -68,6 +68,14 @@
       "skillPath": ".agents/skills/illustrated-story-short/SKILL.md",
       "computedHash": "40bffdba0736fb20f5ad5a2f1724a680dd395da69286491f9bbd6e482a1a3137"
     },
+    "lemo-opuscar": {
+      "source": "lemomo-ai/lemo-opuscar",
+      "sourceType": "github",
+      "skillPath": "plugin/skills/lemo-opuscar/SKILL.md",
+      "computedHash": "17c2f1c2a337becf28ec1e23eec46b42a6f0ffa2691b40d8b97b35d043b79f65",
+      "sourceRevision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+      "sourceNotes": "Complete upstream skill bundle installed unchanged; destination contract is separate. This pins the skill only, not the external runtime downloaded from main."
+    },
     "narrated-animated-short": {
       "source": "./local",
       "sourceType": "local",

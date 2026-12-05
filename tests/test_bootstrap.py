@@ -22,6 +22,7 @@ SKILLS = (
     "hyperframes-cli",
     "hyperframes-registry",
     "illustrated-story-short",
+    "lemo-opuscar",
     "narrated-animated-short",
     "prompt-review",
     "ricksclips-video",
@@ -58,7 +59,7 @@ class AnimationBootstrapTests(unittest.TestCase):
         installed = {
             path.parent.name for path in (ROOT / ".agents/skills").glob("*/SKILL.md")
         }
-        self.assertEqual(len(SKILLS), 39)
+        self.assertEqual(len(SKILLS), 40)
         self.assertEqual(installed, set(SKILLS))
 
     def test_catalog_and_lock_match_the_selected_skills(self):

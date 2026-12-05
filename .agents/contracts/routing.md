@@ -8,6 +8,7 @@ Choose the narrowest installed capability for the requested result.
 
 | Intent | Installed capability |
 | --- | --- |
+| Explicit Lemo-Opuscar film, selected library style or existing project | `lemo-opuscar`; opt-in code-rendered filmmaking, subject to the [workspace boundary](lemo-opuscar.md) |
 | Explicit RicksClips-style procedural toon short or existing kit project | `ricksclips-video`; opt-in Three.js/Remotion workflow, not an implicit HyperFrames conversion |
 | Seed3D image-to-3D asset, task check or API setup | `seed3d`; preserve its model pin, explicit curl integration and generation authorization |
 | Original narrated editorial-illustration or Zelva-inspired short | `illustrated-story-short`; opt-in creative planning, then `film-production` once if production is authorized |
@@ -62,6 +63,12 @@ for repository branding. `hyperframes` routes production to that owner and
 keeps standalone operations scoped to its consolidated composition references.
 Keep one canonical brief; do not start a second intake or overwrite manual
 work on resume.
+
+Lemo-Opuscar is a separate opt-in renderer, not a replacement production
+owner or an automatic route for generic video requests. Read its
+[workspace boundary](lemo-opuscar.md) before upstream instructions. Installing
+the skill does not authorize runtime downloads, managed-clone resets, provider
+calls or audio processing, and does not add a runtime workflow value.
 
 `seedance-character-sheet` writes prompts from selected character designs,
 without generation, frame extraction, uploads or asset registration. Static

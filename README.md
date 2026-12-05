@@ -1,8 +1,8 @@
 # Seed Animation Studio
 
-A curated library of **39 reusable agent skills** for production, prompting,
+A curated library of **40 reusable agent skills** for production, prompting,
 assets, composition and review, from pinned Cinema revisions and an explicitly
-recorded local RicksClips snapshot.
+recorded local RicksClips snapshot, with pinned upstream skill imports.
 The repository serves animation use cases; the skills retain their existing
 names and reusable contracts. Medium, style and delivery come from the brief.
 
@@ -63,6 +63,7 @@ to write prompts or run offline metadata checks.
 
 | Skill | Purpose |
 | --- | --- |
+| **lemo-opuscar** | Opt-in code-rendered films and reusable library styles; unchanged upstream bootstrap, with separately authorized runtime setup. |
 | **ricksclips-video** | Opt-in Three.js and Remotion toon-short kit with procedural characters, sets, camera and geometry checks, plus local audio mixing and encoded-video QA. |
 | **narrated-animated-short** | Plan narration-first animated shorts across visual styles with measured cues, Seedream art, Seedance motion, and playback checks for style, camera and physics. |
 | **illustrated-story-short** | Plan original shorts with Seedream character and location art, measured Seed TTS 3 narration and Seedance camera movement. |
@@ -140,7 +141,7 @@ installed, and native audio needs no automatic finishing.
 ```text
 .agents/
   AGENTS.md
-  skills/       Canonical 39 discoverable bundles
+  skills/       Canonical 40 discoverable bundles
   contracts/    Scope, execution boundaries and schemas
   scripts/      Shared validation, registry, boards and Studio support
   support/      Legacy implementation dependencies, not extra skills
@@ -154,6 +155,22 @@ The subtitle wrapper uses `.agents/support/subtitles/`. Studio's selection
 service and review assets live in `.agents/support/showcase-html/`.
 The legacy showcase/subtitle skills are not installed. Existing runtime
 workflow values stay compatible; dispatch requires a cataloged skill.
+
+### Lemo-Opuscar
+
+Select `lemo-opuscar` explicitly, for example:
+"Use Lemo-Opuscar to plan a 45-second Isometric Infographic explainer."
+The upstream skill and setup script are pinned and unchanged. The separately
+downloaded library offers 99 styles; it is not installed by adding this skill.
+Runtime setup, dependency downloads and rendering require their own scope.
+
+Read the [workspace boundary](.agents/contracts/lemo-opuscar.md) before use.
+Keep runtime files and film outputs under ignored `projects/`; preserve
+existing production ownership and audio choices. The bootstrap follows upstream
+`main` and can reset managed clones, so a pinned skill is not a pinned runtime.
+Commercial/client films are permitted by upstream's additional permission;
+commercial redistribution of the documentation has separate terms in the
+[license notices](THIRD_PARTY_NOTICES.md).
 
 ### RicksClips And Voice Selection
 

@@ -334,6 +334,7 @@ class PR31SyncTests(unittest.TestCase):
                 ".agents/AGENTS.md",
                 ".agents/contracts/routing.md",
                 ".agents/contracts/workspace-scope.md",
+                ".agents/contracts/lemo-opuscar.md",
                 "docs/SOURCE_MIGRATION.md",
                 "README.md",
             )

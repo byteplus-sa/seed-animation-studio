@@ -119,7 +119,9 @@ class RicksImportTests(unittest.TestCase):
         imports = {
             relative: entry
             for relative, entry in self.manifest["imported_files"].items()
-            if entry.get("source_repository") != "heygen-com/hyperframes"
+            if entry.get("source_repository") not in (
+                "heygen-com/hyperframes", "lemomo-ai/lemo-opuscar",
+            )
         }
         for sync in self.manifest["skill_syncs"]:
             if sync.get("source_repository") == "heygen-com/hyperframes":
@@ -251,7 +253,7 @@ class RicksImportTests(unittest.TestCase):
 
     def test_only_selected_canonical_skills_and_relative_host_aliases_are_installed(self):
         canonical = list((ROOT / ".agents/skills").glob("*/SKILL.md"))
-        self.assertEqual(len(canonical), 39)
+        self.assertEqual(len(canonical), 40)
         self.assertEqual({path.parent.name for path in canonical}, set(SKILLS))
         aliases = list((ROOT / ".claude/skills").iterdir())
         self.assertEqual({path.name for path in aliases}, set(SKILLS))

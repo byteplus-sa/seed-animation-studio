@@ -14,6 +14,7 @@
     "hyperframes-cli",
     "hyperframes-registry",
     "illustrated-story-short",
+    "lemo-opuscar",
     "narrated-animated-short",
     "prompt-review",
     "ricksclips-video",
@@ -44,6 +45,36 @@
     "update"
   ],
   "imported_files": {
+    ".agents/skills/lemo-opuscar/SKILL.md": {
+      "source_repository": "lemomo-ai/lemo-opuscar",
+      "source_revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+      "source_path": "plugin/skills/lemo-opuscar/SKILL.md",
+      "source_sha256": "17c2f1c2a337becf28ec1e23eec46b42a6f0ffa2691b40d8b97b35d043b79f65"
+    },
+    ".agents/skills/lemo-opuscar/scripts/setup.sh": {
+      "source_repository": "lemomo-ai/lemo-opuscar",
+      "source_revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+      "source_path": "plugin/skills/lemo-opuscar/scripts/setup.sh",
+      "source_sha256": "6b5e39efe99e42d671edb365e11b89d065ccda7188a45e81fe5757f5f46661be"
+    },
+    ".agents/support/lemo-opuscar/LICENSE": {
+      "source_repository": "lemomo-ai/lemo-opuscar",
+      "source_revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+      "source_path": "LICENSE",
+      "source_sha256": "07768caf240de25886f48e8053e384f2a7db40f331138671883d7b65f6758da7"
+    },
+    ".agents/support/lemo-opuscar/LICENSES/CC-BY-NC-4.0.txt": {
+      "source_repository": "lemomo-ai/lemo-opuscar",
+      "source_revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+      "source_path": "LICENSES/CC-BY-NC-4.0.txt",
+      "source_sha256": "41003d4a74749c0220e33dd415042164b5a1093ed401f36277234f772d22d3d0"
+    },
+    ".agents/support/lemo-opuscar/LICENSES/MIT.txt": {
+      "source_repository": "lemomo-ai/lemo-opuscar",
+      "source_revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+      "source_path": "LICENSES/MIT.txt",
+      "source_sha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5"
+    },
     ".agents/catalog/production-profiles.json": {
       "source_path": ".agents/catalog/production-profiles.json",
       "source_sha256": "a69b1433dd5884f6c2f8a6b88c596a3d57316972bd47712c4d650e11497fb119"
@@ -2875,6 +2906,16 @@
     "scope": "Generic reuse with destination portability fixes only."
   },
   "skill_syncs": [
+    {
+      "source_repository": "lemomo-ai/lemo-opuscar",
+      "source_revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+      "added_skills": [
+        "lemo-opuscar"
+      ],
+      "updated_skills": [],
+      "adapted_destination_files": [],
+      "notes": "Complete upstream skill bundle unchanged, with license notices outside the bundle and destination-only contracts/lemo-opuscar.md routing. No external library, dependencies or media installed; runtime bootstrap follows main independently of the pinned skill revision."
+    },
     {
       "source_repository": "byteplus-sa/seed-cinema-studio",
       "source_pr": 31,

@@ -13,8 +13,9 @@
 - Scope: the initial 29 reusable skills, ten generic core skills, three
   narrated-short skills, two local RicksClips capabilities and one video
   character-sheet skill formed 45 capabilities. The approved retirement of
-  six HyperFrames entrypoints leaves 39 installed capabilities, complete bundle resources, required
-  shared contracts/runtime code, and portable regression tests.
+  six HyperFrames entrypoints left 39 installed capabilities. The separate
+  Lemo-Opuscar import below brings the current total to 40, with complete skill
+  bundles, required shared contracts/runtime code, and portable regression tests.
 - Cinema method: import only explicitly selected bundles from pinned commits.
   The video character-sheet bundle was captured before its source commit;
   all seven captured hashes were verified unchanged at the committed revision.
@@ -34,6 +35,24 @@
 The Cinema repository and its local changes are untouched. Uncommitted Cinema
 workflows, its recorded voice assets, local preferences, project media,
 credentials, temporary plans and unrelated files are excluded.
+
+## Lemo-Opuscar Import
+
+- Source: [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar),
+  revision `439b98af08b04400f8fd8a8dd19cd773c0c96532`.
+- Import the complete two-file `plugin/skills/lemo-opuscar/` bundle unchanged
+  into `.agents/skills/lemo-opuscar/`, with a relative Claude alias.
+- Retain the upstream license and applicable MIT/CC BY-NC 4.0 texts separately
+  in `.agents/support/lemo-opuscar/`. Record every source path and SHA-256
+  in the migration manifest and current bytes in bundle integrity.
+- Destination routing is in the [workspace contract](../.agents/contracts/lemo-opuscar.md),
+  not a fork of the upstream skill. It preserves opt-in selection, production
+  ownership, ignored project storage, dependency approval and audio scope.
+- This imports no external runtime, style assets, demos, models or dependencies.
+  Upstream bootstrap follows `main`; its later runtime downloads are not pinned
+  by this skill import. No setup script or film render ran during installation.
+- Commercial film creation and documentation redistribution have different
+  terms; see [third-party notices](../THIRD_PARTY_NOTICES.md).
 
 ## Initial Import
 

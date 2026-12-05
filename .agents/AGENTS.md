@@ -1,6 +1,6 @@
 # Seed Animation Studio Agent Contract
 
-This repository curates 39 reusable capabilities for production, prompting,
+This repository curates 40 reusable capabilities for production, prompting,
 assets, composition and review. Animation is a repository use case, not a
 reason to fork skill behavior or invent new workflow names.
 
@@ -59,6 +59,7 @@ selection. The main entrypoints are:
 
 | Need | Installed skill |
 | --- | --- |
+| Explicit Lemo-Opuscar code-rendered film or library style | `lemo-opuscar` |
 | Explicit procedural RicksClips-style toon kit | `ricksclips-video` |
 | Seed3D image-to-3D assets and task checks | `seed3d` |
 | Narration-first animated-short planning across visual styles | `narrated-animated-short` |
@@ -110,6 +111,11 @@ publishing the local-source kit or voice asset.
 An inherited optional workflow name is not an installation. Report missing
 roles before dispatch. Do not import source-only or unfinished workflows,
 create a replacement from memory, or install upstream skills implicitly.
+
+Before using `lemo-opuscar`, read its [workspace boundary](contracts/lemo-opuscar.md).
+The upstream bundle is unchanged; destination rules keep it opt-in and
+preserve production ownership, local paths, setup approval and supplied audio.
+The external runtime and style library are not included in this installation.
 
 ## Brief Authority
 
