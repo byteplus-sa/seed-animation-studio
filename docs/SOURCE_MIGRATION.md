@@ -3,23 +3,30 @@
 ## Source
 
 - Repository: [byteplus-sa/seed-cinema-studio](https://github.com/byteplus-sa/seed-cinema-studio).
-- Revision: `6c1e782a9f30855a8279a12b140237babb6d36b6`.
-- Scope: the agreed 29 reusable skills, complete bundle resources, required
+- Initial revision: `6c1e782a9f30855a8279a12b140237babb6d36b6`.
+- Narrated-short sync: merged [PR #31](https://github.com/byteplus-sa/seed-cinema-studio/pull/31)
+  at `f7b43ff0db816f098a6c618636b9b0c051295137`.
+- Scope: the initial 29 reusable skills, ten generic core skills, three
+  narrated-short skills and two local RicksClips capabilities, for 44 installed
+  capabilities, complete bundle resources, required
   shared contracts/runtime code, and portable regression tests.
-- Method: copy committed Git objects, never the source working tree.
+- Cinema method: copy committed Git objects, never its source working tree.
+  The separately approved local RicksClips snapshot is described below.
 - Source inventory: [migration manifest](../.agents/catalog/migration.json)
   records each imported destination path, original path and original SHA-256.
+  Per-file revisions and prior import history distinguish later synced bundles
+  from the initial baseline.
   These are source hashes, not claims that adapted files remain unchanged.
 - Current reviewed bundle hashes: [integrity](../.agents/catalog/integrity.json).
 
-The source repository and its local changes are untouched. Untracked
-illustrated-story workflows, local preferences, project media, credentials,
-temporary plans and unrelated files are excluded.
+The Cinema repository and its local changes are untouched. Uncommitted Cinema
+workflows, its recorded voice assets, local preferences, project media,
+credentials, temporary plans and unrelated files are excluded.
 
-## Adaptations
+## Initial Import
 
-1. Added animation-specific project authority and an exact installed-skill
-   routing table. Pure motion graphics do not inherit character-drama gates.
+1. Added project authority and an exact installed-skill routing table.
+   Repository scope does not redefine the reusable skills' creative behavior.
 2. Retained only the selected skill catalog, lock entries and relative
    `.claude/skills` aliases.
 3. Moved shared selection/review implementation from the excluded
@@ -28,8 +35,8 @@ temporary plans and unrelated files are excluded.
    the public `subtitle-sidecars` command and its regression behavior.
 5. Preserved rule-owner policy references in `.agents/support/policy` without
    installing their original specialist workflows.
-6. Replaced active Cinema production-manager pointers in selected entrypoints
-   with caller-owned coordination and explicit missing-capability boundaries.
+6. The initial 29-skill release deferred production orchestration. The generic
+   extension below now connects the installed `film-production` capability.
 7. Renamed the local Python project and destination update source. Source
    dependency bounds and serialized runtime compatibility boundaries are retained.
    Updated vulnerable transitive packages through the package manager:
@@ -43,16 +50,107 @@ Historical references and optional composition hints do not advertise
 uninstalled skills. Source documentation links remain context only. The
 destination scope/routing contract takes precedence over upstream dispatch.
 
+## Generic Core Extension
+
+The same source revision supplies `film-production`, `hyperframes`,
+`hyperframes-cli`, `hyperframes-studio`, `seedance-acting-console`,
+`seedream-character-sheet`, `seedream-character-outfit`,
+`seedream-location-asset`, `setup` and `update`.
+
+- Preserve their names and generic contracts. No `animation-production` fork,
+  animation-only design contract, new profile, schema change or stage rewrite.
+- Asset/performance entrypoints retain the source content. Repository routing
+  and the project brief own availability and creative choices.
+- Entry and maintenance guidance resolve installed skills, shipped contracts,
+  shared support paths and destination configuration instead of assuming Cinema.
+- The updater accepts only the canonical `.claude/support` alias; containment
+  protections remain intact and have acceptance/rejection regression tests.
+- Existing production profiles and schema bytes remain unchanged. Regression
+  tests cover photographic, illustrated and stylized briefs through the same
+  generic `film-production` workflow.
+
+## Cinema PR 31 Sync
+
+The approved merged revision adds complete `narrated-animated-short`,
+`illustrated-story-short` and `story-short-voice` bundles, including their
+references, agent metadata and declarative evaluation cases.
+
+- Sync the generic `seedance-shot-design` camera-path, occlusion and contact
+  guidance, plus `editorial-review` candidate playback and two-boundary splice
+  checks. Their complete bundles retain source bytes.
+- The initial PR #31 import kept the voice bundle unchanged, including the
+  approved-speed override and enrollment requirements. Its original source
+  hashes remain recorded; the later local voice-preset adaptation is below.
+- Retarget the narrated planner's routing link to the destination contract.
+  Guard the illustrated planner's unavailable `template-factory` and
+  `seedream-character-sheet-cleanup` dispatches without installing them.
+- Merge the two HyperFrames format routes into its existing destination
+  overlay. Preserve installed-skill checks, pinned runtime and privacy rules.
+  Update the project guide, routing, catalog, aliases and README selectively.
+- Preserve existing workflow choices, wordless films, intentional holds and
+  approved style, words, voice and speed. The new planners hand authorized
+  production to `film-production` once; planning alone does not initialize
+  projects or call providers.
+- Leave runtime profiles, schemas, lifecycle state and generic `seed-tts-3`
+  unchanged. This is a capability sync, not an animation-specific fork.
+
+## Local RicksClips Import
+
+The user separately approved `seed3d`, the complete `ricksclips-video` kit and
+merging `roblox-style-voice` into the existing `story-short-voice`.
+This produces two new discoverable skills, not three.
+
+- Source: a local, unversioned RicksClips workspace, not a verified Git release.
+  Snapshot SHA-256:
+  `d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908`.
+- `local_imports` records all 78 source-file fingerprints, source mappings,
+  merged skill names and destination adaptations. Source SHA-256 values remain
+  distinct from current bundle integrity.
+- Copy both complete skill bundles, including the kit's characters, sets,
+  renderer, media helpers, references and tests. Exclude caches, credentials,
+  production outputs and machine metadata. Preserve the original workspace.
+- Align the kit's entrypoint name with its `ricksclips-video` directory, declare
+  its orchestration role, and scope its renderer and style recipes to explicit
+  selection. Document historical/missing helper limitations rather than
+  pretending they are working production commands.
+- Keep Seed3D's exact model, payload and curl transport. Adapt output guidance
+  to the destination's ignored production workspace. Its GET contract and
+  live account/model access remain explicitly unverified.
+- Merge Roblox style and its unchanged 38.544-second, 24 kHz mono MP3 into
+  `story-short-voice`. General Story, Roblox-style and custom authorized voices
+  share one enrollment/synthesis contract. An approved voice or speed always
+  overrides a preset; selection does not authorize enrollment or generation.
+- Preserve prior Cinema provenance and the generic `seed-tts-3` bundle.
+  No runtime production profile, schema or lifecycle enum is changed.
+- Resolve and audit the renderer in a disposable sandbox. With explicit user
+  approval, override Remotion 4.0.548's `ws` dependency to 8.23.0 for
+  [GHSA-37g9-w4hg-h9qr](https://github.com/advisories/GHSA-37g9-w4hg-h9qr).
+  The generated lockfile passes npm audit with zero known vulnerabilities.
+  Align React development types to the existing React 18/Fiber 8 runtime and
+  explicitly include Node/React types, following
+  [Fiber 8's compatibility guidance](https://github.com/pmndrs/react-three-fiber/blob/v8.18.0/readme.md).
+  No renderer behavior, production geometry or creative gate was changed.
+- Publication cleanup removes trailing whitespace and redundant final blank
+  lines in three imported renderer files. These formatting-only adaptations
+  are declared in the local import record; original source hashes are retained.
+
+On 2026-12-05, the repository maintainer explicitly confirmed permission to
+redistribute the copied renderer code and bundled sample and authorized the
+public release. This is a recorded maintainer confirmation, not an independently
+verified upstream license or permission for new voice enrollment. MIT covers
+original contributions only; imported materials and external dependencies
+retain their terms. See [licensing and notices](../THIRD_PARTY_NOTICES.md).
+
 ## Support Versus Skills
 
 The inherited services preserve request registration, uncertain-submission
 recovery, production context, review records, subtitle generation, board
-assembly, editorial snapshots and Studio provenance. They are support APIs,
-not a new animation-production orchestrator.
+assembly, editorial snapshots and Studio provenance. They are shared support
+APIs used by the installed generic capabilities.
 
 Some runtime fields retain Cinema-compatible names, including workflow
-identifiers. Keeping these fields does not install their named skills.
-New production orchestration requires a separately reviewed adaptation.
+identifiers. Keeping these fields does not install an uncataloged skill.
+The generic `film-production` name now resolves locally without a schema rename.
 
 ## Upstream Materials
 

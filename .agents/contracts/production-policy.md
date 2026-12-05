@@ -1,10 +1,10 @@
 # Production policy
 
-Read [Animation workspace scope](workspace-scope.md) first. This inherited
-runtime contract governs explicitly selected production tooling; it does not
-install a Cinema, micro-drama, or animation orchestrator. References to excluded
-skills describe source-workspace roles, not available dispatch targets. Use the
-destination [routing table](routing.md) and never reconstruct a missing workflow.
+Read [workspace scope](workspace-scope.md) first. The installed
+`film-production` orchestrator uses this contract for explicitly selected
+production. References to excluded skills describe optional source-workspace
+roles, not available dispatch targets. Use the destination
+[routing table](routing.md) and never reconstruct a missing workflow.
 
 Apply [Generation access](generation-access.md) before starting this lifecycle.
 Without usable MCP or an explicitly requested usable alternative transport,
@@ -82,8 +82,8 @@ The manifests (`project.md`, unit briefs, scene and shot manifests,
 briefs, prompts, references, takes, approvals and cost. The Studio project is
 the editable view of them: its storyboard shows the plan and each shot's status,
 and its timeline holds the placed takes. Follow the installed
+[Studio conventions](../skills/hyperframes-studio/SKILL.md) and
 [composition contract](../skills/hyperframes-core/SKILL.md) for layout.
-The separate HyperFrames Studio skill is not installed.
 
 Project type. A project that has a `showcase.json` is a pre-Studio canvas
 project: it keeps its canvas (see the `showcase-html` skill) until it is

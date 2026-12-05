@@ -1,6 +1,6 @@
 # HyperFrames Runtime Boundary
 
-These are project-vendored domain skills, not an installed HyperFrames plugin.
+These are project-vendored skills, not an installed HyperFrames plugin.
 Follow [workspace scope](workspace-scope.md) and [routing](routing.md) instead
 of upstream plugin, freshness or workflow-installation instructions.
 
@@ -34,12 +34,13 @@ For compatible bundled Node helpers, bind
 Verify helper and project dependencies before execution; registry downloads,
 fonts and third-party runtimes require their own availability and license checks.
 
-## Unavailable Workflows
+## Installed And Unavailable Workflows
 
-No `hyperframes`, `hyperframes-cli`, `hyperframes-studio`, `general-video`,
-`motion-graphics`, `media-use` or other upstream workflow skill is installed
-unless it appears in this repository's catalog. Domain documentation may name
-them as upstream context; never treat that as an installed dispatch target.
+`hyperframes`, `hyperframes-cli` and `hyperframes-studio` are installed with the
+domain skills. `film-production` owns selected registered production.
+`general-video`, `motion-graphics`, `media-use` and other uncataloged upstream
+workflows are not installed. Documentation may name them as upstream context;
+never treat that as an installed dispatch target.
 
 Do not run `hyperframes skills update`, `skills check`, `npx skills add`,
 global skill installers or plugin updates to resolve a missing capability.

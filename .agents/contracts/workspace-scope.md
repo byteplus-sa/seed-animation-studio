@@ -1,24 +1,38 @@
-# Animation Workspace Scope
+# Workspace Scope
 
-## Initial Library
+## Installed Capabilities
 
-This initial repository contains exactly the 29 skills listed in the
+This repository contains exactly the 44 skills listed in the
 [catalog](../catalog/skills.json) and [README](../../README.md). It supports
 independent prompt writing, story development, boards, motion-design domains,
-deterministic graphics, subtitles and review.
+deterministic graphics, subtitles, review and registered production.
 
-No production orchestrator is installed. The calling agent owns coordination
-under explicit task scope. It may use a selected standalone capability or
-the retained support APIs, but must not promise an automatic end-to-end
-animation pipeline.
+Use the existing `film-production` orchestrator for a selected production
+lifecycle and `hyperframes` for routing or resuming composition work. Preserve
+their generic names and contracts. Medium and style come from the project
+brief; they do not require an animation-only workflow or schema.
+Installed capabilities do not establish live provider access, available
+assets, or measured end-to-end readiness.
+
+`narrated-animated-short` and `illustrated-story-short` are opt-in creative
+planners that hand authorized production to `film-production`, not new runtime
+workflow values. `story-short-voice` serves a scoped narration request.
+Their defaults do not override explicit or approved project choices.
+
+`ricksclips-video` is the explicitly selected Three.js/Remotion toon-short kit,
+including its own local media helpers. It does not replace HyperFrames or
+introduce a registered production workflow value. `seed3d` is a standalone
+image-to-3D asset capability, not a rigging or animation service.
+Roblox-style narration is a selectable preset inside `story-short-voice`,
+not a second discoverable voice skill.
 
 ## Deferred Skills
 
-`animation-production`, `film-production`, `micro-drama`, `hyperframes`,
-`hyperframes-cli`, `hyperframes-studio`, `motion-graphics`, `general-video`,
-character-sheet/outfit/location adaptations, `seedance-acting-console`,
-`seed-genjutsu`, `template-factory`, format-specific voice workflows, `setup`
-and `update` are not installed as skills in this initial library.
+`micro-drama`, `motion-graphics`, `general-video`,
+`seedream-character-sheet-cleanup`, `seedance-virtual-portrait`,
+`seed-genjutsu`, `template-factory`, localization and other format-specific voice
+workflows are not installed unless listed in the catalog. No
+`animation-production` fork is introduced.
 
 Other names absent from the catalog are also unavailable. Imported references
 may retain upstream names as optional composition hints, historical examples,
@@ -31,13 +45,13 @@ For a request beyond the installed capabilities, report the missing role and
 return the supported prompt, specification or handoff. Do not route to a
 nonexistent workflow or present a generic prompt as completed production.
 
-## Light Animation Adaptation
+## Generic Skill Reuse
 
-Keep the selected medium and animation design invariant. Translate cinematic
-terms into observable intent without imposing photographic rendering,
-human anatomy, mandatory camera movement or dramatic structure. Character
-performance checks apply to character-performance work, not abstract shapes,
-title sequences or static assets.
+Keep capabilities reusable across repositories. The production brief owns
+medium, design, anatomy, layout, performance and delivery choices. Preserve
+explicit valid choices and actual provider requirements; scoped presets are
+not permission to override the brief. Character-performance checks apply
+when characters perform, not to unrelated graphics or static assets.
 
 The existing reference and review boundaries remain intact: boards are planning
 artifacts, exact text belongs in deterministic graphics, prompting alone does
@@ -56,9 +70,10 @@ They are callable support infrastructure, not extra skills.
 - `.agents/support/policy/` retains normative rule-owner references for existing
   request validation without installing their original specialist skills.
 
-Legacy workflow values in runtime metadata remain compatibility values.
-An explicit `film-production` value in such a manifest does not install or
-select the absent Cinema orchestrator in this repository.
+Existing workflow values in runtime metadata remain compatible.
+`film-production` resolves to the installed generic orchestrator; a name
+absent from the catalog does not become installed merely by appearing in a
+manifest.
 
 The inherited [production policy](production-policy.md) applies only when the
 caller explicitly selects that registered production lifecycle. Standalone
@@ -66,12 +81,19 @@ prompt writing remains independent of it.
 
 ## Source And Deferred Work
 
-The import uses committed Cinema revision
-`6c1e782a9f30855a8279a12b140237babb6d36b6`. No source working-tree changes,
-local productions, preferences, credentials or untracked illustrated-story
-workflows are included. See [source provenance](../../docs/SOURCE_MIGRATION.md).
+The initial import uses committed Cinema revision
+`6c1e782a9f30855a8279a12b140237babb6d36b6`. The three narrated-short additions
+and shot-design/editorial updates use merged PR #31 at
+`f7b43ff0db816f098a6c618636b9b0c051295137`. No source working-tree changes,
+local productions, preferences, credentials or recorded voice assets from
+Cinema are included. The separately authorized local RicksClips snapshot adds
+Seed3D, the toon kit and its bundled Roblox voice reference. That reference
+does not establish enrollment or redistribution rights. See
+[source provenance](../../docs/SOURCE_MIGRATION.md).
 
-Full animation orchestration, an integrated motion-graphics workflow,
-animation-specific character/environment authoring, rigging and live model
-qualification remain separate work. Do not treat this bootstrap as evidence
-that those capabilities or visual quality have been validated.
+The generic production, character, outfit, location, performance, setup and
+update capabilities are now included with destination portability fixes.
+An integrated upstream motion-graphics workflow, general-purpose editable
+rigging and live model qualification remain separate work. The toon kit's
+procedural rig is specific to its own character system. Test actual production requests
+before claiming their execution or visual quality is verified.

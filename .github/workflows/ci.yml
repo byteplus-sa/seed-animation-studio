@@ -1,0 +1,139 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  workspace:
+    name: Workspace / Python ${{ matrix.python }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.11", "3.14"]
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Set up uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951
+        with:
+          python-version: ${{ matrix.python }}
+          enable-cache: true
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: "24"
+      - name: Install media tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes ffmpeg jq
+      - name: Install locked Python dependencies
+        run: uv sync --locked
+      - name: Validate catalog and source integrity
+        run: |
+          uv run --no-sync python -B .agents/scripts/validate_workspace.py --offline
+          uv run --no-sync python -B .agents/scripts/sync_catalog.py --refresh-integrity
+      - name: Run Python suites
+        run: |
+          uv run --no-sync python -B -m unittest discover -s tests -v
+          uv run --no-sync python -B -m unittest discover -s .agents/skills/seed3d/tests -v
+          uv run --no-sync python -B -m unittest discover -s .agents/skills/ricksclips-video/code/tests -v
+      - name: Lint maintained Python code
+        run: |
+          uv run --no-sync ruff check .agents/scripts tests \
+            .agents/skills/scene-board-sheet/scripts \
+            .agents/skills/subtitle-sidecars/scripts \
+            .agents/skills/seed3d/tests \
+            .agents/skills/ricksclips-video/code/tests \
+            .agents/skills/ricksclips-video/code/src/engine/tools/audio_mix.py \
+            .agents/skills/ricksclips-video/code/src/engine/tools/media_common.py \
+            .agents/skills/ricksclips-video/code/src/engine/tools/qa_video.py
+      - name: Type-check Python code
+        run: |
+          uv run --no-sync mypy .agents/scripts
+          uv run --no-sync mypy .agents/skills/scene-board-sheet/scripts
+          uv run --no-sync mypy .agents/skills/subtitle-sidecars/scripts
+          uv run --no-sync mypy --check-untyped-defs \
+            .agents/skills/ricksclips-video/code/src/engine/tools/audio_mix.py \
+            .agents/skills/ricksclips-video/code/src/engine/tools/media_common.py \
+            .agents/skills/ricksclips-video/code/src/engine/tools/qa_video.py \
+            tests/test_bootstrap.py tests/test_pr31_sync.py \
+            tests/test_ricks_import.py tests/test_release_configuration.py
+      - name: Compile and run credential-free smoke checks
+        run: |
+          PYTHONPYCACHEPREFIX="$RUNNER_TEMP/pycache" uv run --no-sync python -m compileall -q .agents tests
+          node --test .agents/skills/hyperframes/scripts/plugin-cli.test.mjs
+          bash -n .agents/skills/seed3d/scripts/seed3d.sh
+          bash .agents/skills/seed3d/scripts/seed3d.sh submit https://example.invalid/front.png --dry-run
+          uv run --no-sync python -B .agents/scripts/workspace_preferences.py show
+      - name: Audit locked Python dependencies
+        run: |
+          uv export --locked --all-groups --no-emit-project --format requirements-txt --output-file "$RUNNER_TEMP/requirements.txt" > /dev/null
+          uv run --no-sync pip-audit --require-hashes --requirement "$RUNNER_TEMP/requirements.txt"
+      - name: Check for unintended tracked changes
+        run: |
+          git diff --check
+          git diff --exit-code
+
+  renderer:
+    name: Remotion smoke
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: .agents/skills/ricksclips-video/code/package-lock.json
+      - name: Install media tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes ffmpeg jq
+      - name: Copy renderer to disposable workspace
+        run: cp -R .agents/skills/ricksclips-video/code "$RUNNER_TEMP/renderer"
+      - name: Audit renderer dependencies
+        working-directory: ${{ runner.temp }}/renderer
+        run: npm audit --package-lock-only
+      - name: Install audited renderer dependencies
+        working-directory: ${{ runner.temp }}/renderer
+        run: npm ci --ignore-scripts --no-fund
+      - name: Type-check and verify geometry
+        working-directory: ${{ runner.temp }}/renderer
+        run: |
+          ./node_modules/.bin/tsc --project src/videos/01_example/tsconfig.json --noEmit
+          npm run gates
+      - name: Bundle and prepare browser
+        working-directory: ${{ runner.temp }}/renderer
+        run: |
+          ./node_modules/.bin/remotion bundle src/index.ts --out-dir out/bundle
+          ./node_modules/.bin/remotion browser ensure
+      - name: Render silent Lite clip and Full still
+        working-directory: ${{ runner.temp }}/renderer
+        run: |
+          ./node_modules/.bin/remotion render src/index.ts Preview out/smoke-lite.mp4 --frames=0-29 --concurrency=1 --gl=swangle
+          REMOTION_LOOK=full ./node_modules/.bin/remotion still src/index.ts Preview out/smoke-full.png --frame=60 --gl=swangle
+          ffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate,nb_frames -of json out/smoke-lite.mp4 |
+            jq -e '.streams[0] | .width == 540 and .height == 960 and .r_frame_rate == "30/1" and .nb_frames == "30"'
+      - name: Verify canonical bundle was not modified
+        run: git diff --exit-code -- .agents/skills/ricksclips-video

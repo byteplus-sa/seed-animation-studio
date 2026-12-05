@@ -8,30 +8,45 @@
     "brief-intake",
     "editorial-review",
     "ffmpeg",
+    "film-production",
     "html-graphic-render",
+    "hyperframes",
     "hyperframes-animation",
     "hyperframes-audio",
+    "hyperframes-cli",
     "hyperframes-core",
     "hyperframes-creative",
     "hyperframes-keyframes",
     "hyperframes-registry",
+    "hyperframes-studio",
+    "illustrated-story-short",
+    "narrated-animated-short",
     "prompt-review",
+    "ricksclips-video",
     "scene-board-sheet",
     "scene-craft",
     "seed-tts-3",
+    "seed3d",
+    "seedance-acting-console",
     "seedance-camera-presets",
     "seedance-pacing-presets",
     "seedance-prompt",
     "seedance-prompt-25-dialogue",
     "seedance-shot-design",
+    "seedream-character-outfit",
+    "seedream-character-sheet",
     "seedream-edit",
+    "seedream-location-asset",
     "seedream-prompt",
     "seedream-prop-asset",
     "seedream-storyboard",
     "series-continuity",
+    "setup",
     "sound-post",
     "story-development",
-    "subtitle-sidecars"
+    "story-short-voice",
+    "subtitle-sidecars",
+    "update"
   ],
   "imported_files": {
     ".agents/catalog/production-profiles.json": {
@@ -308,7 +323,15 @@
     },
     ".agents/skills/editorial-review/SKILL.md": {
       "source_path": ".agents/skills/editorial-review/SKILL.md",
-      "source_sha256": "c762dac1854ffe01d63043c59df88a24a620743bcb5978fd24c7b5121a94a79f"
+      "source_sha256": "70233a41254a9be6cc7f230f45fbf1fd1a0fe7763f01adc13419726397285348",
+      "source_revision": "f7b43ff0db816f098a6c618636b9b0c051295137",
+      "previous_imports": [
+        {
+          "source_path": ".agents/skills/editorial-review/SKILL.md",
+          "source_sha256": "c762dac1854ffe01d63043c59df88a24a620743bcb5978fd24c7b5121a94a79f",
+          "source_revision": "6c1e782a9f30855a8279a12b140237babb6d36b6"
+        }
+      ]
     },
     ".agents/skills/ffmpeg/SKILL.md": {
       "source_path": ".agents/skills/ffmpeg/SKILL.md",
@@ -1604,31 +1627,87 @@
     },
     ".agents/skills/seedance-shot-design/SKILL.md": {
       "source_path": ".agents/skills/seedance-shot-design/SKILL.md",
-      "source_sha256": "00f91c674b1698a796e2fdf002a10cac9dd64af4078bed9b3270e65f2492efca"
+      "source_sha256": "630faa08c64621c9a2a6957d4e64876b65036241a57fb41c8c72ed1619f53f1b",
+      "source_revision": "f7b43ff0db816f098a6c618636b9b0c051295137",
+      "previous_imports": [
+        {
+          "source_path": ".agents/skills/seedance-shot-design/SKILL.md",
+          "source_sha256": "00f91c674b1698a796e2fdf002a10cac9dd64af4078bed9b3270e65f2492efca",
+          "source_revision": "6c1e782a9f30855a8279a12b140237babb6d36b6"
+        }
+      ]
     },
     ".agents/skills/seedance-shot-design/agents/openai.yaml": {
       "source_path": ".agents/skills/seedance-shot-design/agents/openai.yaml",
-      "source_sha256": "3a946e2c0668e3dcb8474b8aa7c88e2939dd31d3dece3efe4f65df0ca7413382"
+      "source_sha256": "3a946e2c0668e3dcb8474b8aa7c88e2939dd31d3dece3efe4f65df0ca7413382",
+      "source_revision": "f7b43ff0db816f098a6c618636b9b0c051295137",
+      "previous_imports": [
+        {
+          "source_path": ".agents/skills/seedance-shot-design/agents/openai.yaml",
+          "source_sha256": "3a946e2c0668e3dcb8474b8aa7c88e2939dd31d3dece3efe4f65df0ca7413382",
+          "source_revision": "6c1e782a9f30855a8279a12b140237babb6d36b6"
+        }
+      ]
     },
     ".agents/skills/seedance-shot-design/evals/evals.json": {
       "source_path": ".agents/skills/seedance-shot-design/evals/evals.json",
-      "source_sha256": "6917da740a901b8a67d2b0509c7515e030fa52cac063294b93bc102f6f84ec1e"
+      "source_sha256": "7fcf71a904cec4a72c9e23cd6e529d2c7922529c8da09bf01f5d62cf0593e79e",
+      "source_revision": "f7b43ff0db816f098a6c618636b9b0c051295137",
+      "previous_imports": [
+        {
+          "source_path": ".agents/skills/seedance-shot-design/evals/evals.json",
+          "source_sha256": "6917da740a901b8a67d2b0509c7515e030fa52cac063294b93bc102f6f84ec1e",
+          "source_revision": "6c1e782a9f30855a8279a12b140237babb6d36b6"
+        }
+      ]
     },
     ".agents/skills/seedance-shot-design/references/coverage-patterns.md": {
       "source_path": ".agents/skills/seedance-shot-design/references/coverage-patterns.md",
-      "source_sha256": "ea1e95fb25b1b707b6729ba2cdbdd75211cfeca1ab1921fcf3481adb8e9c64d7"
+      "source_sha256": "ea1e95fb25b1b707b6729ba2cdbdd75211cfeca1ab1921fcf3481adb8e9c64d7",
+      "source_revision": "f7b43ff0db816f098a6c618636b9b0c051295137",
+      "previous_imports": [
+        {
+          "source_path": ".agents/skills/seedance-shot-design/references/coverage-patterns.md",
+          "source_sha256": "ea1e95fb25b1b707b6729ba2cdbdd75211cfeca1ab1921fcf3481adb8e9c64d7",
+          "source_revision": "6c1e782a9f30855a8279a12b140237babb6d36b6"
+        }
+      ]
     },
     ".agents/skills/seedance-shot-design/references/framing.md": {
       "source_path": ".agents/skills/seedance-shot-design/references/framing.md",
-      "source_sha256": "fc7a0ac1b65b82d0fd0d03f3fc1cdca95555c81804deebbfdbe6825f3620b5e8"
+      "source_sha256": "fc7a0ac1b65b82d0fd0d03f3fc1cdca95555c81804deebbfdbe6825f3620b5e8",
+      "source_revision": "f7b43ff0db816f098a6c618636b9b0c051295137",
+      "previous_imports": [
+        {
+          "source_path": ".agents/skills/seedance-shot-design/references/framing.md",
+          "source_sha256": "fc7a0ac1b65b82d0fd0d03f3fc1cdca95555c81804deebbfdbe6825f3620b5e8",
+          "source_revision": "6c1e782a9f30855a8279a12b140237babb6d36b6"
+        }
+      ]
     },
     ".agents/skills/seedance-shot-design/references/shot-plan-format.md": {
       "source_path": ".agents/skills/seedance-shot-design/references/shot-plan-format.md",
-      "source_sha256": "67251c2d4cfaf86e27bcc0680e7838ca22204d72a7933ff26fdfd2ae00db7976"
+      "source_sha256": "dd11c35a16a656c580d497d6f9f498dc996c9811ff8785c6ffc8b8c5c8623930",
+      "source_revision": "f7b43ff0db816f098a6c618636b9b0c051295137",
+      "previous_imports": [
+        {
+          "source_path": ".agents/skills/seedance-shot-design/references/shot-plan-format.md",
+          "source_sha256": "67251c2d4cfaf86e27bcc0680e7838ca22204d72a7933ff26fdfd2ae00db7976",
+          "source_revision": "6c1e782a9f30855a8279a12b140237babb6d36b6"
+        }
+      ]
     },
     ".agents/skills/seedance-shot-design/references/worked-repairs.md": {
       "source_path": ".agents/skills/seedance-shot-design/references/worked-repairs.md",
-      "source_sha256": "da8ca8e967e2b5e2da478a57d81d3a3a8a3eda7a53748f090f08af5114f32a9b"
+      "source_sha256": "364208fedc3d090c92a8fc280c66cc9444618b2567a71794f2f97e96e34329fe",
+      "source_revision": "f7b43ff0db816f098a6c618636b9b0c051295137",
+      "previous_imports": [
+        {
+          "source_path": ".agents/skills/seedance-shot-design/references/worked-repairs.md",
+          "source_sha256": "da8ca8e967e2b5e2da478a57d81d3a3a8a3eda7a53748f090f08af5114f32a9b",
+          "source_revision": "6c1e782a9f30855a8279a12b140237babb6d36b6"
+        }
+      ]
     },
     ".agents/skills/seedream-edit/SKILL.md": {
       "source_path": ".agents/skills/seedream-edit/SKILL.md",
@@ -1826,6 +1905,10 @@
       "source_path": "skills-lock.json",
       "source_sha256": "592c0f331a7a4b3245ca2a735e27067b01ede1c3355ff683ce6c9d0ee701aa8d"
     },
+    "tests/test_archive_update.py": {
+      "source_path": "tests/test_archive_update.py",
+      "source_sha256": "ee4151ff63f66e3d55c6a3140c36eef6a526b435d2cc1c482d01631a704e2612"
+    },
     "tests/test_editorial.py": {
       "source_path": "tests/test_editorial.py",
       "source_sha256": "fbb99d38939ba131d441b0dffd1901960e188384c7bcf1fd4e8f5c705e84725e"
@@ -1881,6 +1964,795 @@
     "uv.lock": {
       "source_path": "uv.lock",
       "source_sha256": "601b47f783aa8094116998f6c937f41cad5214547a93936994b1e1c385670132"
+    },
+    ".agents/skills/film-production/SKILL.md": {
+      "source_path": ".agents/skills/film-production/SKILL.md",
+      "source_sha256": "ebd1a6a531e826bd69ae8a35297bb2f5abab6ebe1f2bc0ccd71091b8eba710ae"
+    },
+    ".agents/skills/film-production/agents/openai.yaml": {
+      "source_path": ".agents/skills/film-production/agents/openai.yaml",
+      "source_sha256": "2b219efe3f66c0bd66485ccd80c770e0a571226f67f87e2ce48b9aecf700cedb"
+    },
+    ".agents/skills/film-production/evals/evals.json": {
+      "source_path": ".agents/skills/film-production/evals/evals.json",
+      "source_sha256": "a3151caa07b2e235e467ca09889914327ac97db50c91bdfe581dfb60965db39d"
+    },
+    ".agents/skills/film-production/references/handoff-contracts.md": {
+      "source_path": ".agents/skills/film-production/references/handoff-contracts.md",
+      "source_sha256": "e34a35ce2eb282c14d0e338ea60e2e629561fbc770f2bfb47e7f18eb370b20e5"
+    },
+    ".agents/skills/film-production/references/production-defaults.md": {
+      "source_path": ".agents/skills/film-production/references/production-defaults.md",
+      "source_sha256": "2fcb76d8bde7ac1df3d8d1d81658c0d2f78caa39613af7a24df77f1b29f24b8b"
+    },
+    ".agents/skills/film-production/references/stage-contracts.md": {
+      "source_path": ".agents/skills/film-production/references/stage-contracts.md",
+      "source_sha256": "ba25448cee9d58462cb8a6a2f96c510300709704aed6f76060339427d3a9fbef"
+    },
+    ".agents/skills/hyperframes-cli/SKILL.md": {
+      "source_path": ".agents/skills/hyperframes-cli/SKILL.md",
+      "source_sha256": "efbf44e5ae66c5a62180f7f81198415e29d6ad10344c0e6128689dfec73d2172"
+    },
+    ".agents/skills/hyperframes-cli/references/beats.md": {
+      "source_path": ".agents/skills/hyperframes-cli/references/beats.md",
+      "source_sha256": "5b90e725a0a676cadfd597524e3abed77e80a5aca03a4d7bee2c3be44e5b85d6"
+    },
+    ".agents/skills/hyperframes-cli/references/cloud.md": {
+      "source_path": ".agents/skills/hyperframes-cli/references/cloud.md",
+      "source_sha256": "65d1a787a940ee360a07e492014c775a898a4b794e26f778e17dca659ffa7a1f"
+    },
+    ".agents/skills/hyperframes-cli/references/cloudrun.md": {
+      "source_path": ".agents/skills/hyperframes-cli/references/cloudrun.md",
+      "source_sha256": "87ba98cc0db3721fb09776d44a5c8ef75fd95b6a74cea1376dc028907b98aeba"
+    },
+    ".agents/skills/hyperframes-cli/references/compare-and-batch.md": {
+      "source_path": ".agents/skills/hyperframes-cli/references/compare-and-batch.md",
+      "source_sha256": "d17fa5a16707d981fa6473b99a28aa45abf41bca0fd96c5157c632abd0bfc222"
+    },
+    ".agents/skills/hyperframes-cli/references/doctor-browser.md": {
+      "source_path": ".agents/skills/hyperframes-cli/references/doctor-browser.md",
+      "source_sha256": "7c8ab29ca563b288286fa3f5812e6badf3b36aea3641a0ef0197a1a8afba7527"
+    },
+    ".agents/skills/hyperframes-cli/references/init-and-scaffold.md": {
+      "source_path": ".agents/skills/hyperframes-cli/references/init-and-scaffold.md",
+      "source_sha256": "78bd5c49352a986bd136f7c5d43f96ec5e0a5199f1d0de3b5c437cabe337cb23"
+    },
+    ".agents/skills/hyperframes-cli/references/lambda.md": {
+      "source_path": ".agents/skills/hyperframes-cli/references/lambda.md",
+      "source_sha256": "73e681f3e5c6c3608b8d4f66b4b75628eed708803b4d2fd5532366659a0667c9"
+    },
+    ".agents/skills/hyperframes-cli/references/lint-validate-inspect.md": {
+      "source_path": ".agents/skills/hyperframes-cli/references/lint-validate-inspect.md",
+      "source_sha256": "abed79953d1c805ee9f016c85140845fa7ae771d4aa2f9ab1a661945a4b75aaa"
+    },
+    ".agents/skills/hyperframes-cli/references/preview-render.md": {
+      "source_path": ".agents/skills/hyperframes-cli/references/preview-render.md",
+      "source_sha256": "a60d74da477b56623211055239e6f6e8a5fed4b851a0dab0c06020ca0cf30fa5"
+    },
+    ".agents/skills/hyperframes-cli/references/upgrade-info-misc.md": {
+      "source_path": ".agents/skills/hyperframes-cli/references/upgrade-info-misc.md",
+      "source_sha256": "1d7e2f90caa44bdd89a9ac1be2ab5583e157f9165785619b5fd3ef9592e6bfe6"
+    },
+    ".agents/skills/hyperframes-studio/SKILL.md": {
+      "source_path": ".agents/skills/hyperframes-studio/SKILL.md",
+      "source_sha256": "bfc1ff43e2b8cff8234e831ee8134ed490b24c040fa5ab398a7c382fd2cd627a"
+    },
+    ".agents/skills/hyperframes/SKILL.md": {
+      "source_path": ".agents/skills/hyperframes/SKILL.md",
+      "source_sha256": "04832215c32c2b09ea98fdec0f867d1ae8aa1f2fc094432a4f3ca3e3a83f6385"
+    },
+    ".agents/skills/hyperframes/references/brief-contract.md": {
+      "source_path": ".agents/skills/hyperframes/references/brief-contract.md",
+      "source_sha256": "3937ea5ba32da1ab00800eb13c9042f3f747b2bb534472d4d1acdc1f748c145b"
+    },
+    ".agents/skills/hyperframes/references/brief-format.md": {
+      "source_path": ".agents/skills/hyperframes/references/brief-format.md",
+      "source_sha256": "66bc85ab22d2567d6fa371c5daea7762235732aa6cc383a4e4745a49ba121104"
+    },
+    ".agents/skills/hyperframes/references/capability-menu.md": {
+      "source_path": ".agents/skills/hyperframes/references/capability-menu.md",
+      "source_sha256": "3f01404b062d834ebd8857457de436ef40d8fa6161aa6986a8ab8714830956cf"
+    },
+    ".agents/skills/hyperframes/references/frame-worker-core.md": {
+      "source_path": ".agents/skills/hyperframes/references/frame-worker-core.md",
+      "source_sha256": "bd0a3295ec2aa6baef755487117afe4513868a8a9afc136e04dafc7f76807830"
+    },
+    ".agents/skills/hyperframes/references/intent-interview.md": {
+      "source_path": ".agents/skills/hyperframes/references/intent-interview.md",
+      "source_sha256": "40039072d0f4b83e66ac769aed8d58001c256fd2cd71a4990479e666c97bc9b0"
+    },
+    ".agents/skills/hyperframes/references/pitch-round.md": {
+      "source_path": ".agents/skills/hyperframes/references/pitch-round.md",
+      "source_sha256": "2d9ceb09ff7be704ebe47b64152b8f6d5dd611925d405e9f87f47f24dd65775c"
+    },
+    ".agents/skills/hyperframes/references/plugin-installation.md": {
+      "source_path": ".agents/skills/hyperframes/references/plugin-installation.md",
+      "source_sha256": "8f5759c30a7cca889c2d950d8cec587de558fe193b62f20e2d399f3931d291ff"
+    },
+    ".agents/skills/hyperframes/references/production-loop.md": {
+      "source_path": ".agents/skills/hyperframes/references/production-loop.md",
+      "source_sha256": "15020c02cc399e17c23ab461d879ea225caa39eb93381a4a9c18080c8b84bcc1"
+    },
+    ".agents/skills/hyperframes/references/review-loop.md": {
+      "source_path": ".agents/skills/hyperframes/references/review-loop.md",
+      "source_sha256": "84e8ef3df646b80ece6cca9da8256ab89d57a992d2ed9585f90ec2a15f27cfa1"
+    },
+    ".agents/skills/hyperframes/references/route-briefs.md": {
+      "source_path": ".agents/skills/hyperframes/references/route-briefs.md",
+      "source_sha256": "6716759c01febc2cf3ed79c6ed78c3893114c2949b87e8520eb39fc220e7a2e0"
+    },
+    ".agents/skills/hyperframes/references/script-format.md": {
+      "source_path": ".agents/skills/hyperframes/references/script-format.md",
+      "source_sha256": "7637028d866d3d4a21d0b7934d6db4f73585a28c28da060d00cecc39c47e2e3d"
+    },
+    ".agents/skills/hyperframes/references/skill-lifecycle.md": {
+      "source_path": ".agents/skills/hyperframes/references/skill-lifecycle.md",
+      "source_sha256": "341eb19395a8e46782c76456a7b47315fe6c83152ee681c1b9003cee53b5dd12"
+    },
+    ".agents/skills/hyperframes/references/storyboard-format.md": {
+      "source_path": ".agents/skills/hyperframes/references/storyboard-format.md",
+      "source_sha256": "9005e7d4ca6741d88433021aa626dd92aec36cb82a5295bf0f68440ec0f66f9b"
+    },
+    ".agents/skills/hyperframes/references/subagent-dispatch.md": {
+      "source_path": ".agents/skills/hyperframes/references/subagent-dispatch.md",
+      "source_sha256": "ebb075c2d7c76252124c617e0a06b583d3005a7b9f909f4c05fce531d01b7b38"
+    },
+    ".agents/skills/hyperframes/references/workflow-catalog.md": {
+      "source_path": ".agents/skills/hyperframes/references/workflow-catalog.md",
+      "source_sha256": "781cf9f351ca99d0ee7e2e690ca5629254bda399fa9ecaafdccd94e35185253d"
+    },
+    ".agents/skills/hyperframes/scripts/lib/frame-packets-core.mjs": {
+      "source_path": ".agents/skills/hyperframes/scripts/lib/frame-packets-core.mjs",
+      "source_sha256": "1c8b10b77568c959caf97467451ff65a71197872fba5f08f5cdf6fd6c37abdd6"
+    },
+    ".agents/skills/hyperframes/scripts/plugin-cli.mjs": {
+      "source_path": ".agents/skills/hyperframes/scripts/plugin-cli.mjs",
+      "source_sha256": "5158f39a94d5b90b635eaf6f92e8081a772eb59722e1bb1e47a3e3f88406cc16"
+    },
+    ".agents/skills/hyperframes/scripts/plugin-cli.test.mjs": {
+      "source_path": ".agents/skills/hyperframes/scripts/plugin-cli.test.mjs",
+      "source_sha256": "91aacebf9418db63f29891188244a5cbfffc7b3aaf7a30cb76049faf751bd7ca"
+    },
+    ".agents/skills/seedance-acting-console/SKILL.md": {
+      "source_path": ".agents/skills/seedance-acting-console/SKILL.md",
+      "source_sha256": "c5b86a8cf90423a305c1250ab5af1929256cb883475d3354c72a9fc165a1bad5"
+    },
+    ".agents/skills/seedance-acting-console/agents/openai.yaml": {
+      "source_path": ".agents/skills/seedance-acting-console/agents/openai.yaml",
+      "source_sha256": "ab0dc1ee04629947a28d8949d621d2113683904e9e6572a829b28fd213591b4d"
+    },
+    ".agents/skills/seedance-acting-console/evals/evals.json": {
+      "source_path": ".agents/skills/seedance-acting-console/evals/evals.json",
+      "source_sha256": "7d305a6aa575cd92b849fd9ad486689c673274b8ce48cd8653ac64df3c330139"
+    },
+    ".agents/skills/seedance-acting-console/references/acting-repairs.md": {
+      "source_path": ".agents/skills/seedance-acting-console/references/acting-repairs.md",
+      "source_sha256": "374328684469193e279396b854575d95fcd14f1c76dae6163e48eda1ceb71abf"
+    },
+    ".agents/skills/seedance-acting-console/references/restraint-and-shape.md": {
+      "source_path": ".agents/skills/seedance-acting-console/references/restraint-and-shape.md",
+      "source_sha256": "bf6a4670591c32e345f2fcbac53abbdd156b695a1bcfb71d8f405feff6abc237"
+    },
+    ".agents/skills/seedream-character-outfit/SKILL.md": {
+      "source_path": ".agents/skills/seedream-character-outfit/SKILL.md",
+      "source_sha256": "64b11b44f8caf535b70e1e50dc297eba4b403ef3974a3feb88bc100177635198"
+    },
+    ".agents/skills/seedream-character-outfit/agents/openai.yaml": {
+      "source_path": ".agents/skills/seedream-character-outfit/agents/openai.yaml",
+      "source_sha256": "9a0083d8ce3c42daed3060fe3151f1f9483149b3df0c8321b79f6da4ab59fb67"
+    },
+    ".agents/skills/seedream-character-outfit/evals/evals.json": {
+      "source_path": ".agents/skills/seedream-character-outfit/evals/evals.json",
+      "source_sha256": "84e16875c387068c5c83df4ea49f6159fb2ad36549e6cdc1d3fd94190d83b7ca"
+    },
+    ".agents/skills/seedream-character-outfit/references/outfit-prompt-patterns.md": {
+      "source_path": ".agents/skills/seedream-character-outfit/references/outfit-prompt-patterns.md",
+      "source_sha256": "4bb701f780501eb1b917de786e0039860a84e376603dd53f943f1fb88f799031"
+    },
+    ".agents/skills/seedream-character-outfit/references/outfit-qa.md": {
+      "source_path": ".agents/skills/seedream-character-outfit/references/outfit-qa.md",
+      "source_sha256": "130840735a9ba23039ac0e79ecb70dc807826d072567bed5d2372719b6bb53fd"
+    },
+    ".agents/skills/seedream-character-sheet/SKILL.md": {
+      "source_path": ".agents/skills/seedream-character-sheet/SKILL.md",
+      "source_sha256": "0e856bbbe451b28771eed0dcb5afc6f69cf3410653e5af78bc728438a5c0d007"
+    },
+    ".agents/skills/seedream-character-sheet/agents/openai.yaml": {
+      "source_path": ".agents/skills/seedream-character-sheet/agents/openai.yaml",
+      "source_sha256": "1512a7a669ce7acbd7d90e8b3ffa7226b93679884a3bb9b73991c8464b62adfb"
+    },
+    ".agents/skills/seedream-character-sheet/evals/evals.json": {
+      "source_path": ".agents/skills/seedream-character-sheet/evals/evals.json",
+      "source_sha256": "1bbf9c3cd45113dc7a99b924ae0a8931cebcb97603aa674a081ab3830e5ffbe5"
+    },
+    ".agents/skills/seedream-character-sheet/examples/README.md": {
+      "source_path": ".agents/skills/seedream-character-sheet/examples/README.md",
+      "source_sha256": "bd2bff7520afcd2fe1f34a538db7720b650196812332d3d4d87ccf9d1e8d2e1c"
+    },
+    ".agents/skills/seedream-character-sheet/examples/pirate-character-sheet-generated-sample.png": {
+      "source_path": ".agents/skills/seedream-character-sheet/examples/pirate-character-sheet-generated-sample.png",
+      "source_sha256": "2cbc68a930917c83de54d2ded46e930ee6042d98b720edfe9012b7c18fe3b1a2"
+    },
+    ".agents/skills/seedream-location-asset/SKILL.md": {
+      "source_path": ".agents/skills/seedream-location-asset/SKILL.md",
+      "source_sha256": "97f8cefd66df005979d5324ddc1c4207487098273ab991073e61c269901afb45"
+    },
+    ".agents/skills/seedream-location-asset/agents/openai.yaml": {
+      "source_path": ".agents/skills/seedream-location-asset/agents/openai.yaml",
+      "source_sha256": "103f58f5a6d583201247ea3dd1c7391fb53ceeb889f176dbe9485ead1d88ab0f"
+    },
+    ".agents/skills/seedream-location-asset/evals/evals.json": {
+      "source_path": ".agents/skills/seedream-location-asset/evals/evals.json",
+      "source_sha256": "cc8d8112c81a3b70de3a67410924ebe7829e3aa549a36fdb1f1139656179908a"
+    },
+    ".agents/skills/seedream-location-asset/examples/README.md": {
+      "source_path": ".agents/skills/seedream-location-asset/examples/README.md",
+      "source_sha256": "ac336933b294905ae3593d5e658d99905e0829510b4ab40116fde820860f520f"
+    },
+    ".agents/skills/seedream-location-asset/examples/pirate-location.png": {
+      "source_path": ".agents/skills/seedream-location-asset/examples/pirate-location.png",
+      "source_sha256": "76b7994c95dadee377065e66f1d1e6a463de0de4b5ae4d21b4a9d3f1eaa2c14e"
+    },
+    ".agents/skills/seedream-location-asset/references/complex-architecture.md": {
+      "source_path": ".agents/skills/seedream-location-asset/references/complex-architecture.md",
+      "source_sha256": "875ed0baecbe0e02b34634fc4e2b1ece29bacc6f7f2ae7a15c354158eb3f5f8f"
+    },
+    ".agents/skills/seedream-location-asset/references/worked-examples.md": {
+      "source_path": ".agents/skills/seedream-location-asset/references/worked-examples.md",
+      "source_sha256": "9c4c2c10c01a10a0da7582ab75b3a2fac251c8cd4b7b9bea900362492cf07a8b"
+    },
+    ".agents/skills/setup/SKILL.md": {
+      "source_path": ".agents/skills/setup/SKILL.md",
+      "source_sha256": "bed54a2aaf0621db463fd9c0dca56cf77f0192e5f6e04869c219abb11b29da80"
+    },
+    ".agents/skills/setup/evals/evals.json": {
+      "source_path": ".agents/skills/setup/evals/evals.json",
+      "source_sha256": "3e6e9b3777fd92287381aeedf9119a23f0f1210e5c5617d3609020078c3d5ba6"
+    },
+    ".agents/skills/update/SKILL.md": {
+      "source_path": ".agents/skills/update/SKILL.md",
+      "source_sha256": "84bad9faed61b7a4d0082c1ee2c05fc791bd60612d3bf76c683c0f7d9fb601d6"
+    },
+    ".agents/skills/update/evals/evals.json": {
+      "source_path": ".agents/skills/update/evals/evals.json",
+      "source_sha256": "cd53060a15b832fd51e1d62aac1f95b0e90d6530b85857a9477b07b7183e4d8f"
+    },
+    ".agents/skills/editorial-review/evals/evals.json": {
+      "source_path": ".agents/skills/editorial-review/evals/evals.json",
+      "source_sha256": "7267bdaec3a6438871f46fd9e3e93529728f8d23d4ddb9877fdb770ada222267",
+      "source_revision": "f7b43ff0db816f098a6c618636b9b0c051295137"
+    },
+    ".agents/skills/editorial-review/references/splice-review.md": {
+      "source_path": ".agents/skills/editorial-review/references/splice-review.md",
+      "source_sha256": "f474d677897964bd508c62129c0903104324fbaa508f8d3ec4468dcfbc1f0ab0",
+      "source_revision": "f7b43ff0db816f098a6c618636b9b0c051295137"
+    },
+    ".agents/skills/illustrated-story-short/SKILL.md": {
+      "source_path": ".agents/skills/illustrated-story-short/SKILL.md",
+      "source_sha256": "577198a2971b3bf4c6b887e091d7e163aa79bfe909db80970b3c9feb9a0cadf4",
+      "source_revision": "f7b43ff0db816f098a6c618636b9b0c051295137"
+    },
+    ".agents/skills/illustrated-story-short/agents/openai.yaml": {
+      "source_path": ".agents/skills/illustrated-story-short/agents/openai.yaml",
+      "source_sha256": "f30b3d5e3b9941e3403108ec314f1e21eca42d3dc44f7a422c79458413387279",
+      "source_revision": "f7b43ff0db816f098a6c618636b9b0c051295137"
+    },
+    ".agents/skills/illustrated-story-short/evals/evals.json": {
+      "source_path": ".agents/skills/illustrated-story-short/evals/evals.json",
+      "source_sha256": "ff0c8120997c3018e576f1937006cecd54c73cf3f862898954b606e005d64ddb",
+      "source_revision": "f7b43ff0db816f098a6c618636b9b0c051295137"
+    },
+    ".agents/skills/illustrated-story-short/references/historical-reconstruction.md": {
+      "source_path": ".agents/skills/illustrated-story-short/references/historical-reconstruction.md",
+      "source_sha256": "9e10e987d47edcd59b9b75f627ce7bfcc7e75ba0dd58d926c5a1942f7342656a",
+      "source_revision": "f7b43ff0db816f098a6c618636b9b0c051295137"
+    },
+    ".agents/skills/illustrated-story-short/references/shot-handoff.md": {
+      "source_path": ".agents/skills/illustrated-story-short/references/shot-handoff.md",
+      "source_sha256": "1dac21a2d915b1da201a4f1d9822ab7e97457214bccc5dd218fe25cf128d84c4",
+      "source_revision": "f7b43ff0db816f098a6c618636b9b0c051295137"
+    },
+    ".agents/skills/narrated-animated-short/SKILL.md": {
+      "source_path": ".agents/skills/narrated-animated-short/SKILL.md",
+      "source_sha256": "7b9a9738cb069102efc1d440dae32806e411d9b9da224c396cf4be0b7405ae68",
+      "source_revision": "f7b43ff0db816f098a6c618636b9b0c051295137"
+    },
+    ".agents/skills/narrated-animated-short/agents/openai.yaml": {
+      "source_path": ".agents/skills/narrated-animated-short/agents/openai.yaml",
+      "source_sha256": "100f7b8764420af69df28dddbe2faeb452099230a5f75a2b75f2d83fb7c7b233",
+      "source_revision": "f7b43ff0db816f098a6c618636b9b0c051295137"
+    },
+    ".agents/skills/narrated-animated-short/evals/evals.json": {
+      "source_path": ".agents/skills/narrated-animated-short/evals/evals.json",
+      "source_sha256": "f7d6353422dbf04eaa88a04ee81259cc8e1573024ec95ffabfc590a4dab9e925",
+      "source_revision": "f7b43ff0db816f098a6c618636b9b0c051295137"
+    },
+    ".agents/skills/narrated-animated-short/references/narration-to-shot-handoff.md": {
+      "source_path": ".agents/skills/narrated-animated-short/references/narration-to-shot-handoff.md",
+      "source_sha256": "46cae0d796f181c43e593502ae2f6eeb196f59ddeced96a99893d9768da77434",
+      "source_revision": "f7b43ff0db816f098a6c618636b9b0c051295137"
+    },
+    ".agents/skills/story-short-voice/SKILL.md": {
+      "source_path": ".agents/skills/story-short-voice/SKILL.md",
+      "source_sha256": "5887af6859638fa345f6feea732b85b190f2e44a54e3d8d08af2aaa600b76f7b",
+      "source_revision": "f7b43ff0db816f098a6c618636b9b0c051295137"
+    },
+    ".agents/skills/story-short-voice/assets/voice-reference.txt": {
+      "source_path": ".agents/skills/story-short-voice/assets/voice-reference.txt",
+      "source_sha256": "f333eb024a8d2bd7ec4068770263080c924edea6077744f9d54c5d9fb544d2ea",
+      "source_revision": "f7b43ff0db816f098a6c618636b9b0c051295137"
+    },
+    ".agents/skills/story-short-voice/evals/evals.json": {
+      "source_path": ".agents/skills/story-short-voice/evals/evals.json",
+      "source_sha256": "26003b8e77190081121e0338ebd43c7a9d2da9a6df71405789cabfaf05f6d76d",
+      "source_revision": "f7b43ff0db816f098a6c618636b9b0c051295137"
+    },
+    ".agents/skills/story-short-voice/references/seed-tts-3.md": {
+      "source_path": ".agents/skills/story-short-voice/references/seed-tts-3.md",
+      "source_sha256": "81cb524808093dd54ae5d39162b6a9714b2a5853f8f1e7a373d2b150242f99ef",
+      "source_revision": "f7b43ff0db816f098a6c618636b9b0c051295137"
+    },
+    ".agents/skills/seed3d/SKILL.md": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/seed3d/SKILL.md",
+      "source_sha256": "fae78faa7e6740e5c67b76552bf764b6bb9b7ec1d2c05f4bc45944eaa908e0d2"
+    },
+    ".agents/skills/seed3d/references/api.md": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/seed3d/references/api.md",
+      "source_sha256": "3704919c9a025c364d9aacadaa2bb252480034bf31330a20d6a9104da5cff147"
+    },
+    ".agents/skills/seed3d/scripts/seed3d.sh": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/seed3d/scripts/seed3d.sh",
+      "source_sha256": "a299afe711b05d3aaf131914b458390481f392f6abace81f3c26a3b6880208ee"
+    },
+    ".agents/skills/seed3d/tests/test_seed3d.py": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/seed3d/tests/test_seed3d.py",
+      "source_sha256": "9f27c653b6365887d2aae91889af31ac35ef70f62528515cbf1c0c531bc4842b"
+    },
+    ".agents/skills/ricksclips-video/SKILL.md": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/SKILL.md",
+      "source_sha256": "a4426f8dae82832494ba90b59079bc0ad36ce583389fef69c1595490007c2e51"
+    },
+    ".agents/skills/ricksclips-video/code/CODE_README.md": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/CODE_README.md",
+      "source_sha256": "8e06feef01a44bd2a9afc3ef7e7e28fee24b1ea88ff81020c54618aa04c462d5"
+    },
+    ".agents/skills/ricksclips-video/code/package.json": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/package.json",
+      "source_sha256": "5dcffa3857234b068508abf7c9796db89d21689f916e0ccd88815818a2100441"
+    },
+    ".agents/skills/ricksclips-video/code/remotion.config.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/remotion.config.ts",
+      "source_sha256": "cc2c2295a61ad8e51833f96a88174e55af6a8f636e6907042880364dea19822b"
+    },
+    ".agents/skills/ricksclips-video/code/render.command": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/render.command",
+      "source_sha256": "ab46ac916f206b39af9bded9cf66808cd921af3112a6b84552a372f4d53071e9"
+    },
+    ".agents/skills/ricksclips-video/code/src/Root.tsx": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/Root.tsx",
+      "source_sha256": "56cd93ff3debd4b575968433bdc907c3387e6034d00bbad5e0d1dd8d91c09ba2"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/VERSION": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/VERSION",
+      "source_sha256": "81db67b6a5702b9b68f0016f061c409bf3fb16d062fc854d1b424bb4e9c28c56"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/camera/camera.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/camera/camera.ts",
+      "source_sha256": "cbf85e315f770dc980b5faa0e4073f26f90393c94235e38a0e1d1c2a177c8059"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/camera/takes_api.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/camera/takes_api.ts",
+      "source_sha256": "38d3917184ab509a0cc4de24404ded3630038628ddbbc1e3dfeb9e0834aca0e5"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/chars/charparts.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/chars/charparts.ts",
+      "source_sha256": "0daadde521142f32cb0dc6e44557f89f2b39dd6d515dcc467776d6fcba150a19"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/chars/faceLight.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/chars/faceLight.ts",
+      "source_sha256": "83e6bc352954c271dec5c5db18801afbb08b93267db8bd84a7d3d63e57b4a9db"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/chars/rig.tsx": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/chars/rig.tsx",
+      "source_sha256": "8e259549ce310027a00668295baae18c77a588790b3d68c8448cd8dd9f18a1a8"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/chars_full/charparts.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/chars_full/charparts.ts",
+      "source_sha256": "5dd8617f9429315f05a7c4ed4f28dfa8f82b80bd311f8df6ee9f383cd5dab0d8"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/chars_full/faceLight.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/chars_full/faceLight.ts",
+      "source_sha256": "121b1a186769b2c9af723013b44b043a293c9730e3569e1c3385ddec38ebc820"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/chars_full/rig.tsx": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/chars_full/rig.tsx",
+      "source_sha256": "60d2986212ec6c1e7370f6ef9aa42b7f01ff754f8947aa2fed5a3226db785d42"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/check/check_framing.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/check/check_framing.ts",
+      "source_sha256": "d7ac287e33ab32769a6b05bd04c28e0598503ec6cc00ef94eb881d3533c22cb5"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/check/check_logic.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/check/check_logic.ts",
+      "source_sha256": "96d209586ebf0985b82445fe4e77edae240beaa48b6987f76045dc1d996d4949"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/check/gates.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/check/gates.ts",
+      "source_sha256": "611c7af4fa4020cf8d6abea3e9d6ff8578a83ba43521bcd132fe3996d4d19bd6"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/core/clock.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/core/clock.ts",
+      "source_sha256": "cf869b0e5e34e73127d1857782e4e6e4d249146f379c0c7a3a64edb544a1bc34"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/core/staging.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/core/staging.ts",
+      "source_sha256": "4fd9dea218b9ec6631522fc8493a8648f894bd879b798e3a10e171caec1cccd6"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/kits/downtown/street.tsx": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/kits/downtown/street.tsx",
+      "source_sha256": "4274418f478eeace1198ee16d420dee5f41364364e5654d8b044effbc1737d8d"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/kits/downtown/town.tsx": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/kits/downtown/town.tsx",
+      "source_sha256": "deb2c339cd5f15f9faa22fcf86fffbf49f70ad3126d63fab7f62c3675ca7e048"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/kits/downtown/townData.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/kits/downtown/townData.ts",
+      "source_sha256": "01ebd8a7a78312874cc135887634a24c3cc5090c8705001a5df6f2c7de27fee2"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/kits/grocery/store.tsx": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/kits/grocery/store.tsx",
+      "source_sha256": "ac10901f0b7c21743acd9c9e8b473faaaf86db57da6346b416de530765f00d8c"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/look/draw.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/look/draw.ts",
+      "source_sha256": "504c68679d01a6f0a506708f61d8a77f98832b6b034795f5c716018b809fa051"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/look/ink.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/look/ink.ts",
+      "source_sha256": "33a8b87208bd235a4cd5745c4aa8e47aed3ff380143984bc2df1a249839f596c"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/look/look.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/look/look.ts",
+      "source_sha256": "3240e6c4e56f5988d77554a173297c0c04a37e1e8f2c4085ece5383ad4ac2fda"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/look/premium.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/look/premium.ts",
+      "source_sha256": "098e3bf1c480a433c865530da08914f0dc38b0d7d285fbc29c02ce82a472a778"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/render/Video.tsx": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/render/Video.tsx",
+      "source_sha256": "a1102a2dfbcd8d449bf24ed9dc01a59c371e1a8f7d56897629c4d06d0c1d81f7"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/tools/align.py": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/tools/align.py",
+      "source_sha256": "fb381eaf256e4f42f45685989804fe144eb91ab6b578b301b106651d4036a668"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/tools/audio_mix.py": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/tools/audio_mix.py",
+      "source_sha256": "d6311d7e07352082cc38772ec3fb072f38aac7f1a50046f5c300473bfa68e27c"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/tools/media_common.py": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/tools/media_common.py",
+      "source_sha256": "c44a43b32b8ec6cf28a690f48d09ce7f297953eac4d1a641da9163ee5417891e"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/tools/qa_video.py": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/tools/qa_video.py",
+      "source_sha256": "89707bfaf1428f4763851a2d7dfd1db42a5dd6fd9c9a4a3d9218435aa6314dbe"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/tools/sbs.py": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/tools/sbs.py",
+      "source_sha256": "93d7aa982773d6e30ba9a1d36d6e19a9771f2bed3e6451705dd3b7690852da6b"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/tools/sheet.py": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/tools/sheet.py",
+      "source_sha256": "be65c05fb39cafe1171dfb55313643a83eaf5c7c99956d8ff27cf10b9b97a17d"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/tools/stills.mjs": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/tools/stills.mjs",
+      "source_sha256": "29f6c26a08dafdb6ba9ca198688a84b8f231ce0aa500209d1e9cfc365acd59fa"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/tools/stills.sh": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/tools/stills.sh",
+      "source_sha256": "59271be02b01f94a04d7381d2d19e927d768028b2b1e274f09a5a8d1ece1a250"
+    },
+    ".agents/skills/ricksclips-video/code/src/engine/tools/timeline.py": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/engine/tools/timeline.py",
+      "source_sha256": "aa70029abd339e8b7c732799c8474590bac7c3163c5423501d1a04d9f6e6764c"
+    },
+    ".agents/skills/ricksclips-video/code/src/index.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/index.ts",
+      "source_sha256": "2e0e358282a1b998a65387c653b97c2bb2eb7aae94cf200fc0b8d919f7be73a6"
+    },
+    ".agents/skills/ricksclips-video/code/src/videos/01_example/ENGINE": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/videos/01_example/ENGINE",
+      "source_sha256": "f8a3e8554176f0bcbae48316a4ea43438a62c2b15046a483c93b73a88f8abc92"
+    },
+    ".agents/skills/ricksclips-video/code/src/videos/01_example/VERSION": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/videos/01_example/VERSION",
+      "source_sha256": "2d27fbdf4e8ca207afbfa388ca9172fbcc6c70e534af2476b3b704f87debadcf"
+    },
+    ".agents/skills/ricksclips-video/code/src/videos/01_example/look.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/videos/01_example/look.ts",
+      "source_sha256": "0d9568aa392520add43d66be88f314e1a982ba6f09d167346b5b520eb7fdde6e"
+    },
+    ".agents/skills/ricksclips-video/code/src/videos/01_example/set.tsx": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/videos/01_example/set.tsx",
+      "source_sha256": "369f50c81d6b084b400c0bc0b52c9601a86f79bb7f5e1bbdc5c5ee3e53bd225b"
+    },
+    ".agents/skills/ricksclips-video/code/src/videos/01_example/solids.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/videos/01_example/solids.ts",
+      "source_sha256": "4c83d68902ca28cbef1ba0206e435189a02aedf0e7004af0f3eb9803f58bb4a7"
+    },
+    ".agents/skills/ricksclips-video/code/src/videos/01_example/stage.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/videos/01_example/stage.ts",
+      "source_sha256": "feff5d7e994c0b93a25f01af30d71b7abbefb2e892d6d686446aaae0425cb4da"
+    },
+    ".agents/skills/ricksclips-video/code/src/videos/01_example/takes.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/videos/01_example/takes.ts",
+      "source_sha256": "66fdc8aa49003f8a0acd211d3e7b2e5248c63ebe67b94c745a14a970262b0bba"
+    },
+    ".agents/skills/ricksclips-video/code/src/videos/01_example/timeline.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/videos/01_example/timeline.ts",
+      "source_sha256": "dffc6019085b1994cc3d5d70682ad3c70f919e1cdad36fcf13028eb6af8cc332"
+    },
+    ".agents/skills/ricksclips-video/code/src/videos/01_example/tsconfig.json": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/videos/01_example/tsconfig.json",
+      "source_sha256": "79d70db38b2efee8f8b17a4467540a1c12ccda7bf73b66bac9ff72885e05a3b8"
+    },
+    ".agents/skills/ricksclips-video/code/src/videos/_template/ENGINE": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/videos/_template/ENGINE",
+      "source_sha256": "f8a3e8554176f0bcbae48316a4ea43438a62c2b15046a483c93b73a88f8abc92"
+    },
+    ".agents/skills/ricksclips-video/code/src/videos/_template/VERSION": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/videos/_template/VERSION",
+      "source_sha256": "2d27fbdf4e8ca207afbfa388ca9172fbcc6c70e534af2476b3b704f87debadcf"
+    },
+    ".agents/skills/ricksclips-video/code/src/videos/_template/look.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/videos/_template/look.ts",
+      "source_sha256": "0d9568aa392520add43d66be88f314e1a982ba6f09d167346b5b520eb7fdde6e"
+    },
+    ".agents/skills/ricksclips-video/code/src/videos/_template/set.tsx": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/videos/_template/set.tsx",
+      "source_sha256": "369f50c81d6b084b400c0bc0b52c9601a86f79bb7f5e1bbdc5c5ee3e53bd225b"
+    },
+    ".agents/skills/ricksclips-video/code/src/videos/_template/solids.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/videos/_template/solids.ts",
+      "source_sha256": "4c83d68902ca28cbef1ba0206e435189a02aedf0e7004af0f3eb9803f58bb4a7"
+    },
+    ".agents/skills/ricksclips-video/code/src/videos/_template/stage.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/videos/_template/stage.ts",
+      "source_sha256": "feff5d7e994c0b93a25f01af30d71b7abbefb2e892d6d686446aaae0425cb4da"
+    },
+    ".agents/skills/ricksclips-video/code/src/videos/_template/takes.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/videos/_template/takes.ts",
+      "source_sha256": "66fdc8aa49003f8a0acd211d3e7b2e5248c63ebe67b94c745a14a970262b0bba"
+    },
+    ".agents/skills/ricksclips-video/code/src/videos/_template/timeline.ts": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/videos/_template/timeline.ts",
+      "source_sha256": "dffc6019085b1994cc3d5d70682ad3c70f919e1cdad36fcf13028eb6af8cc332"
+    },
+    ".agents/skills/ricksclips-video/code/src/videos/_template/tsconfig.json": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/src/videos/_template/tsconfig.json",
+      "source_sha256": "79d70db38b2efee8f8b17a4467540a1c12ccda7bf73b66bac9ff72885e05a3b8"
+    },
+    ".agents/skills/ricksclips-video/code/tests/test_media_tools.py": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/tests/test_media_tools.py",
+      "source_sha256": "a5e5b45a8a0874b9d1e92544bde37febd4f85eaa5a2685da62cf20494e2ebea4"
+    },
+    ".agents/skills/ricksclips-video/code/tsconfig.json": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/code/tsconfig.json",
+      "source_sha256": "55d9b3c6ba02c66ca473fee038f5a79baa527e87978eb5938e9d6fa7e655174a"
+    },
+    ".agents/skills/ricksclips-video/library/characters/CHARACTERS.md": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/library/characters/CHARACTERS.md",
+      "source_sha256": "fd4e502e3ad2e52d454ca60e53bb1bddbcb5841a7ced90f811bed87151008375"
+    },
+    ".agents/skills/ricksclips-video/library/characters/characters.json": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/library/characters/characters.json",
+      "source_sha256": "8c7ed86becbbfb5c489b5f74c28f3cd7d9d6cf02196a0b2ec40c579a52640ffb"
+    },
+    ".agents/skills/ricksclips-video/library/environments/ENVIRONMENTS.md": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/library/environments/ENVIRONMENTS.md",
+      "source_sha256": "64c5b297128defb34fdd07f491cf1a6e1b52309561a6d5db9ab78fd157113c92"
+    },
+    ".agents/skills/ricksclips-video/references/01_WORKFLOW.md": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/references/01_WORKFLOW.md",
+      "source_sha256": "f28faa648412d17a3b528dee46a5ddc31e668f2c1a075d3c69473b9393f45f66"
+    },
+    ".agents/skills/ricksclips-video/references/02_STORY_FORMULA.md": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/references/02_STORY_FORMULA.md",
+      "source_sha256": "ccf4b81cf1f034b304b9103deaf16ad4bc2bb18fc0efa077c7550392dd6716c9"
+    },
+    ".agents/skills/ricksclips-video/references/03_CAMERA_GRAMMAR.md": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/references/03_CAMERA_GRAMMAR.md",
+      "source_sha256": "71230e9f4c8fb6c13bd1ec8475b694427237d9d10cb68c5734890222139b809a"
+    },
+    ".agents/skills/ricksclips-video/references/04_SHAPE_GUIDE.md": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/references/04_SHAPE_GUIDE.md",
+      "source_sha256": "6c4125d80c3f711e846dbb01dd43bdbd71790c0efd1c80eff5c48cb46442367a"
+    },
+    ".agents/skills/ricksclips-video/references/05_AGENT_TEAM.md": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/references/05_AGENT_TEAM.md",
+      "source_sha256": "0e989c7bb297434ca83f548127c9bee75ef2072bce0ece6793d6f1c23009b7d0"
+    },
+    ".agents/skills/ricksclips-video/references/06_CHECKS.md": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/references/06_CHECKS.md",
+      "source_sha256": "042794b0104dd255e886475f3d7268aebd697534f7af46704985533d1fbd6d29"
+    },
+    ".agents/skills/ricksclips-video/references/07_BASIC_LIGHT.md": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/references/07_BASIC_LIGHT.md",
+      "source_sha256": "ee9174a7f2569aa0345b4fc7dd49f327f349bd927ced64634d143d93a85581c2"
+    },
+    ".agents/skills/ricksclips-video/references/08_PREMIUM_LIGHT.md": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/references/08_PREMIUM_LIGHT.md",
+      "source_sha256": "58c5108344e422d0d6e8833ad879a34eb8901ffe873d1ac8e52b11a7835f7100"
+    },
+    ".agents/skills/ricksclips-video/references/09_AUDIO_AND_FINISH.md": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/ricksclips-video/references/09_AUDIO_AND_FINISH.md",
+      "source_sha256": "7f3d4c8ee1ae4d1f6da10c1a6b919e98ded4d9617ef7bacd03fb89f3d05d1654"
+    },
+    ".agents/skills/story-short-voice/references/roblox-style.md": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/roblox-style-voice/SKILL.md",
+      "source_sha256": "dea9c3f7af97b4b82e9017ef091801107005380c115dc4e56fd37c1012a2038d"
+    },
+    ".agents/skills/story-short-voice/assets/roblox-voice-reference.mp3": {
+      "source_workspace": "ricksclips",
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_path": ".agents/skills/roblox-style-voice/assets/voice-reference.mp3",
+      "source_sha256": "a23459e4e691b93d13501aa3b98e71802f7ef26b868f2b48cf399ff91e2277e5"
     }
   },
   "external_source_references": [
@@ -2019,6 +2891,393 @@
     {
       "document": ".agents/support/subtitles/references/input-format.md",
       "source_path": ".agents/skills/microdrama-subtitles/SKILL.md"
+    }
+  ],
+  "generic_extension": {
+    "source_revision": "6c1e782a9f30855a8279a12b140237babb6d36b6",
+    "skills": [
+      "film-production",
+      "hyperframes",
+      "hyperframes-cli",
+      "hyperframes-studio",
+      "seedance-acting-console",
+      "seedream-character-outfit",
+      "seedream-character-sheet",
+      "seedream-location-asset",
+      "setup",
+      "update"
+    ],
+    "scope": "Generic reuse with destination portability fixes only."
+  },
+  "skill_syncs": [
+    {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_pr": 31,
+      "source_revision": "f7b43ff0db816f098a6c618636b9b0c051295137",
+      "base_revision": "6c1e782a9f30855a8279a12b140237babb6d36b6",
+      "added_skills": [
+        "illustrated-story-short",
+        "narrated-animated-short",
+        "story-short-voice"
+      ],
+      "updated_skills": [
+        "editorial-review",
+        "seedance-shot-design"
+      ],
+      "adapted_integration_paths": [
+        ".agents/AGENTS.md",
+        ".agents/contracts/routing.md",
+        ".agents/contracts/workspace-scope.md",
+        ".agents/skills/hyperframes/SKILL.md"
+      ]
+    }
+  ],
+  "local_imports": [
+    {
+      "source_workspace": "ricksclips",
+      "source_type": "local-unversioned",
+      "snapshot_sha256": "d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "source_files": {
+        ".agents/skills/seed3d/SKILL.md": {
+          "sha256": "fae78faa7e6740e5c67b76552bf764b6bb9b7ec1d2c05f4bc45944eaa908e0d2",
+          "mode": 420
+        },
+        ".agents/skills/seed3d/references/api.md": {
+          "sha256": "3704919c9a025c364d9aacadaa2bb252480034bf31330a20d6a9104da5cff147",
+          "mode": 420
+        },
+        ".agents/skills/seed3d/scripts/seed3d.sh": {
+          "sha256": "a299afe711b05d3aaf131914b458390481f392f6abace81f3c26a3b6880208ee",
+          "mode": 493
+        },
+        ".agents/skills/seed3d/tests/test_seed3d.py": {
+          "sha256": "9f27c653b6365887d2aae91889af31ac35ef70f62528515cbf1c0c531bc4842b",
+          "mode": 420
+        },
+        ".agents/skills/roblox-style-voice/SKILL.md": {
+          "sha256": "dea9c3f7af97b4b82e9017ef091801107005380c115dc4e56fd37c1012a2038d",
+          "mode": 420
+        },
+        ".agents/skills/roblox-style-voice/assets/voice-reference.mp3": {
+          "sha256": "a23459e4e691b93d13501aa3b98e71802f7ef26b868f2b48cf399ff91e2277e5",
+          "mode": 420
+        },
+        ".agents/skills/roblox-style-voice/references/seed-tts-3.md": {
+          "sha256": "47f6425c56a3ac88dfbe55f8a6670657339692b39a92a1dccc45e2106083c4f0",
+          "mode": 420
+        },
+        ".agents/skills/ricksclips-video/SKILL.md": {
+          "sha256": "a4426f8dae82832494ba90b59079bc0ad36ce583389fef69c1595490007c2e51",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/CODE_README.md": {
+          "sha256": "8e06feef01a44bd2a9afc3ef7e7e28fee24b1ea88ff81020c54618aa04c462d5",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/package.json": {
+          "sha256": "5dcffa3857234b068508abf7c9796db89d21689f916e0ccd88815818a2100441",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/remotion.config.ts": {
+          "sha256": "cc2c2295a61ad8e51833f96a88174e55af6a8f636e6907042880364dea19822b",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/render.command": {
+          "sha256": "ab46ac916f206b39af9bded9cf66808cd921af3112a6b84552a372f4d53071e9",
+          "mode": 457
+        },
+        ".agents/skills/ricksclips-video/code/src/Root.tsx": {
+          "sha256": "56cd93ff3debd4b575968433bdc907c3387e6034d00bbad5e0d1dd8d91c09ba2",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/VERSION": {
+          "sha256": "81db67b6a5702b9b68f0016f061c409bf3fb16d062fc854d1b424bb4e9c28c56",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/camera/camera.ts": {
+          "sha256": "cbf85e315f770dc980b5faa0e4073f26f90393c94235e38a0e1d1c2a177c8059",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/camera/takes_api.ts": {
+          "sha256": "38d3917184ab509a0cc4de24404ded3630038628ddbbc1e3dfeb9e0834aca0e5",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/chars/charparts.ts": {
+          "sha256": "0daadde521142f32cb0dc6e44557f89f2b39dd6d515dcc467776d6fcba150a19",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/chars/faceLight.ts": {
+          "sha256": "83e6bc352954c271dec5c5db18801afbb08b93267db8bd84a7d3d63e57b4a9db",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/chars/rig.tsx": {
+          "sha256": "8e259549ce310027a00668295baae18c77a588790b3d68c8448cd8dd9f18a1a8",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/chars_full/charparts.ts": {
+          "sha256": "5dd8617f9429315f05a7c4ed4f28dfa8f82b80bd311f8df6ee9f383cd5dab0d8",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/chars_full/faceLight.ts": {
+          "sha256": "121b1a186769b2c9af723013b44b043a293c9730e3569e1c3385ddec38ebc820",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/chars_full/rig.tsx": {
+          "sha256": "60d2986212ec6c1e7370f6ef9aa42b7f01ff754f8947aa2fed5a3226db785d42",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/check/check_framing.ts": {
+          "sha256": "d7ac287e33ab32769a6b05bd04c28e0598503ec6cc00ef94eb881d3533c22cb5",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/check/check_logic.ts": {
+          "sha256": "96d209586ebf0985b82445fe4e77edae240beaa48b6987f76045dc1d996d4949",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/check/gates.ts": {
+          "sha256": "611c7af4fa4020cf8d6abea3e9d6ff8578a83ba43521bcd132fe3996d4d19bd6",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/core/clock.ts": {
+          "sha256": "cf869b0e5e34e73127d1857782e4e6e4d249146f379c0c7a3a64edb544a1bc34",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/core/staging.ts": {
+          "sha256": "4fd9dea218b9ec6631522fc8493a8648f894bd879b798e3a10e171caec1cccd6",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/kits/downtown/street.tsx": {
+          "sha256": "4274418f478eeace1198ee16d420dee5f41364364e5654d8b044effbc1737d8d",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/kits/downtown/town.tsx": {
+          "sha256": "deb2c339cd5f15f9faa22fcf86fffbf49f70ad3126d63fab7f62c3675ca7e048",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/kits/downtown/townData.ts": {
+          "sha256": "01ebd8a7a78312874cc135887634a24c3cc5090c8705001a5df6f2c7de27fee2",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/kits/grocery/store.tsx": {
+          "sha256": "ac10901f0b7c21743acd9c9e8b473faaaf86db57da6346b416de530765f00d8c",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/look/draw.ts": {
+          "sha256": "504c68679d01a6f0a506708f61d8a77f98832b6b034795f5c716018b809fa051",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/look/ink.ts": {
+          "sha256": "33a8b87208bd235a4cd5745c4aa8e47aed3ff380143984bc2df1a249839f596c",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/look/look.ts": {
+          "sha256": "3240e6c4e56f5988d77554a173297c0c04a37e1e8f2c4085ece5383ad4ac2fda",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/look/premium.ts": {
+          "sha256": "098e3bf1c480a433c865530da08914f0dc38b0d7d285fbc29c02ce82a472a778",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/render/Video.tsx": {
+          "sha256": "a1102a2dfbcd8d449bf24ed9dc01a59c371e1a8f7d56897629c4d06d0c1d81f7",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/tools/align.py": {
+          "sha256": "fb381eaf256e4f42f45685989804fe144eb91ab6b578b301b106651d4036a668",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/tools/audio_mix.py": {
+          "sha256": "d6311d7e07352082cc38772ec3fb072f38aac7f1a50046f5c300473bfa68e27c",
+          "mode": 420
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/tools/media_common.py": {
+          "sha256": "c44a43b32b8ec6cf28a690f48d09ce7f297953eac4d1a641da9163ee5417891e",
+          "mode": 420
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/tools/qa_video.py": {
+          "sha256": "89707bfaf1428f4763851a2d7dfd1db42a5dd6fd9c9a4a3d9218435aa6314dbe",
+          "mode": 420
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/tools/sbs.py": {
+          "sha256": "93d7aa982773d6e30ba9a1d36d6e19a9771f2bed3e6451705dd3b7690852da6b",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/tools/sheet.py": {
+          "sha256": "be65c05fb39cafe1171dfb55313643a83eaf5c7c99956d8ff27cf10b9b97a17d",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/tools/stills.mjs": {
+          "sha256": "29f6c26a08dafdb6ba9ca198688a84b8f231ce0aa500209d1e9cfc365acd59fa",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/tools/stills.sh": {
+          "sha256": "59271be02b01f94a04d7381d2d19e927d768028b2b1e274f09a5a8d1ece1a250",
+          "mode": 448
+        },
+        ".agents/skills/ricksclips-video/code/src/engine/tools/timeline.py": {
+          "sha256": "aa70029abd339e8b7c732799c8474590bac7c3163c5423501d1a04d9f6e6764c",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/index.ts": {
+          "sha256": "2e0e358282a1b998a65387c653b97c2bb2eb7aae94cf200fc0b8d919f7be73a6",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/videos/01_example/ENGINE": {
+          "sha256": "f8a3e8554176f0bcbae48316a4ea43438a62c2b15046a483c93b73a88f8abc92",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/videos/01_example/VERSION": {
+          "sha256": "2d27fbdf4e8ca207afbfa388ca9172fbcc6c70e534af2476b3b704f87debadcf",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/videos/01_example/look.ts": {
+          "sha256": "0d9568aa392520add43d66be88f314e1a982ba6f09d167346b5b520eb7fdde6e",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/videos/01_example/set.tsx": {
+          "sha256": "369f50c81d6b084b400c0bc0b52c9601a86f79bb7f5e1bbdc5c5ee3e53bd225b",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/videos/01_example/solids.ts": {
+          "sha256": "4c83d68902ca28cbef1ba0206e435189a02aedf0e7004af0f3eb9803f58bb4a7",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/videos/01_example/stage.ts": {
+          "sha256": "feff5d7e994c0b93a25f01af30d71b7abbefb2e892d6d686446aaae0425cb4da",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/videos/01_example/takes.ts": {
+          "sha256": "66fdc8aa49003f8a0acd211d3e7b2e5248c63ebe67b94c745a14a970262b0bba",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/videos/01_example/timeline.ts": {
+          "sha256": "dffc6019085b1994cc3d5d70682ad3c70f919e1cdad36fcf13028eb6af8cc332",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/videos/01_example/tsconfig.json": {
+          "sha256": "79d70db38b2efee8f8b17a4467540a1c12ccda7bf73b66bac9ff72885e05a3b8",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/videos/_template/ENGINE": {
+          "sha256": "f8a3e8554176f0bcbae48316a4ea43438a62c2b15046a483c93b73a88f8abc92",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/videos/_template/VERSION": {
+          "sha256": "2d27fbdf4e8ca207afbfa388ca9172fbcc6c70e534af2476b3b704f87debadcf",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/videos/_template/look.ts": {
+          "sha256": "0d9568aa392520add43d66be88f314e1a982ba6f09d167346b5b520eb7fdde6e",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/videos/_template/set.tsx": {
+          "sha256": "369f50c81d6b084b400c0bc0b52c9601a86f79bb7f5e1bbdc5c5ee3e53bd225b",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/videos/_template/solids.ts": {
+          "sha256": "4c83d68902ca28cbef1ba0206e435189a02aedf0e7004af0f3eb9803f58bb4a7",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/videos/_template/stage.ts": {
+          "sha256": "feff5d7e994c0b93a25f01af30d71b7abbefb2e892d6d686446aaae0425cb4da",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/videos/_template/takes.ts": {
+          "sha256": "66fdc8aa49003f8a0acd211d3e7b2e5248c63ebe67b94c745a14a970262b0bba",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/videos/_template/timeline.ts": {
+          "sha256": "dffc6019085b1994cc3d5d70682ad3c70f919e1cdad36fcf13028eb6af8cc332",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/src/videos/_template/tsconfig.json": {
+          "sha256": "79d70db38b2efee8f8b17a4467540a1c12ccda7bf73b66bac9ff72885e05a3b8",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/code/tests/test_media_tools.py": {
+          "sha256": "a5e5b45a8a0874b9d1e92544bde37febd4f85eaa5a2685da62cf20494e2ebea4",
+          "mode": 420
+        },
+        ".agents/skills/ricksclips-video/code/tsconfig.json": {
+          "sha256": "55d9b3c6ba02c66ca473fee038f5a79baa527e87978eb5938e9d6fa7e655174a",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/library/characters/CHARACTERS.md": {
+          "sha256": "fd4e502e3ad2e52d454ca60e53bb1bddbcb5841a7ced90f811bed87151008375",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/library/characters/characters.json": {
+          "sha256": "8c7ed86becbbfb5c489b5f74c28f3cd7d9d6cf02196a0b2ec40c579a52640ffb",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/library/environments/ENVIRONMENTS.md": {
+          "sha256": "64c5b297128defb34fdd07f491cf1a6e1b52309561a6d5db9ab78fd157113c92",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/references/01_WORKFLOW.md": {
+          "sha256": "f28faa648412d17a3b528dee46a5ddc31e668f2c1a075d3c69473b9393f45f66",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/references/02_STORY_FORMULA.md": {
+          "sha256": "ccf4b81cf1f034b304b9103deaf16ad4bc2bb18fc0efa077c7550392dd6716c9",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/references/03_CAMERA_GRAMMAR.md": {
+          "sha256": "71230e9f4c8fb6c13bd1ec8475b694427237d9d10cb68c5734890222139b809a",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/references/04_SHAPE_GUIDE.md": {
+          "sha256": "6c4125d80c3f711e846dbb01dd43bdbd71790c0efd1c80eff5c48cb46442367a",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/references/05_AGENT_TEAM.md": {
+          "sha256": "0e989c7bb297434ca83f548127c9bee75ef2072bce0ece6793d6f1c23009b7d0",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/references/06_CHECKS.md": {
+          "sha256": "042794b0104dd255e886475f3d7268aebd697534f7af46704985533d1fbd6d29",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/references/07_BASIC_LIGHT.md": {
+          "sha256": "ee9174a7f2569aa0345b4fc7dd49f327f349bd927ced64634d143d93a85581c2",
+          "mode": 384
+        },
+        ".agents/skills/ricksclips-video/references/08_PREMIUM_LIGHT.md": {
+          "sha256": "58c5108344e422d0d6e8833ad879a34eb8901ffe873d1ac8e52b11a7835f7100",
+          "mode": 420
+        },
+        ".agents/skills/ricksclips-video/references/09_AUDIO_AND_FINISH.md": {
+          "sha256": "7f3d4c8ee1ae4d1f6da10c1a6b919e98ded4d9617ef7bacd03fb89f3d05d1654",
+          "mode": 420
+        }
+      },
+      "added_skills": [
+        "ricksclips-video",
+        "seed3d"
+      ],
+      "merged_skills": {
+        "roblox-style-voice": "story-short-voice"
+      },
+      "adapted_destination_files": [
+        ".agents/skills/ricksclips-video/SKILL.md",
+        ".agents/skills/ricksclips-video/code/CODE_README.md",
+        ".agents/skills/ricksclips-video/code/package.json",
+        ".agents/skills/ricksclips-video/code/tsconfig.json",
+        ".agents/skills/ricksclips-video/code/src/engine/kits/grocery/store.tsx",
+        ".agents/skills/ricksclips-video/code/src/engine/look/ink.ts",
+        ".agents/skills/ricksclips-video/code/src/engine/render/Video.tsx",
+        ".agents/skills/ricksclips-video/references/01_WORKFLOW.md",
+        ".agents/skills/seed3d/SKILL.md",
+        ".agents/skills/story-short-voice/SKILL.md",
+        ".agents/skills/story-short-voice/evals/evals.json",
+        ".agents/skills/story-short-voice/references/seed-tts-3.md",
+        ".agents/skills/story-short-voice/references/roblox-style.md"
+      ],
+      "generated_destination_files": [
+        ".agents/skills/ricksclips-video/code/package-lock.json",
+        ".agents/skills/story-short-voice/references/voice-presets.md",
+        ".env.example"
+      ]
     }
   ]
 }

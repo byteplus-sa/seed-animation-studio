@@ -1,4 +1,4 @@
-# Animation Skill Routing
+# Installed Skill Routing
 
 Read [workspace scope](workspace-scope.md) first. This table overrides Cinema
 and upstream HyperFrames dispatch instructions in inherited references.
@@ -8,14 +8,28 @@ Choose the narrowest installed capability for the requested result.
 
 | Intent | Installed capability |
 | --- | --- |
+| Explicit RicksClips-style procedural toon short or existing kit project | `ricksclips-video`; opt-in Three.js/Remotion workflow, not an implicit HyperFrames conversion |
+| Seed3D image-to-3D asset, task check or API setup | `seed3d`; preserve its model pin, explicit curl integration and generation authorization |
+| Original narrated editorial-illustration or Zelva-inspired short | `illustrated-story-short`; opt-in creative planning, then `film-production` once if production is authorized |
+| Original narration-led animated short across visual styles | `narrated-animated-short`; narration cues and visual beats, then `film-production` once if production is authorized |
+| Multi-scene or multi-modality registered production | `film-production`; preserve the supplied format, medium and scope |
+| HyperFrames creation, resume, inspection or scoped composition edit | `hyperframes`; route once to the installed owner or domains |
+| Selected HyperFrames commands and diagnostics | `hyperframes-cli`; retain the pinned runtime and privacy controls |
+| Studio layout and collaboration conventions | `hyperframes-studio`; preserve manual edits and project authority |
+| Save or revise nonsensitive local preferences | `setup`; preference saving is not generation authorization |
+| Preview and apply explicitly authorized repository updates | `update`; use the configured destination source and preserve local changes |
 | New brief or directing proposal | `brief-intake` |
 | Premise, outline, treatment or script-led breakdown | `story-development` |
 | Scene writing or a requested craft framework | `scene-craft` |
 | Character objectives, tactics, listening and performance beats | `acting-direction` |
+| Encode supplied performance intent as model-facing cues | `seedance-acting-console`; preserve the performance plan and actual framing |
 | Story bible, mutable state and character knowledge | `series-continuity` |
 | Geometry-only staging and multi-character placement | `blocking-map` |
 | Illustrative stills, textures, cutouts and general image edits | `seedream-prompt` |
 | Bounded image repairs with explicit targets | `seedream-edit` |
+| Character identity reference sheets | `seedream-character-sheet`; preserve requested medium, identity and layout |
+| Outfit changes on an approved character reference | `seedream-character-outfit`; preserve the parent identity and authorized edit scope |
+| Reusable location assets and lighting-state references | `seedream-location-asset`; preserve the requested place and medium |
 | Prop identity views and state variants | `seedream-prop-asset` |
 | Storyboard prompts and panel planning | `seedream-storyboard` |
 | Existing-panel board records, sheets and timed animatics | `scene-board-sheet` |
@@ -25,6 +39,7 @@ Choose the narrowest installed capability for the requested result.
 | Timing, rhythm, holds and transitions in a generated clip | `seedance-pacing-presets` |
 | Spoken dialogue direction and multilingual speech constraints | `seedance-prompt-25-dialogue` |
 | Literal speech text, delivery tags and narration prompting | `seed-tts-3` |
+| Story-short or Roblox-style narration, voice selection, audition or tag-only revision | `story-short-voice`; selectable General Story, Roblox-style or custom voice; preserve approved words, voice and pace |
 | Deterministic composition structure, timeline and media placement | `hyperframes-core` |
 | Atomic motion, choreography, transitions and runtime adapters | `hyperframes-animation` |
 | Seek-safe transforms, paths, masks and keyframe diagnostics | `hyperframes-keyframes` |
@@ -34,22 +49,42 @@ Choose the narrowest installed capability for the requested result.
 | Exact static type, logos, layouts and overlays | `html-graphic-render` |
 | Scoped media conversion, encoding and editing | `ffmpeg` |
 | Explicit prompt QA, strict review or required-rule checks | `prompt-review` |
-| Review of an actual cut with playback evidence | `editorial-review` |
+| Review of an actual Draft, take or cut with playback evidence | `editorial-review`; candidate review does not fabricate a Studio cut snapshot or grant promotion |
 | Sound-post plans and actual listening evidence | `sound-post` |
 | Locked-text SRT/WebVTT with measured timing | `subtitle-sidecars` |
 
 ## Coordination
 
-For an animated story, the caller may sequence brief, story, supplied character
-references, boards and generated-motion prompting within the requested scope.
-For motion graphics, the caller may compose the installed design, core,
-animation and keyframe domains. Neither path is an installed production
-orchestrator. Do not force narrative or acting requirements onto abstract work.
+`film-production` owns a selected registered production lifecycle, regardless
+of the requested medium. Do not rename it or introduce new workflow values
+for repository branding. `hyperframes` routes production to that owner and
+keeps standalone operations scoped to the requested installed domains.
+Keep one canonical brief; do not start a second intake or overwrite manual
+work on resume.
 
-Character creation requiring a dedicated model-sheet workflow, reference-led
-remakes, optional localization packages and complete production automation
-require a separately authorized adaptation. Report the missing role instead
-of invoking an excluded skill.
+The narrated-format skills plan a creative packet, not a replacement lifecycle.
+Use them only for the matching intent, preserving an explicit compatible choice
+or selected unit workflow. A wordless shot or an ordinary live-action film
+keeps its general or specialist route. Planning never starts provider work.
+Illustration, caption styling and open-pace voice presets are not global
+defaults; approved style, framing, language, wording and speed prevail.
+General Story proposes 1.12x; Roblox-style proposes 1.05x only when selected
+and pace is open. Neither preset replaces an approved voice or master.
+
+The RicksClips kit is a separate, explicitly selected local renderer. Copy its
+code into the chosen ignored production folder before editing or installing
+dependencies. Keep its style and timing recipes scoped to that selection.
+Existing registered productions retain their owner and Studio state; kit output
+is an external candidate, not a fabricated Studio snapshot or delivery record.
+Do not add `ricksclips-video` to production workflow enums or silently migrate
+an existing project. Provider operations and audio processing need their own
+authorization; copying the kit does not authorize them.
+
+Composition-only work can use the installed design, core, animation and
+keyframe domains without pretending a specialized upstream workflow is
+installed. Do not force narrative or acting requirements onto abstract work.
+Reference-led remakes, specialized micro-drama, localization and other
+uncataloged workflows remain unavailable. Report any missing required role.
 
 Leaf skills return their work to the caller. Composition hints do not make a
 sibling skill mandatory. Use only assets and tools actually available.

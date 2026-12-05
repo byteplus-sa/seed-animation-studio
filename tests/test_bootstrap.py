@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 import importlib
 import json
 import subprocess
@@ -15,30 +16,45 @@ SKILLS = (
     "brief-intake",
     "editorial-review",
     "ffmpeg",
+    "film-production",
     "html-graphic-render",
+    "hyperframes",
     "hyperframes-animation",
     "hyperframes-audio",
+    "hyperframes-cli",
     "hyperframes-core",
     "hyperframes-creative",
     "hyperframes-keyframes",
     "hyperframes-registry",
+    "hyperframes-studio",
+    "illustrated-story-short",
+    "narrated-animated-short",
     "prompt-review",
+    "ricksclips-video",
     "scene-board-sheet",
     "scene-craft",
     "seed-tts-3",
+    "seed3d",
+    "seedance-acting-console",
     "seedance-camera-presets",
     "seedance-pacing-presets",
     "seedance-prompt",
     "seedance-prompt-25-dialogue",
     "seedance-shot-design",
+    "seedream-character-outfit",
+    "seedream-character-sheet",
     "seedream-edit",
+    "seedream-location-asset",
     "seedream-prompt",
     "seedream-prop-asset",
     "seedream-storyboard",
     "series-continuity",
+    "setup",
     "sound-post",
     "story-development",
+    "story-short-voice",
     "subtitle-sidecars",
+    "update",
 )
 
 
@@ -47,6 +63,7 @@ class AnimationBootstrapTests(unittest.TestCase):
         installed = {
             path.parent.name for path in (ROOT / ".agents/skills").glob("*/SKILL.md")
         }
+        self.assertEqual(len(SKILLS), 44)
         self.assertEqual(installed, set(SKILLS))
 
     def test_catalog_and_lock_match_the_selected_skills(self):
@@ -64,13 +81,65 @@ class AnimationBootstrapTests(unittest.TestCase):
                     alias.resolve(), (ROOT / ".agents/skills" / name).resolve()
                 )
 
-    def test_scope_does_not_claim_an_installed_production_orchestrator(self):
-        scope = (ROOT / ".agents/contracts/workspace-scope.md").read_text()
-        self.assertIn("No production orchestrator is installed", scope)
-        self.assertIn("not installed", scope)
-        self.assertNotIn("film-production", SKILLS)
-        self.assertNotIn("general-video", SKILLS)
-        self.assertNotIn("motion-graphics", SKILLS)
+    def test_production_orchestrator_keeps_its_generic_name(self):
+        catalog = json.loads((ROOT / ".agents/catalog/skills.json").read_text())
+        self.assertEqual(catalog["skills"]["film-production"]["kind"], "orchestrator")
+        for name in ("animation-production", "general-video", "motion-graphics", "micro-drama"):
+            with self.subTest(skill=name):
+                self.assertNotIn(name, catalog["skills"])
+                self.assertFalse((ROOT / ".agents/skills" / name).exists())
+        self.assertFalse((ROOT / ".agents/contracts/animation-direction.md").exists())
+
+    def test_generic_production_preserves_each_requested_medium(self):
+        scripts = str(ROOT / ".agents/scripts")
+        sys.path.insert(0, scripts)
+        self.addCleanup(sys.path.remove, scripts)
+        profiles = importlib.import_module("production_profiles")
+        for medium in ("photographic live action", "2D animation", "stylized 3D"):
+            with self.subTest(medium=medium):
+                brief = profiles.resolve_brief(
+                    {"production": {"medium": medium}}, workflow="film-production"
+                )
+                self.assertEqual(brief["workflow"], "film-production")
+                self.assertEqual(brief["production"]["medium"], medium)
+        with self.assertRaisesRegex(ValueError, "Unsupported workflow"):
+            profiles.resolve_brief({}, workflow="animation-production")
+
+    def test_existing_profiles_and_schemas_keep_source_compatibility(self):
+        manifest = json.loads((ROOT / ".agents/catalog/migration.json").read_text())
+        source_hashes = {
+            ".agents/catalog/production-profiles.json":
+                "a69b1433dd5884f6c2f8a6b88c596a3d57316972bd47712c4d650e11497fb119",
+            ".agents/scripts/production_profiles.py":
+                "4f4f18296648ba5e7051169ed03f3098de6125163eedc620d927337abaa4282d",
+            ".agents/contracts/schemas/production.schema.json":
+                "890a4080c149791d42624b41fa664928b8883bbfc8326da75ac2dfed08664b8c",
+        }
+        for relative, source_hash in source_hashes.items():
+            with self.subTest(path=relative):
+                self.assertEqual(
+                    hashlib.sha256((ROOT / relative).read_bytes()).hexdigest(),
+                    source_hash,
+                )
+                self.assertEqual(
+                    manifest["imported_files"][relative]["source_sha256"],
+                    source_hash,
+                )
+
+    def test_asset_and_performance_entrypoints_keep_source_content(self):
+        manifest = json.loads((ROOT / ".agents/catalog/migration.json").read_text())
+        for name in (
+            "seedream-character-sheet",
+            "seedream-character-outfit",
+            "seedream-location-asset",
+            "seedance-acting-console",
+        ):
+            relative = f".agents/skills/{name}/SKILL.md"
+            with self.subTest(skill=name):
+                self.assertEqual(
+                    hashlib.sha256((ROOT / relative).read_bytes()).hexdigest(),
+                    manifest["imported_files"][relative]["source_sha256"],
+                )
 
     def test_update_source_targets_animation_studio(self):
         source = json.loads(

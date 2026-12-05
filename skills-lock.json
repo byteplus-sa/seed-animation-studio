@@ -24,7 +24,7 @@
       "source": "./local",
       "sourceType": "local",
       "skillPath": ".agents/skills/editorial-review/SKILL.md",
-      "computedHash": "c762dac1854ffe01d63043c59df88a24a620743bcb5978fd24c7b5121a94a79f"
+      "computedHash": "70233a41254a9be6cc7f230f45fbf1fd1a0fe7763f01adc13419726397285348"
     },
     "ffmpeg": {
       "source": "digitalsamba/claude-code-video-toolkit",
@@ -32,11 +32,23 @@
       "skillPath": ".agents/skills/ffmpeg/SKILL.md",
       "computedHash": "8d5161a994a722d3da88e1183d73bcc2b024291f2773c7e9036b602da2ad579e"
     },
+    "film-production": {
+      "source": "./local",
+      "sourceType": "local",
+      "skillPath": ".agents/skills/film-production/SKILL.md",
+      "computedHash": "a32a599e69cc019573291aadb2bf043f33718743aa5751db783793394196b63e"
+    },
     "html-graphic-render": {
       "source": "./local",
       "sourceType": "local",
       "skillPath": ".agents/skills/html-graphic-render/SKILL.md",
       "computedHash": "e173c6a4fa705fb8207d20d6d847b1424513660cbed04dc167ccd15d5eb544bc"
+    },
+    "hyperframes": {
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github",
+      "skillPath": "skills/hyperframes/SKILL.md",
+      "computedHash": "a277e9e46b3b5b8619639a353a4af3f46f8ae4f2e622ba802d5af730d135f410"
     },
     "hyperframes-animation": {
       "source": "heygen-com/hyperframes",
@@ -49,6 +61,12 @@
       "sourceType": "github",
       "skillPath": "skills/hyperframes-audio/SKILL.md",
       "computedHash": "03007db5f0ea61f093c401f681e30d686c4a490f7462c6fd34949722e881b278"
+    },
+    "hyperframes-cli": {
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github",
+      "skillPath": "skills/hyperframes-cli/SKILL.md",
+      "computedHash": "f722ee03ba20a3a8c6d2ba200729230e0245827a3178a02ef56e8b4b92c92a4e"
     },
     "hyperframes-core": {
       "source": "heygen-com/hyperframes",
@@ -74,17 +92,41 @@
       "skillPath": "skills/hyperframes-registry/SKILL.md",
       "computedHash": "f1925b202cabd125b509658b11db593b55340b1926ecb056fc31aa4233a2b4f6"
     },
+    "hyperframes-studio": {
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github",
+      "skillPath": "skills/hyperframes-studio/SKILL.md",
+      "computedHash": "7449da3952155e40e7d76fc29d4415b4030ab6f7f3ff9c3b94fa1b159cad46c4"
+    },
+    "illustrated-story-short": {
+      "source": "./local",
+      "sourceType": "local",
+      "skillPath": ".agents/skills/illustrated-story-short/SKILL.md",
+      "computedHash": "40bffdba0736fb20f5ad5a2f1724a680dd395da69286491f9bbd6e482a1a3137"
+    },
+    "narrated-animated-short": {
+      "source": "./local",
+      "sourceType": "local",
+      "skillPath": ".agents/skills/narrated-animated-short/SKILL.md",
+      "computedHash": "bb8a0a217c40be373f8c05a63454ec5366e2abc8b9121f2a781148dca2730c69"
+    },
     "prompt-review": {
       "source": "./local",
       "sourceType": "local",
       "skillPath": ".agents/skills/prompt-review/SKILL.md",
-      "computedHash": "53d0b9cd6e21876015dd41c35d6e1dfb713b227f3d4e3603d2e33af1e2ca7381"
+      "computedHash": "a17dfe33b75e207301d6f7c057711203e38aeb3b615ef35f5dbd20f8c5758f1b"
+    },
+    "ricksclips-video": {
+      "source": "./local",
+      "sourceType": "local",
+      "skillPath": ".agents/skills/ricksclips-video/SKILL.md",
+      "computedHash": "27e136254c9002657c9c5d3ba3f10d73aa740af10222268abd7a0c8444edb2ad"
     },
     "scene-board-sheet": {
       "source": "./local",
       "sourceType": "local",
       "skillPath": ".agents/skills/scene-board-sheet/SKILL.md",
-      "computedHash": "15539207a3f029df0436f44c1173a12d5d3c5ebe9c384b870c28ec5d3ba7ace6"
+      "computedHash": "9727d79e8042e88faced1b51630ed0e0ceebb4786b407b9b5e7c19b195092f2c"
     },
     "scene-craft": {
       "source": "./local",
@@ -98,6 +140,18 @@
       "skillPath": ".agents/skills/seed-tts-3/SKILL.md",
       "computedHash": "18d01d6068fdd8b5add71124580b00edb36f5b82cc61ee92e365b54279038eee",
       "sourceNotes": "Adapted from a user-supplied consolidated prompting bundle, original supplied entrypoint SHA-256 d2e651239e9a44b85b0bdfc7446081d7e72fb6a6039b65062e07b65c62b9a6c2. Two internal-only reference links omitted; tag revision 52 and language revision 135 snapshots checked on 2026-11-13 retained. Peer-reviewed literal-bracket clarification is a local overlay; computedHash records the reviewed entrypoint, not the original source. Prompt-only, no API calls, audio generation, training or script contracts; explicit Seed TTS 3 routing preserves existing audio defaults. Manual maintenance outside automated sync allowlists."
+    },
+    "seed3d": {
+      "source": "./local",
+      "sourceType": "local",
+      "skillPath": ".agents/skills/seed3d/SKILL.md",
+      "computedHash": "fcb6444285762afb6e288a1629cf8c8fe75d0803f5c7d130ee9e65dc776c8df3"
+    },
+    "seedance-acting-console": {
+      "source": "./local",
+      "sourceType": "local",
+      "skillPath": ".agents/skills/seedance-acting-console/SKILL.md",
+      "computedHash": "c5b86a8cf90423a305c1250ab5af1929256cb883475d3354c72a9fc165a1bad5"
     },
     "seedance-camera-presets": {
       "source": "./local",
@@ -127,13 +181,31 @@
       "source": "./local",
       "sourceType": "local",
       "skillPath": ".agents/skills/seedance-shot-design/SKILL.md",
-      "computedHash": "00f91c674b1698a796e2fdf002a10cac9dd64af4078bed9b3270e65f2492efca"
+      "computedHash": "630faa08c64621c9a2a6957d4e64876b65036241a57fb41c8c72ed1619f53f1b"
+    },
+    "seedream-character-outfit": {
+      "source": "./local",
+      "sourceType": "local",
+      "skillPath": ".agents/skills/seedream-character-outfit/SKILL.md",
+      "computedHash": "64b11b44f8caf535b70e1e50dc297eba4b403ef3974a3feb88bc100177635198"
+    },
+    "seedream-character-sheet": {
+      "source": "./local",
+      "sourceType": "local",
+      "skillPath": ".agents/skills/seedream-character-sheet/SKILL.md",
+      "computedHash": "0e856bbbe451b28771eed0dcb5afc6f69cf3410653e5af78bc728438a5c0d007"
     },
     "seedream-edit": {
       "source": "./local",
       "sourceType": "local",
       "skillPath": ".agents/skills/seedream-edit/SKILL.md",
       "computedHash": "e72c8ae961117cd802d90315b91866bbf8ee9abac121a6fe170e5186b11ffc5a"
+    },
+    "seedream-location-asset": {
+      "source": "./local",
+      "sourceType": "local",
+      "skillPath": ".agents/skills/seedream-location-asset/SKILL.md",
+      "computedHash": "97f8cefd66df005979d5324ddc1c4207487098273ab991073e61c269901afb45"
     },
     "seedream-prompt": {
       "source": "./local",
@@ -159,6 +231,13 @@
       "skillPath": ".agents/skills/series-continuity/SKILL.md",
       "computedHash": "215ecef60aba85d7f62fe00999f389c0775c4e13afab4f49091f556cc63e0ce4"
     },
+    "setup": {
+      "source": "./local",
+      "sourceType": "local",
+      "skillPath": ".agents/skills/setup/SKILL.md",
+      "sourceNotes": "Project-local preference onboarding, not global configuration or production authorization.",
+      "computedHash": "bed54a2aaf0621db463fd9c0dca56cf77f0192e5f6e04869c219abb11b29da80"
+    },
     "sound-post": {
       "source": "./local",
       "sourceType": "local",
@@ -171,11 +250,24 @@
       "skillPath": ".agents/skills/story-development/SKILL.md",
       "computedHash": "bca7981714bc9f009809ca6704ae358e40f1288ecb2f75b43c76c7e07dc9ddba"
     },
+    "story-short-voice": {
+      "source": "./local",
+      "sourceType": "local",
+      "skillPath": ".agents/skills/story-short-voice/SKILL.md",
+      "computedHash": "26cacf7846b989649df5feacdb6a08116b0967c91cc9e390a1f2cefabc73a382"
+    },
     "subtitle-sidecars": {
       "source": "./local",
       "sourceType": "local",
       "skillPath": ".agents/skills/subtitle-sidecars/SKILL.md",
       "computedHash": "9b8b581a08411a2e65a2cf6cd4169c89a4ac054a9c9a72bf157ba0a5a699c4e0"
+    },
+    "update": {
+      "source": "./local",
+      "sourceType": "local",
+      "skillPath": ".agents/skills/update/SKILL.md",
+      "sourceNotes": "Staged archive updates and preview-first Git integration for this repository, preserving production and preference state.",
+      "computedHash": "c4caa634680d9d1b4459eb21cdf0cb35bf1f3a9f5dc11d3930b51bbfb64d152e"
     }
   }
 }

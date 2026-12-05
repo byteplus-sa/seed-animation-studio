@@ -173,6 +173,7 @@ def expected_alias(name: str) -> str | None:
         ".claude/contracts": "../.agents/contracts",
         ".claude/scripts": "../.agents/scripts",
         ".claude/skills": "../.agents/skills",
+        ".claude/support": "../.agents/support",
     }
     if name in fixed:
         return fixed[name]

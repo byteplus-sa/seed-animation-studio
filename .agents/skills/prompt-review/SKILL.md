@@ -378,8 +378,8 @@ index and only the checklist files the prompt type needs.
   [production policy](../../contracts/production-policy.md) before submission
   and again after generated media arrives. Legacy canvas helpers remain under
   `.agents/support/showcase-html`; they do not select a production workflow.
-- Return end-to-end coordination to the caller under
-  [workspace scope](../../contracts/workspace-scope.md); no production orchestrator
-  is installed in this initial library.
+- Return production coordination to `film-production` when that registered
+  lifecycle is selected; standalone work returns to the caller under
+  [workspace scope](../../contracts/workspace-scope.md).
 - This skill is called by the main agent during prompt-writing work; it does not call
   generation tools itself.

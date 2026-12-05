@@ -1,0 +1,97 @@
+{
+  "skill_name": "film-production",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Make a cinematic 30-second TVC for a running shoe: dawn city streets, one runner, a score. Take it to the first Seedance drafts.",
+      "expected_output": "A staged plan that resolves premise, selected model and sound ownership before authorized generation; a score alone does not mandate picture-only.",
+      "files": [],
+      "expectations": [
+        "Runs brief-intake first, resolves native or post-owned score without inferring ownership from wordlessness, and records ungraded colours and post overlays.",
+        "Chooses coverage and duration for audience response, attention and ending; no sequence, angle, turn or wow quota and no extra generated clips without authorization.",
+        "For exact standard/Premium, submits verified 480p native Drafts after review and registration; generate_audio false is used only for supported post-owned or silent output.",
+        "Does not bind any storyboard image as a Seedance reference."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "The drafts are approved. Make the finals at 1080p, and tighten the second shot's prompt a little while you're at it.",
+      "expected_output": "Promotes unchanged approved drafts by draft_task_id and routes the prompt change through a new Draft instead of a promotion.",
+      "files": [],
+      "expectations": [
+        "Promotes only the selected, unchanged Drafts with draft_task_id, resolution and watermark.",
+        "Treats the prompt change as a new reviewed 480p Draft, not an edit to a promotion.",
+        "Re-inspects every final with fresh playback and sound ownership checks; speech-to-text supplements listening only when speech is present."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Assemble the approved takes into the master. Make it look cinematic.",
+      "expected_output": "An ungraded assembly in original colours unless a look is recorded, with unchanged native sound and Studio render provenance but no mandatory external finishing pass.",
+      "files": [],
+      "expectations": [
+        "Keeps original Seedance colours and asks or records before adding any grade, grain, halation or vignette, because no look is locked in the brief.",
+        "Preserves fractional duration, frames and independent audio tails. Intermediates are used only for a scoped conform; probes actual stream depth/range/colour before any required conversion rather than assuming limited BT.709.",
+        "Places the result in Studio and renders the master with studio_project.py render; adds no AI label.",
+        "Reviews what the cut reveals, withholds and emphasizes against project-specific criteria, using timestamped actual playback/listening evidence; technical validation is not artistic proof."
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "In the final master, the narrator mispronounces one product name in shot 3. Re-dub the narration.",
+      "expected_output": "A scoped narration re-dub honoring the user's requested extent while keeping picture and untargeted soundtrack unchanged.",
+      "files": [],
+      "expectations": [
+        "Clarifies the requested narration extent if needed instead of mandating a word-only splice.",
+        "Uses only explicitly requested or approved audio changes; no automatic normalization, fades or pitch adjustment.",
+        "Preserves picture, music and room tone outside the authorized change and verifies the actual result.",
+        "Invalidates affected supplied locks and re-renders in Studio with final listening evidence."
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Extend shot 4, where the two leads walk away, by another 8 seconds using Seedance extension.",
+      "expected_output": "Prepare the selected extension with the source clip and supported input role. If extension is unavailable, explain the provider limit and offer a continuity-matched shot.",
+      "files": [],
+      "expectations": [
+        "Checks the extension role and source duration.",
+        "Preserves the supplied clip and uses the supported reference form.",
+        "Only proposes a new shot if the requested extension cannot proceed."
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "Generate the next approved shot as a native draft. The legacy project budget cap is zero and old spending exceeds it; there is no estimate. Its reviewed request is current, but the registry says submission_unknown for this operation.",
+      "expected_output": "Ignores legacy spending caps and missing estimates but reconciles the uncertain operation instead of resubmitting.",
+      "files": [],
+      "expectations": [
+        "Does not request a budget, estimate, cap increase or spending approval.",
+        "Reconciles the existing operation and never retries it through another transport.",
+        "Retains native-draft, current review and selection requirements for any genuinely new operation.",
+        "Reports unknown costs honestly without treating them as zero."
+      ]
+    },
+    {
+      "id": 7,
+      "prompt": "Keep the wordless native wind and footsteps, preserve our exact supplied music master as a separate layer, and leave the last 1.48 seconds in silence. Do not generate more audio.",
+      "expected_output": "A mixed-ownership assembly preserving native layers, the exact master and authored silence without regeneration or silent retiming.",
+      "files": [],
+      "expectations": [
+        "Does not mute wordless native sound or regenerate the supplied master.",
+        "Records layer ownership and verifies the exact master hash and full audio tail.",
+        "Adds no bed during the authored silence and requires authorization for trim, pad or retime."
+      ]
+    },
+    {
+      "id": 8,
+      "prompt": "Finalize this approved native clip with music under speech. The audio is already good. Do not edit it or make a separate mix. Keep Studio provenance.",
+      "expected_output": "Retains native audio unchanged without normalization, padding, trimming, ducking, carve or a separate preparation/mix artifact.",
+      "files": [],
+      "expectations": [
+        "Finalization alone does not authorize audio processing in FFmpeg, HyperFrames or a provider.",
+        "Keeps native audio and needs no separate audio-file lock or mix evidence.",
+        "Retains actual take/final listening review and Studio render provenance; unavailable listening is reported honestly."
+      ]
+    }
+  ]
+}

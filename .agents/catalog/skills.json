@@ -46,6 +46,15 @@
       "upstream_hash": "8d5161a994a722d3da88e1183d73bcc2b024291f2773c7e9036b602da2ad579e",
       "overlay_notes": "Installed bundle includes local adapter guidance; source commit was not recorded. Audio-preservation overlay in SKILL.md and references/comparison.md removes default padding and finishing passes, retains explicit editing recipes and read-only diagnostics, and copies comparison audio unchanged. Compare with upstream before re-vendoring."
     },
+    "film-production": {
+      "kind": "orchestrator",
+      "description": "Orchestrate cinematic shorts, films, episodic shows, commercials, music videos and custom narratives through inspected Studio delivery. Use for multi-scene or multi-modality production, including an unspecified format. Do not use for isolated prompts, assets or edits.",
+      "readme_summary": "General narrative orchestrator for cinematic shorts, films, shows and custom production, with scoped Studio edits and preserved legacy workflows.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": "Selective native-analysis port from byteplus-sa/ark-director PR #47 at 391d5c67718c9c8b0606368ee4ad552fea79678b. Preserve selected-unit scope, source scripts, draft ledger and promotion window, shared canon, named deliveries and legacy layouts. Portability overlay: preserve current-brief language, market, identity and project scope; remove prior-run assumptions and keep explicit localization examples opt-in."
+    },
     "html-graphic-render": {
       "kind": "leaf",
       "description": "Author and render deterministic static graphics from one project-local HTML entrypoint with CSS/SVG dependencies into exact-size PNGs with exact typography, approved local assets, optional transparency, and hash-bound provenance. Use for posters, title or end cards, product grids, UI/screens, price and CTA treatments, lower-thirds, and static overlays when copy and layout must be exact. Use a hybrid when generated or acquired imagery needs deterministic type and composition. Do not use for invented photographic or illustrative imagery, semantic image edits, animation/video, or production review galleries.",
@@ -54,6 +63,15 @@
       "source_revision": "workspace",
       "upstream_hash": null,
       "overlay_notes": "Portability overlay: preserve current-brief language, market, identity and project scope; remove prior-run assumptions and keep explicit localization examples opt-in."
+    },
+    "hyperframes": {
+      "kind": "vendored",
+      "description": "Orchestrating entry point for video, animation and HyperFrames requests. Use to create, edit, inspect or render video, routing narrative production to film-production and composition work to local domains without skill installation.",
+      "readme_summary": "HyperFrames entry point with local narrative routing to film-production, preserved micro-drama workflows, and composition/editing domains; no workflow installation.",
+      "dependencies": [],
+      "source_revision": "v0.8.141",
+      "upstream_hash": "a277e9e46b3b5b8619639a353a4af3f46f8ae4f2e622ba802d5af730d135f410",
+      "overlay_notes": "Vendored from github:heygen-com/hyperframes tag v0.8.141 (commit 4a335aa6a1daf7bea766d9bbacc0cb6d43b1ad46); previously CLI 0.8.38. upstream_hash and the lock computedHash are the sha256 of the unmodified upstream SKILL.md. Local overlays: workflow skills and references/routes/ are not vendored; when the matched workflow is absent, SKILL.md section 4 asks the owner to vendor it through a reviewed change. SKILL.md drops the Remotion-port state row and the /figma domain row, replaces the route-contract read with a workspace overlay paragraph, changes the BRIEF.md row to execute a workflow only when vendored, replaces the `usage --json` requirement and the `npx hyperframes@latest upgrade` instructions with workspace overlay rules (no `usage`, no upgrade; the release is pinned), states that `publish` and the cloud commands run only on explicit user request, and points the skills-install ban at the production policy privacy environment. references/route-briefs.md and references/workflow-catalog.md point to the owner-vendoring rule instead of on-demand install. Upstream plugin-installation.md and plugin-cli.mjs are vendored because refreshed skills link them. Compare with upstream before re-vendoring. The upstream media-use skill is intentionally not installed; its pointers inside hyperframes* skills are unresolved and routing.md names the replacement route. Section 6 forbids `hyperframes open` and `catch-up` unless the user asks. Local portability overlay: preserve approved non-Latin copy, require licensed script-covering fonts, use explicit number locales and language-aware narration timing; retain upstream design and provenance."
     },
     "hyperframes-animation": {
       "kind": "vendored",
@@ -72,6 +90,15 @@
       "source_revision": "v0.8.141",
       "upstream_hash": "03007db5f0ea61f093c401f681e30d686c4a490f7462c6fd34949722e881b278",
       "overlay_notes": "Vendored from github:heygen-com/hyperframes tag v0.8.141 (commit 4a335aa6a1daf7bea766d9bbacc0cb6d43b1ad46); previously CLI 0.8.38. upstream_hash and the lock computedHash remain the sha256 of the unmodified upstream SKILL.md. Local audio-preservation overlay in SKILL.md and references/attributes.md removes mandatory/default carve finishing instructions: native audio is sufficient unchanged and effects require explicit user scope. Effect implementations and carve.mjs remain upstream capabilities, not automatic callers. Studio provenance remains required and distinct from processing; checks use studio_project.py. Preserve this overlay when re-vendoring."
+    },
+    "hyperframes-cli": {
+      "kind": "vendored",
+      "description": "Use the HyperFrames CLI development loop: init, add, catalog, capture, lint, check, snapshot, compare, grade-compare, preview, play, present, beats, keyframes, single or batch render, publish, cloud, cloudrun, feedback, lambda, doctor, browser, info, upgrade, skills, compositions, timeline, history, clean, docs, benchmark, telemetry, transcribe, auth, tts, and remove-background. Also use when diagnosing build or render failures. validate, inspect, and layout are deprecated aliases; use check. Covers local, HeyGen-hosted cloud, AWS Lambda, and Google Cloud Run rendering.",
+      "readme_summary": "HyperFrames CLI development loop \u2014 init, add, catalog, capture, lint, check, snapshot, and render workflows, run through the pinned workspace entry.",
+      "dependencies": [],
+      "source_revision": "v0.8.141",
+      "upstream_hash": "f722ee03ba20a3a8c6d2ba200729230e0245827a3178a02ef56e8b4b92c92a4e",
+      "overlay_notes": "Vendored from github:heygen-com/hyperframes tag v0.8.141 (commit 4a335aa6a1daf7bea766d9bbacc0cb6d43b1ad46); previously CLI 0.8.38. upstream_hash and the lock computedHash are the sha256 of the unmodified upstream SKILL.md. Local overlay: a Workspace overlay paragraph after the title says to run HyperFrames only through studio_project.py or the pinned privacy environment, never `npx hyperframes@latest` or `upgrade`, and not to run `feedback`, `usage`, `open`/`catch-up`, `auth`, `publish`, `cloud`, `lambda`, `cloudrun` or `skills` unless the user asks. The rest of the bundle matches upstream."
     },
     "hyperframes-core": {
       "kind": "vendored",
@@ -109,6 +136,33 @@
       "upstream_hash": "f1925b202cabd125b509658b11db593b55340b1926ecb056fc31aa4233a2b4f6",
       "overlay_notes": "Vendored from github:heygen-com/hyperframes tag v0.8.141 (commit 4a335aa6a1daf7bea766d9bbacc0cb6d43b1ad46); previously CLI 0.8.38. upstream_hash and the lock computedHash are the sha256 of the unmodified upstream SKILL.md. Local overlay: one paragraph in SKILL.md; the rest of the bundle matches upstream. Workspace overlay: `hyperframes feedback --search-miss` is replaced by a note in handoff.md because it sends a report to an external service."
     },
+    "hyperframes-studio": {
+      "kind": "vendored",
+      "description": "Use when working with a person on a HyperFrames project in Studio: first, whether their message asks for a change at all (questions, loose ideas and \"don't change anything\" get an answer and a plan, not an edit); for a new film, the plan, storyboard and build order that the HyperFrames launch films follow; and how the timeline should be laid out so it reads well (one caption track, one element kind per track, every scene a sub-composition) and where captions and key content may sit (safe zones). Don't use for how to perform an individual edit (split, trim, retime, volume, copy, swap): that is `creator-editing-recipes.md` in `/hyperframes-core`.",
+      "readme_summary": "Working with a person in HyperFrames Studio \u2014 when a message asks for a change at all, how a new film is planned and built, and timeline layout conventions with safe zones; the final gate runs through studio_project.py check.",
+      "dependencies": [],
+      "source_revision": "v0.8.141",
+      "upstream_hash": "7449da3952155e40e7d76fc29d4415b4030ab6f7f3ff9c3b94fa1b159cad46c4",
+      "overlay_notes": "Vendored from github:heygen-com/hyperframes tag v0.8.141 (commit 4a335aa6a1daf7bea766d9bbacc0cb6d43b1ad46); previously CLI 0.8.38. upstream_hash and the lock computedHash are the sha256 of the unmodified upstream SKILL.md. Local overlay: a Workspace overlay paragraph and the Checking-your-work step use `studio_project.py check` instead of bare `hyperframes check`, route Studio feedback through storyboard comments and Ask agent / Copy to Agent read with `hyperframes preview --context --json` and `--selection --json`, and forbid `feedback`, `usage` and `open` unasked. The rest of the bundle matches upstream."
+    },
+    "illustrated-story-short": {
+      "kind": "orchestrator",
+      "description": "Orchestrate original narrated shorts in an editorial illustration style. Use for illustrated story shorts, including Zelva-inspired briefs, with Seedream art, Seed TTS 3 narration and Seedance motion.",
+      "readme_summary": "Plan original shorts with Seedream character and location art, measured Seed TTS 3 narration and Seedance camera movement.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": null
+    },
+    "narrated-animated-short": {
+      "kind": "orchestrator",
+      "description": "Orchestrate original narration-first animated shorts across visual styles. Use when a premise, script, or recorded voiceover drives animated images, camera moves, and timed reveals with Seedream, Seedance, and Seed TTS 3. Hand authorized production to film-production for HyperFrames Studio delivery.",
+      "readme_summary": "Plan narration-first animated shorts across visual styles with measured cues, Seedream art, Seedance motion, and playback checks for style, camera and physics.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": null
+    },
     "prompt-review": {
       "kind": "orchestrator",
       "description": "Review BytePlus prompts for strict review_mode, explicit prompt QA or required rules. Default generation uses minimal inline preflight without this full checklist workflow. Never reviews generated media.",
@@ -117,6 +171,15 @@
       "source_revision": "workspace",
       "upstream_hash": null,
       "overlay_notes": "Portability overlay: preserve current-brief language, market, identity and project scope; remove prior-run assumptions and keep explicit localization examples opt-in."
+    },
+    "ricksclips-video": {
+      "kind": "orchestrator",
+      "description": "Orchestrate the Three.js and Remotion toon-short kit. Use for explicitly selected RicksClips-style planning, building or review, or an existing kit project. Not a default animation route.",
+      "readme_summary": "Opt-in Three.js and Remotion toon-short kit with procedural characters, sets, camera and geometry checks, plus local audio mixing and encoded-video QA.",
+      "dependencies": [],
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "upstream_hash": "a4426f8dae82832494ba90b59079bc0ad36ce583389fef69c1595490007c2e51",
+      "overlay_notes": "User-authorized local RicksClips snapshot; destination scope and portability overlays. See migration.json and SOURCE_MIGRATION.md."
     },
     "scene-board-sheet": {
       "kind": "leaf",
@@ -144,6 +207,24 @@
       "source_revision": "user-supplied-consolidated-2026-12-02",
       "upstream_hash": "d2e651239e9a44b85b0bdfc7446081d7e72fb6a6039b65062e07b65c62b9a6c2",
       "overlay_notes": "User-supplied consolidated prompting bundle. Two internal-only reference links omitted while retaining tag revision 52 and language revision 135 snapshots checked on 2026-11-13. Peer-reviewed overlay distinguishes literal bracketed speech from intended controls and requires approval before a spoken rendering when escaping is unverified. Existing audio routes and defaults unchanged; maintained manually outside automated sync allowlists. No API calls, generation, training or script contracts."
+    },
+    "seed3d": {
+      "kind": "leaf",
+      "description": "Generate 3D assets with BytePlus Seed3D using curl. Use for Seed 3D image-to-3D requests, task checks, or API setup. Not for Seedance video, Hyper3D, or Hitem3d generation.",
+      "readme_summary": "Generate pinned Seed3D image-to-3D GLB assets through an explicitly authorized curl request, with offline checks and recovery boundaries.",
+      "dependencies": [],
+      "source_revision": "local-sha256:d9b3e0dacb672a92fc43e765fb6af5aa8a2dda3695ad00809a1771cf1f5b7908",
+      "upstream_hash": "fae78faa7e6740e5c67b76552bf764b6bb9b7ec1d2c05f4bc45944eaa908e0d2",
+      "overlay_notes": "User-authorized local RicksClips snapshot; destination scope and portability overlays. See migration.json and SOURCE_MIGRATION.md."
+    },
+    "seedance-acting-console": {
+      "kind": "leaf",
+      "description": "Encode supplied performance intent as Seedance cues. Use for acting blocks, delivery or cue repairs. Not for whole-scene analysis or generation.",
+      "readme_summary": "Encode supplied performance plans as concise Seedance intent, trigger and response cues; preserve framing, restraint and dialogue locks.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": "Portability overlay: preserve current-brief language, market, identity and project scope; remove prior-run assumptions and keep explicit localization examples opt-in."
     },
     "seedance-camera-presets": {
       "kind": "leaf",
@@ -190,10 +271,37 @@
       "upstream_hash": null,
       "overlay_notes": "Portability overlay: preserve current-brief language, market, identity and project scope; remove prior-run assumptions and keep explicit localization examples opt-in."
     },
+    "seedream-character-outfit": {
+      "kind": "leaf",
+      "description": "Write Seedream image-to-image prompts that change the outfit on an approved three-panel character sheet while keeping face, hair, build, layout, background and lighting identical. Always-worn accessories such as glasses, hats, jewelry and shoes are part of the outfit. Use for a new look, costume or wardrobe for an existing character, from a text description or garment photos. Not for handheld props, scene-only wearables, new identities, or face, hair or body changes.",
+      "readme_summary": "Writes Seedream image-to-image prompts that change the outfit on an approved character sheet, with always-worn accessories, a change contract, and identity-drift QA.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": null
+    },
+    "seedream-character-sheet": {
+      "kind": "leaf",
+      "description": "Write structured Seedream prompts for three-panel character sheets and identity references. Invoke when the user asks for character sheets, model sheets, turnaround sheets, or Seedance-facing identity anchors.",
+      "readme_summary": "Writes structured Seedream prompts for three-panel character sheets and identity references. Produces the canonical character turnarounds that Seedance uses as face anchors.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": null
+    },
     "seedream-edit": {
       "kind": "leaf",
       "description": "Prepare bounded Seedream image edits with point or bounding-box targets. Use for replacing objects, changing regions, or placing elements in an existing image. Verify selected-model and tool support.",
       "readme_summary": "Prepare bounded Seedream image edits with point or bounding-box targets, preserving the selected model and verifying provider and connected-tool support before submission.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": null
+    },
+    "seedream-location-asset": {
+      "kind": "leaf",
+      "description": "Write structured Seedream prompts for cinematic location assets, reusable environment sheets, day and night lighting-state locks, and same-place environment plates for video restyles. Invoke when the user asks to create a location, interior, exterior, set reference, night version of a location, or establishing still with Seedream.",
+      "readme_summary": "Writes structured Seedream prompts for cinematic location assets and reusable environment sheets. Use for creating locations, interiors, exteriors, set references, or establishing stills.",
       "dependencies": [],
       "source_revision": "workspace",
       "upstream_hash": null,
@@ -235,6 +343,15 @@
       "upstream_hash": null,
       "overlay_notes": null
     },
+    "setup": {
+      "kind": "tooling",
+      "description": "Interview users and remember local Studio preferences. Use for /setup, onboarding, changing defaults or remember my preferences. Not for credentials, installing tools or starting production.",
+      "readme_summary": "Interview users and remember safe workspace or production preferences across sessions without starting generation.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": "Local preference interview with workspace defaults, production overrides and capability-and-consent boundaries."
+    },
     "sound-post": {
       "kind": "leaf",
       "description": "Write cue sheets, mix decisions and listening evidence for an edit. Use for dialogue, ambience, score or sound-post planning and review. Do not use for audio generation or rendering.",
@@ -253,6 +370,15 @@
       "upstream_hash": null,
       "overlay_notes": null
     },
+    "story-short-voice": {
+      "kind": "leaf",
+      "description": "Write and synthesize story-short narration with selectable General Story, Roblox-style or custom voices. Use for voice selection, narration, auditions and tagged revisions with Seed TTS 3.",
+      "readme_summary": "Write or synthesize story narration with selectable General Story, Roblox-style or custom authorized voice, preserving approved wording and pace.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": "Roblox-style preset merged from a local RicksClips snapshot; explicit and approved voice/speed override presets. The bundled sample is not an enrolled voice ID or permission to enroll."
+    },
     "subtitle-sidecars": {
       "kind": "leaf",
       "description": "Write multilingual SRT and WebVTT from locked text and measured timing. Use for film, short or episode sidecars. Do not use for translation, transcription or burned-in captions.",
@@ -261,6 +387,15 @@
       "source_revision": "workspace",
       "upstream_hash": null,
       "overlay_notes": null
+    },
+    "update": {
+      "kind": "tooling",
+      "description": "Preview Git or ZIP repository updates while preserving local work and preferences. Use for /update, pull latest or update without Git. Not for commits, pushes or production edits.",
+      "readme_summary": "Preview Git or staged ZIP updates, preserve local work and preferences, and apply only reviewed changes with backups.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": "Reviewed staged ZIP updater with known-base conflict handling, protected local preferences, safe aliases and explicit apply/execution gates."
     }
   }
 }

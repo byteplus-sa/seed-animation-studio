@@ -1,14 +1,28 @@
 # Seed Animation Studio
 
-An animation-focused library of **29 agent skills** for AI animated shorts and
-deterministic motion graphics, copied from a pinned Seed Cinema Studio revision.
+A curated library of **44 reusable agent skills** for production, prompting,
+assets, composition and review, from pinned Cinema revisions and an explicitly
+recorded local RicksClips snapshot.
+The repository serves animation use cases; the skills retain their existing
+names and reusable contracts. Medium, style and delivery come from the brief.
 
-This initial release contains reusable specialists and their support code.
-It does **not** include a complete animation-production orchestrator, a
-vendored motion-graphics workflow, or an editable character-rigging pipeline.
-No provider connection or global skill installation is configured.
+Generic `film-production` orchestration, HyperFrames entry/CLI/Studio skills,
+asset and performance specialists, setup and update are included. No
+animation-only workflow, new production profile or schema is introduced.
+Narrated-animation and illustrated-story planners are opt-in creative routes
+that hand authorized production to `film-production`. Story-short narration
+keeps approved wording, voice and pace; its presets are not workspace defaults.
+The opt-in `ricksclips-video` bundle includes a Three.js/Remotion toon kit,
+procedural characters, sets, geometry checks, audio mixing and encoded-video QA.
+`seed3d` adds image-to-3D assets. Roblox-style narration is a selectable option
+inside `story-short-voice`, not a separate voice skill.
+A specialized upstream motion-graphics workflow and a general-purpose rigging
+pipeline are not included. No provider connection or global install is configured.
 
 ## Start Here
+
+Follow [Getting Started](docs/GETTING_STARTED.md) for a fresh checkout, skill
+discovery, `/setup`, voice selection and choosing a renderer.
 
 Read [the agent contract](.agents/AGENTS.md),
 [workspace scope](.agents/contracts/workspace-scope.md) and
@@ -37,6 +51,20 @@ to write prompts or run offline metadata checks.
 
 ## Skills
 
+### Production And Workspace
+
+| Skill | Purpose |
+| --- | --- |
+| **ricksclips-video** | Opt-in Three.js and Remotion toon-short kit with procedural characters, sets, camera and geometry checks, plus local audio mixing and encoded-video QA. |
+| **narrated-animated-short** | Plan narration-first animated shorts across visual styles with measured cues, Seedream art, Seedance motion, and playback checks for style, camera and physics. |
+| **illustrated-story-short** | Plan original shorts with Seedream character and location art, measured Seed TTS 3 narration and Seedance camera movement. |
+| **film-production** | General narrative orchestrator for cinematic shorts, films, shows and custom production, with scoped Studio edits and preserved legacy workflows. |
+| **hyperframes** | HyperFrames entry point with local narrative routing to film-production, preserved micro-drama workflows, and composition/editing domains; no workflow installation. |
+| **hyperframes-cli** | HyperFrames CLI development loop — init, add, catalog, capture, lint, check, snapshot, and render workflows, run through the pinned workspace entry. |
+| **hyperframes-studio** | Working with a person in HyperFrames Studio — when a message asks for a change at all, how a new film is planned and built, and timeline layout conventions with safe zones; the final gate runs through studio_project.py check. |
+| **setup** | Interview users and remember safe workspace or production preferences across sessions without starting generation. |
+| **update** | Preview Git or staged ZIP updates, preserve local work and preferences, and apply only reviewed changes with backups. |
+
 ### Story, Performance And Continuity
 
 | Skill | Purpose |
@@ -45,6 +73,7 @@ to write prompts or run offline metadata checks.
 | **story-development** | Prepare source-preserving premises, treatments, outlines and script-led scene lists without imposing a format formula. |
 | **scene-craft** | Apply the five-element dramatic engine when selected, preserving supplied scripts, alternative narrative structures and intended shot duration. |
 | **acting-direction** | Plan character intentions, listening and performance beats before shot design; prompt-only direction, with no generation or take approval. |
+| **seedance-acting-console** | Encode supplied performance plans as concise Seedance intent, trigger and response cues; preserve framing, restraint and dialogue locks. |
 | **series-continuity** | Maintain shared story state and character-knowledge continuity with scoped, evidence-backed contradiction audits. |
 | **blocking-map** | Tigran's project-agnostic method for giving Seedance character DISPOSITION via a color-coded outline schematic — a "staging reference" (blocking map). |
 
@@ -52,8 +81,12 @@ to write prompts or run offline metadata checks.
 
 | Skill | Purpose |
 | --- | --- |
+| **seed3d** | Generate pinned Seed3D image-to-3D GLB assets through an explicitly authorized curl request, with offline checks and recovery boundaries. |
 | **seedream-prompt** | Write Seedream prompts for synthesized or edited imagery while routing exact typography, pricing, CTA, product grids, logos, and pixel layouts to deterministic graphics. |
 | **seedream-edit** | Prepare bounded Seedream image edits with point or bounding-box targets, preserving the selected model and verifying provider and connected-tool support before submission. |
+| **seedream-character-sheet** | Writes structured Seedream prompts for three-panel character sheets and identity references. Produces the canonical character turnarounds that Seedance uses as face anchors. |
+| **seedream-character-outfit** | Writes Seedream image-to-image prompts that change the outfit on an approved character sheet, with always-worn accessories, a change contract, and identity-drift QA. |
+| **seedream-location-asset** | Writes structured Seedream prompts for cinematic location assets and reusable environment sheets. Use for creating locations, interiors, exteriors, set references, or establishing stills. |
 | **seedream-prop-asset** | Writes structured Seedream prompts for prop and product identity sheets after the prop threshold and acquisition-first check. Shows front and back views by default, adding a side view when the user asks or the object needs it. Use for held, recurring, story-critical, or scene-variant objects that Seedance must reproduce. |
 | **seedream-storyboard** | Create, revise, and optionally generate production-ready cinematic storyboards—from one hero panel with alternatives to a multi-panel continuity sequence—with BytePlus Seedream. Boards are planning and review artifacts, never Seedance references. |
 | **scene-board-sheet** | Derive a scene's storyboard record from its shot plan at L1, L2 (default) or L3, register generated and edited panels, plan panel-only repairs, and build annotated sheets, an animatic and a static review page. |
@@ -68,6 +101,7 @@ to write prompts or run offline metadata checks.
 | **seedance-pacing-presets** | Compose prompt-only rhythm, speed ramps, time-lapse, freeze frame, progressive part-by-part changes and named picture/audio transitions, including match cuts, dissolves, wipes and J/L cuts. |
 | **seedance-prompt-25-dialogue** | Direct spoken dialogue for Seedance in any language: native-language check, register and accent, code-switching, and word-scoped repairs. |
 | **seed-tts-3** | Author explicitly selected Seed TTS 3 speech with sentence-level tags, pronunciation guidance, multilingual passages and stable dialogue turns; no API calls or audio generation. |
+| **story-short-voice** | Write or synthesize story narration with selectable General Story, Roblox-style or custom authorized voice, preserving approved wording and pace. |
 
 ### Motion Graphics
 
@@ -96,7 +130,7 @@ to write prompts or run offline metadata checks.
 ```text
 .agents/
   AGENTS.md
-  skills/       Canonical 29 discoverable bundles
+  skills/       Canonical 44 discoverable bundles
   contracts/    Scope, execution boundaries and schemas
   scripts/      Shared validation, registry, boards and Studio support
   support/      Legacy implementation dependencies, not extra skills
@@ -108,10 +142,32 @@ tests/          Bootstrap and portable source regression tests
 
 The subtitle wrapper uses `.agents/support/subtitles/`. Studio's selection
 service and review assets live in `.agents/support/showcase-html/`.
-Their original workflow skills are not installed. Runtime compatibility
-fields may retain source-workspace names without making them dispatch targets.
+The legacy showcase/subtitle skills are not installed. Existing runtime
+workflow values stay compatible; dispatch requires a cataloged skill.
+
+### RicksClips And Voice Selection
+
+Use `ricksclips-video` only for the selected toon kit or an existing kit
+project. Copy its `code/` into `projects/<production>/` before installation,
+editing or rendering; keep the canonical bundle unchanged. It is not a
+HyperFrames migration or a new `production.json` workflow value.
+
+For narration, select **General Story**, **Roblox-style**, or a **custom
+authorized voice** through `story-short-voice`. Style and voice identity are
+separate. Approved voice/speed wins over every preset; no automatic enrollment
+or synthesis follows from selection.
+
+The maintainer confirmed permission to redistribute the copied kit and MP3.
+This does not authorize new voice enrollment or relicense imported materials.
+The Seed3D helper retains its API-evidence limits and does not establish live
+account access. See [migration details](docs/SOURCE_MIGRATION.md).
 
 ## Verification
+
+The [CI workflow](.github/workflows/ci.yml) runs on pushes and pull requests to
+`main`. It validates Python 3.11/3.14, audits dependencies and smoke-tests the
+Remotion kit in a disposable copy. No model credentials or paid generation
+are used. The following commands cover local checks:
 
 ```bash
 uv run python -B -m unittest discover -s tests -v
@@ -124,6 +180,10 @@ uv run mypy .agents/scripts
 uv run mypy .agents/skills/scene-board-sheet/scripts
 uv run mypy .agents/skills/subtitle-sidecars/scripts
 uv run python -m compileall -q .agents tests
+node --test .agents/skills/hyperframes/scripts/plugin-cli.test.mjs
+bash -n .agents/skills/seed3d/scripts/seed3d.sh
+uv run python -B -m unittest discover -s .agents/skills/seed3d/tests -v
+uv run python -B -m unittest discover -s .agents/skills/ricksclips-video/code/tests -v
 git diff --check
 ```
 
@@ -134,10 +194,18 @@ the repository and user production assets under ignored `projects/`.
 
 ## Provenance And Remaining Work
 
-See [source migration](docs/SOURCE_MIGRATION.md) for the exact revision,
+See [source migration](docs/SOURCE_MIGRATION.md) for the exact revisions,
 allowlist, adaptations and retained upstream notices.
 
-The adapted production orchestrator, character/outfit/environment workflows,
-additional voice formats, source-video remakes and full motion-graphics
-integration remain separate work. Cinema's uncommitted illustrated-story
-workflows are deliberately excluded. Nothing was removed from Cinema.
+Keep generic capabilities generic. Changes for a demonstrated brief conflict
+should be reusable fixes, not animation-specific forks. Additional voice
+formats, source-video remakes, localization and a specialized motion-graphics
+workflow remain outside the selected set. Cinema's uncommitted work is
+deliberately excluded. Nothing was removed from Cinema.
+
+## License
+
+Original contributions are available under [MIT](LICENSE). Imported code,
+skills, fonts and media retain their applicable terms. See
+[third-party notices](THIRD_PARTY_NOTICES.md) for provenance, redistribution
+confirmation and voice-use boundaries.

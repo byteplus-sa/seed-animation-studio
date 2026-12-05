@@ -20,7 +20,7 @@ edit, never as the final panel.
 | The shot plan this board reads | `seedance-shot-design` |
 | Exact static graphics (the sheet is a deterministic render) | `html-graphic-render` |
 | Blocking geometry for Seedance | `blocking-map` |
-| Stage order, approval modes and Studio gates | The calling agent under the workspace scope and production policy; no production orchestrator is installed |
+| Stage order, approval modes and Studio gates | `film-production` for registered production; otherwise the calling agent under the workspace scope |
 
 These are prose pointers for the calling agent. This skill reads files and writes
 files under the scene folder; the caller owns tools, cost reporting and approval.
