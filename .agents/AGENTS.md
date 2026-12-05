@@ -1,6 +1,6 @@
 # Seed Animation Studio Agent Contract
 
-This repository curates 44 reusable capabilities for production, prompting,
+This repository curates 45 reusable capabilities for production, prompting,
 assets, composition and review. Animation is a repository use case, not a
 reason to fork skill behavior or invent new workflow names.
 
@@ -70,6 +70,7 @@ selection. The main entrypoints are:
 | Performance plan and model-facing cue encoding | `acting-direction`, `seedance-acting-console` |
 | Independent image or video prompting | `seedream-prompt`, `seedance-prompt` |
 | Character, outfit, location or prop references | `seedream-character-sheet`, `seedream-character-outfit`, `seedream-location-asset`, `seedream-prop-asset` |
+| Video character turnarounds or performance-card prompts | `seedance-character-sheet` |
 | Storyboard planning and existing-panel assembly | `seedream-storyboard`, `scene-board-sheet` |
 | Exact static graphics | `html-graphic-render` |
 | Speech text or dialogue direction | `seed-tts-3`, `seedance-prompt-25-dialogue` |
@@ -86,6 +87,11 @@ or call providers for planning requests. Existing compatible unit workflows
 and explicit selections take precedence. Wordless films do not acquire narration.
 Independent prompt, asset, inspection and edit requests stay at their requested
 scope; they do not automatically initialize a production lifecycle.
+
+`seedance-character-sheet` is prompt-only; it adds no generation, registration
+or Studio video canon support. Static identity sheets retain
+`seedream-character-sheet`. Its optional `seedance-virtual-portrait` handoff
+is unavailable here; follow the destination routing rather than importing it.
 
 Illustration and voice treatments are opt-in presets, not workspace defaults.
 Keep approved art direction, wording, voice and narration speed. The story

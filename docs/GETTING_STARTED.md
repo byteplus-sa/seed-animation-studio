@@ -34,7 +34,7 @@ uv run --no-sync python -B .agents/scripts/validate_workspace.py --offline
 uv run --no-sync python -B .agents/scripts/sync_catalog.py --refresh-integrity
 ```
 
-**Expected:** validation reports 44 skills and no findings; catalog check
+**Expected:** validation reports 45 skills and no findings; catalog check
 reports `"changed": []`. The default validator checks tracked files. For
 uncommitted additions, follow the prospective-inventory guidance in the
 [agent contract](../.agents/AGENTS.md#verification), not a premature commit.

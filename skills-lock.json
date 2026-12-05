@@ -159,6 +159,13 @@
       "skillPath": ".agents/skills/seedance-camera-presets/SKILL.md",
       "computedHash": "a1f31b7e53be6daa92c570eb620dc29c4fdcade69c3c75f354a1076026f216fe"
     },
+    "seedance-character-sheet": {
+      "source": "./local",
+      "sourceType": "local",
+      "skillPath": ".agents/skills/seedance-character-sheet/SKILL.md",
+      "computedHash": "3412abb0157ea0e290741bf2e76eabd2c0d7e5580b2ea4a15d2866a54525b26e",
+      "sourceNotes": "Independently authored local prompt-only adaptation informed by the public Higgsfield guide How to Create Consistent AI Animated Characters, consulted 2026-12-05. No external skill code, media, license grant or provider capability is asserted; see references/source-notes.md."
+    },
     "seedance-pacing-presets": {
       "source": "./local",
       "sourceType": "local",

@@ -1,6 +1,6 @@
 # Seed Animation Studio
 
-A curated library of **44 reusable agent skills** for production, prompting,
+A curated library of **45 reusable agent skills** for production, prompting,
 assets, composition and review, from pinned Cinema revisions and an explicitly
 recorded local RicksClips snapshot.
 The repository serves animation use cases; the skills retain their existing
@@ -16,6 +16,9 @@ The opt-in `ricksclips-video` bundle includes a Three.js/Remotion toon kit,
 procedural characters, sets, geometry checks, audio mixing and encoded-video QA.
 `seed3d` adds image-to-3D assets. Roblox-style narration is a selectable option
 inside `story-short-voice`, not a separate voice skill.
+`seedance-character-sheet` adds prompt-only video turnarounds and performance
+cards, separate from static sheets. It adds no Studio video canon support;
+the optional Virtual Portrait handoff is not installed.
 A specialized upstream motion-graphics workflow and a general-purpose rigging
 pipeline are not included. No provider connection or global install is configured.
 
@@ -95,6 +98,7 @@ to write prompts or run offline metadata checks.
 
 | Skill | Purpose |
 | --- | --- |
+| **seedance-character-sheet** | Write video turnaround and performance-card prompts from selected character designs, with separate appearance, performance and voice roles; state studies are explicit and experimental. |
 | **seedance-prompt** | Use unified 2.5-based composition with reference, edit, extension and staging guidance for any selected Seedance model; preserve source locks and caller-owned execution. |
 | **seedance-shot-design** | Design requested coverage, resolve difficult staging and preserve the scene’s intended action, sound and source locks. |
 | **seedance-camera-presets** | Compose prompt-only camera moves and framing, including optical zoom, Dutch angle, dolly, orbit, FPV, whip pan, and single, two-shot, over-the-shoulder, point-of-view and insert framing. |
@@ -130,7 +134,7 @@ to write prompts or run offline metadata checks.
 ```text
 .agents/
   AGENTS.md
-  skills/       Canonical 44 discoverable bundles
+  skills/       Canonical 45 discoverable bundles
   contracts/    Scope, execution boundaries and schemas
   scripts/      Shared validation, registry, boards and Studio support
   support/      Legacy implementation dependencies, not extra skills

@@ -2,7 +2,7 @@
 
 ## Installed Capabilities
 
-This repository contains exactly the 44 skills listed in the
+This repository contains exactly the 45 skills listed in the
 [catalog](../catalog/skills.json) and [README](../../README.md). It supports
 independent prompt writing, story development, boards, motion-design domains,
 deterministic graphics, subtitles, review and registered production.
@@ -25,6 +25,11 @@ introduce a registered production workflow value. `seed3d` is a standalone
 image-to-3D asset capability, not a rigging or animation service.
 Roblox-style narration is a selectable preset inside `story-short-voice`,
 not a second discoverable voice skill.
+
+`seedance-character-sheet` adds prompt-only video turnarounds and performance
+cards, not static-sheet replacement, generation or Studio video canon support.
+Its optional Virtual Portrait handoff remains unavailable; use the destination
+routing to report that gap without importing another skill.
 
 ## Deferred Skills
 
@@ -84,7 +89,9 @@ prompt writing remains independent of it.
 The initial import uses committed Cinema revision
 `6c1e782a9f30855a8279a12b140237babb6d36b6`. The three narrated-short additions
 and shot-design/editorial updates use merged PR #31 at
-`f7b43ff0db816f098a6c618636b9b0c051295137`. No source working-tree changes,
+`f7b43ff0db816f098a6c618636b9b0c051295137`. The unchanged seven-file
+`seedance-character-sheet` bundle uses committed Cinema revision
+`e1eeb7424762187f48e8d82470b7aa21f9892413`. No source working-tree changes,
 local productions, preferences, credentials or recorded voice assets from
 Cinema are included. The separately authorized local RicksClips snapshot adds
 Seed3D, the toon kit and its bundled Roblox voice reference. That reference

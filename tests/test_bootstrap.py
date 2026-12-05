@@ -37,6 +37,7 @@ SKILLS = (
     "seed3d",
     "seedance-acting-console",
     "seedance-camera-presets",
+    "seedance-character-sheet",
     "seedance-pacing-presets",
     "seedance-prompt",
     "seedance-prompt-25-dialogue",
@@ -63,7 +64,7 @@ class AnimationBootstrapTests(unittest.TestCase):
         installed = {
             path.parent.name for path in (ROOT / ".agents/skills").glob("*/SKILL.md")
         }
-        self.assertEqual(len(SKILLS), 44)
+        self.assertEqual(len(SKILLS), 45)
         self.assertEqual(installed, set(SKILLS))
 
     def test_catalog_and_lock_match_the_selected_skills(self):

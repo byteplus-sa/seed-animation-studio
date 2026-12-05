@@ -6,11 +6,15 @@
 - Initial revision: `6c1e782a9f30855a8279a12b140237babb6d36b6`.
 - Narrated-short sync: merged [PR #31](https://github.com/byteplus-sa/seed-cinema-studio/pull/31)
   at `f7b43ff0db816f098a6c618636b9b0c051295137`.
+- Video character-sheet sync: committed Cinema revision
+  `e1eeb7424762187f48e8d82470b7aa21f9892413`.
 - Scope: the initial 29 reusable skills, ten generic core skills, three
-  narrated-short skills and two local RicksClips capabilities, for 44 installed
-  capabilities, complete bundle resources, required
+  narrated-short skills, two local RicksClips capabilities and one video
+  character-sheet skill, for 45 installed capabilities, complete bundle resources, required
   shared contracts/runtime code, and portable regression tests.
-- Cinema method: copy committed Git objects, never its source working tree.
+- Cinema method: import only explicitly selected bundles from pinned commits.
+  The video character-sheet bundle was captured before its source commit;
+  all seven captured hashes were verified unchanged at the committed revision.
   The separately approved local RicksClips snapshot is described below.
 - Source inventory: [migration manifest](../.agents/catalog/migration.json)
   records each imported destination path, original path and original SHA-256.
@@ -116,6 +120,26 @@ references, agent metadata and declarative evaluation cases.
   projects or call providers.
 - Leave runtime profiles, schemas, lifecycle state and generic `seed-tts-3`
   unchanged. This is a capability sync, not an animation-specific fork.
+
+## Cinema Video Character-Sheet Sync
+
+The explicitly selected `seedance-character-sheet` bundle is copied verbatim
+from Cinema commit `e1eeb7424762187f48e8d82470b7aa21f9892413`, verified on
+remote `main`. Its seven captured file hashes are unchanged from that commit.
+The earlier working-tree base is not the bundle's source revision.
+
+- Retain the generic prompt-only leaf, all four references, agent metadata and
+  16 declarative evaluation cases. Per-file source hashes are recorded in the
+  migration manifest; current bytes are covered by bundle integrity.
+- Add only destination discovery, routing, metadata and focused regression
+  checks. No broad source-commit cherry-pick or other skill edits are included.
+- Keep static identity sheets on `seedream-character-sheet`. Generation,
+  uploads, frame extraction, registration and Studio video canon support are
+  not added. The optional `seedance-virtual-portrait` handoff is unavailable
+  locally; disclose the gap rather than installing it.
+- Preserve the independently authored adaptation's source notes and lock
+  attribution. No external article media, skill code or license grant is
+  imported, and the existing imported-material notices remain applicable.
 
 ## Local RicksClips Import
 

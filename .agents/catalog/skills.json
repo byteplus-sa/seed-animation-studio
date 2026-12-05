@@ -235,6 +235,15 @@
       "upstream_hash": null,
       "overlay_notes": null
     },
+    "seedance-character-sheet": {
+      "kind": "leaf",
+      "description": "Write Seedance video character-sheet prompts. Use for 360 turnarounds, animated identity references or performance cards. Not for static sheets, generation or asset registration.",
+      "readme_summary": "Write video turnaround and performance-card prompts from selected character designs, with separate appearance, performance and voice roles; state studies are explicit and experimental.",
+      "dependencies": [],
+      "source_revision": "e1eeb7424762187f48e8d82470b7aa21f9892413",
+      "upstream_hash": "3412abb0157ea0e290741bf2e76eabd2c0d7e5580b2ea4a15d2866a54525b26e",
+      "overlay_notes": "Independently authored local adaptation of the public Higgsfield animated-character guide. Prompt-only, with caller-owned execution/review, exact-model Draft gates and no Studio video canon implementation. Imported verbatim from the pinned Cinema commit; destination routing records the unavailable optional Virtual Portrait handoff."
+    },
     "seedance-pacing-presets": {
       "kind": "leaf",
       "description": "Write pacing direction for a Seedance clip when the brief asks for timing, a speed change, montage rhythm, a hold or a named transition. Prompt composition only.",

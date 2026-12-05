@@ -27,7 +27,8 @@ Choose the narrowest installed capability for the requested result.
 | Geometry-only staging and multi-character placement | `blocking-map` |
 | Illustrative stills, textures, cutouts and general image edits | `seedream-prompt` |
 | Bounded image repairs with explicit targets | `seedream-edit` |
-| Character identity reference sheets | `seedream-character-sheet`; preserve requested medium, identity and layout |
+| Static character identity reference sheets | `seedream-character-sheet`; preserve requested medium, identity and layout |
+| Video character turnarounds, animated identity references or performance-card prompts | `seedance-character-sheet`; prompt-only, with caller-owned execution and review |
 | Outfit changes on an approved character reference | `seedream-character-outfit`; preserve the parent identity and authorized edit scope |
 | Reusable location assets and lighting-state references | `seedream-location-asset`; preserve the requested place and medium |
 | Prop identity views and state variants | `seedream-prop-asset` |
@@ -61,6 +62,15 @@ for repository branding. `hyperframes` routes production to that owner and
 keeps standalone operations scoped to the requested installed domains.
 Keep one canonical brief; do not start a second intake or overwrite manual
 work on resume.
+
+`seedance-character-sheet` writes prompts from selected character designs,
+without generation, frame extraction, uploads or asset registration. Static
+identity sheets retain `seedream-character-sheet`; state studies remain
+explicit and experimental. This import adds no Studio video canon support:
+never put MP4 in an image-only `selected_variant` or imply a video card is a
+managed Virtual Portrait. The optional `seedance-virtual-portrait` is unavailable
+in this repository. Do not import it or imply its handoff ran; return the
+supported prompt and disclose the missing capability when that handoff is needed.
 
 The narrated-format skills plan a creative packet, not a replacement lifecycle.
 Use them only for the matching intent, preserving an explicit compatible choice

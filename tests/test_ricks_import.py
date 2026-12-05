@@ -122,6 +122,7 @@ class RicksImportTests(unittest.TestCase):
             }
             for relative, entry in self.manifest["imported_files"].items()
             if entry.get("source_workspace") != SOURCE_WORKSPACE
+            and not relative.startswith(".agents/skills/seedance-character-sheet/")
         }
         self.assertEqual(len(historical), 541)
         serialized = json.dumps(
@@ -239,9 +240,9 @@ class RicksImportTests(unittest.TestCase):
                 )
         self.assertFalse((ROOT / VOICE_ROOT / "assets/voice-reference.mp3").exists())
 
-    def test_only_44_canonical_skills_and_relative_host_aliases_are_installed(self):
+    def test_only_45_canonical_skills_and_relative_host_aliases_are_installed(self):
         canonical = list((ROOT / ".agents/skills").glob("*/SKILL.md"))
-        self.assertEqual(len(canonical), 44)
+        self.assertEqual(len(canonical), 45)
         self.assertEqual({path.parent.name for path in canonical}, set(SKILLS))
         aliases = list((ROOT / ".claude/skills").iterdir())
         self.assertEqual({path.name for path in aliases}, set(SKILLS))

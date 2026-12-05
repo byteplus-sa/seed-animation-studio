@@ -16,5 +16,8 @@ animation-only skill forks or rewrite production schemas for the repository name
 - [Operational contracts](.agents/AGENTS.md#operational-contracts)
 - [Verification](.agents/AGENTS.md#verification)
 
+For video turnaround or performance-card prompts, see `seedance-character-sheet`
+in the canonical capability routing. Static sheets remain a separate route.
+
 Keep detailed rules in the canonical guide rather than duplicating them here.
 Preserve local work; commits, pushes and publishing require explicit authorization.
