@@ -52,7 +52,7 @@ destination scope/routing contract takes precedence over upstream dispatch.
 
 ## Release Portability Fixes
 
-The first hosted Ubuntu run exposed two issues not caught by the original
+Hosted Ubuntu runs exposed compatibility issues not caught by the original
 macOS working-tree checks:
 
 - Compare imported files' executable status using the owner execute bit.
@@ -63,6 +63,12 @@ macOS working-tree checks:
   version. Defaulting a malformed record to page 1 could silently hide a
   later-page record. The regression now corrupts each page deterministically,
   rather than relying on filesystem enumeration order.
+- Inspect the mixer's unchanged 24-bit PCM output through FFmpeg/ffprobe in
+  media tests. Python's `wave` reader only gained extensible PCM header support
+  in [Python 3.12](https://github.com/python/cpython/blob/v3.12.16/Doc/library/wave.rst).
+  The Python 3.11-compatible checks retain exact sample counts, channel/rate
+  assertions, ducking and cue timing, and additionally verify the PCM codec.
+  No mixer behavior or delivered audio format changes.
 
 The scene-board helper's original source hash remains unchanged in migration
 provenance; current reviewed bytes are recorded in bundle integrity.

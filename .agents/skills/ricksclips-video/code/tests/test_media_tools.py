@@ -8,6 +8,7 @@ import sys
 import tempfile
 import unittest
 import wave
+from fractions import Fraction
 from pathlib import Path
 
 TOOLS = Path(__file__).resolve().parents[1] / "src" / "engine" / "tools"
@@ -32,14 +33,17 @@ def write_tone(path, duration, active=None, frequency=440):
 
 
 def rms(path, start, end):
-    with wave.open(str(path), "rb") as audio:
-        audio.setpos(round(start * audio.getframerate()))
-        data = audio.readframes(round((end - start) * audio.getframerate()))
-        width = audio.getsampwidth()
-    values = [
-        int.from_bytes(data[index : index + width], "little", signed=True)
-        for index in range(0, len(data), width)
-    ]
+    result = subprocess.run(
+        [
+            "ffmpeg", "-v", "error", "-nostdin", "-i", str(path),
+            "-ss", str(start), "-t", str(end - start),
+            "-map", "0:a:0", "-c:a", "pcm_f64le", "-f", "f64le", "pipe:1",
+        ],
+        check=True,
+        capture_output=True,
+        timeout=30,
+    )
+    values = [value for (value,) in struct.iter_unpack("<d", result.stdout)]
     return math.sqrt(sum(value * value for value in values) / len(values))
 
 
@@ -244,10 +248,16 @@ class MediaIntegrationTests(unittest.TestCase):
         result = self.command("audio_mix.py", config, output)
         self.assertEqual(result.returncode, 0, result.stderr)
         for name in ("mix", "voice", "music", "sfx"):
-            with wave.open(str(output / f"{name}.wav"), "rb") as audio:
-                self.assertEqual(audio.getframerate(), 48000)
-                self.assertEqual(audio.getnchannels(), 2)
-                self.assertEqual(audio.getnframes(), 144000, name)
+            stream = media_common.probe(output / f"{name}.wav")["streams"][0]
+            self.assertEqual(int(stream["sample_rate"]), 48000)
+            self.assertEqual(stream["channels"], 2)
+            self.assertEqual(stream["codec_name"], "pcm_s24le")
+            frames = (
+                stream["duration_ts"]
+                * Fraction(stream["time_base"])
+                * int(stream["sample_rate"])
+            )
+            self.assertEqual(frames, 144000, name)
         self.assertLess(
             rms(output / "music.wav", 1.3, 1.8),
             rms(output / "music.wav", 0.3, 0.8) * 0.6,

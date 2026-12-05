@@ -3266,6 +3266,7 @@
         ".agents/skills/ricksclips-video/code/src/engine/kits/grocery/store.tsx",
         ".agents/skills/ricksclips-video/code/src/engine/look/ink.ts",
         ".agents/skills/ricksclips-video/code/src/engine/render/Video.tsx",
+        ".agents/skills/ricksclips-video/code/tests/test_media_tools.py",
         ".agents/skills/ricksclips-video/references/01_WORKFLOW.md",
         ".agents/skills/seed3d/SKILL.md",
         ".agents/skills/story-short-voice/SKILL.md",
