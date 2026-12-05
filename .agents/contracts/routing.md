@@ -13,9 +13,9 @@ Choose the narrowest installed capability for the requested result.
 | Original narrated editorial-illustration or Zelva-inspired short | `illustrated-story-short`; opt-in creative planning, then `film-production` once if production is authorized |
 | Original narration-led animated short across visual styles | `narrated-animated-short`; narration cues and visual beats, then `film-production` once if production is authorized |
 | Multi-scene or multi-modality registered production | `film-production`; preserve the supplied format, medium and scope |
-| HyperFrames creation, resume, inspection or scoped composition edit | `hyperframes`; route once to the installed owner or domains |
+| HyperFrames creation, resume, inspection or scoped composition edit | `hyperframes`; preserve the installed owner and use same-skill references |
 | Selected HyperFrames commands and diagnostics | `hyperframes-cli`; retain the pinned runtime and privacy controls |
-| Studio layout and collaboration conventions | `hyperframes-studio`; preserve manual edits and project authority |
+| Studio layout and collaboration conventions | `hyperframes` with [format](../skills/hyperframes/references/format.md) and [local ownership](../skills/hyperframes/references/animation-workspace.md); preserve manual edits and project authority |
 | Save or revise nonsensitive local preferences | `setup`; preference saving is not generation authorization |
 | Preview and apply explicitly authorized repository updates | `update`; use the configured destination source and preserve local changes |
 | New brief or directing proposal | `brief-intake` |
@@ -41,11 +41,11 @@ Choose the narrowest installed capability for the requested result.
 | Spoken dialogue direction and multilingual speech constraints | `seedance-prompt-25-dialogue` |
 | Literal speech text, delivery tags and narration prompting | `seed-tts-3` |
 | Story-short or Roblox-style narration, voice selection, audition or tag-only revision | `story-short-voice`; selectable General Story, Roblox-style or custom voice; preserve approved words, voice and pace |
-| Deterministic composition structure, timeline and media placement | `hyperframes-core` |
-| Atomic motion, choreography, transitions and runtime adapters | `hyperframes-animation` |
-| Seek-safe transforms, paths, masks and keyframe diagnostics | `hyperframes-keyframes` |
-| Design hierarchy, typography, palettes and beat planning | `hyperframes-creative` |
-| Explicitly authorized mixing of placed audio | `hyperframes-audio` |
+| Deterministic composition structure, timeline and media placement | `hyperframes` with [format](../skills/hyperframes/references/format.md) |
+| Atomic motion, choreography, transitions and runtime adapters | `hyperframes` with [motion](../skills/hyperframes/references/motion.md) and [runtimes](../skills/hyperframes/references/runtimes.md) |
+| Seek-safe transforms, paths, masks and keyframe diagnostics | `hyperframes` with [motion](../skills/hyperframes/references/motion.md) |
+| Design hierarchy, typography, palettes and beat planning | `hyperframes` with [look](../skills/hyperframes/references/look.md) and [workspace creative authority](../skills/hyperframes/references/workspace-overlay.md#creative-and-language-authority) |
+| Explicitly authorized mixing of placed audio | `hyperframes` with [mixing](../skills/hyperframes/references/mixing.md) and selective `audio/scripts/` helpers; no provider integration |
 | Requested component discovery and project-local registry wiring | `hyperframes-registry` |
 | Exact static type, logos, layouts and overlays | `html-graphic-render` |
 | Scoped media conversion, encoding and editing | `ffmpeg` |
@@ -59,7 +59,7 @@ Choose the narrowest installed capability for the requested result.
 `film-production` owns a selected registered production lifecycle, regardless
 of the requested medium. Do not rename it or introduce new workflow values
 for repository branding. `hyperframes` routes production to that owner and
-keeps standalone operations scoped to the requested installed domains.
+keeps standalone operations scoped to its consolidated composition references.
 Keep one canonical brief; do not start a second intake or overwrite manual
 work on resume.
 
@@ -90,8 +90,8 @@ Do not add `ricksclips-video` to production workflow enums or silently migrate
 an existing project. Provider operations and audio processing need their own
 authorization; copying the kit does not authorize them.
 
-Composition-only work can use the installed design, core, animation and
-keyframe domains without pretending a specialized upstream workflow is
+Composition-only work can use the consolidated design, format, motion and
+runtime references without pretending a specialized upstream workflow is
 installed. Do not force narrative or acting requirements onto abstract work.
 Reference-led remakes, specialized micro-drama, localization and other
 uncataloged workflows remain unavailable. Report any missing required role.
@@ -116,7 +116,7 @@ skills. Preserve manual edits and existing approvals.
 
 Deterministic graphics are a distinct route, not a provider fallback.
 `html-graphic-render` renders static artwork; it is not a general animation
-renderer. Use HyperFrames domains for time-varying compositions and supported
+renderer. Use consolidated HyperFrames guidance for time-varying compositions and supported
 local render tools for execution. Registry downloads and external runtimes
 must not be claimed as included assets.
 

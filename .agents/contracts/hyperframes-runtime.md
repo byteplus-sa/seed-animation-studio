@@ -4,6 +4,14 @@ These are project-vendored skills, not an installed HyperFrames plugin.
 Follow [workspace scope](workspace-scope.md) and [routing](routing.md) instead
 of upstream plugin, freshness or workflow-installation instructions.
 
+The skills are updated to **v0.10.15**, commit
+`d0472870e7be9813b95e80baaecff6f37f725693`, independently of the retained
+**0.8.141 renderer**. Read the
+[workspace overlay](../skills/hyperframes/references/workspace-overlay.md)
+and [Animation routing](../skills/hyperframes/references/animation-workspace.md).
+Documentation of newer commands, attributes, effects or fonts is not proof
+that the pinned runtime supports them.
+
 ## Local Runtime
 
 The retained Studio wrapper pins HyperFrames `0.8.141`. Use its project-scoped
@@ -29,18 +37,32 @@ DO_NOT_TRACK=1
 ```
 
 Preserve those controls for any explicitly selected alternative local command.
-For compatible bundled Node helpers, bind
-`HYPERFRAMES_SKILL_PKG_VERSION=0.8.141` rather than silently selecting latest.
 Verify helper and project dependencies before execution; registry downloads,
 fonts and third-party runtimes require their own availability and license checks.
 
+The upstream `plugin-cli.mjs` launcher retains its `0.9.80` security floor.
+Do not lower it, invoke it to bypass the retained pin, or silently select
+`latest`. Use the existing Studio wrapper. New helper and feature support
+requires an authorized help check and a disposable fixture on the actual
+pinned runtime; stop at a capability gap instead of upgrading automatically.
+The old renderer does not inherit the new received-project protections.
+Do not execute unreviewed received compositions on it.
+
 ## Installed And Unavailable Workflows
 
-`hyperframes`, `hyperframes-cli` and `hyperframes-studio` are installed with the
-domain skills. `film-production` owns selected registered production.
+Only `hyperframes`, `hyperframes-cli` and `hyperframes-registry` are installed
+as HyperFrames skills. Format, motion, look, runtimes, Studio conventions and
+selective audio helpers are consolidated inside `hyperframes`.
+`film-production` owns selected registered production.
 `general-video`, `motion-graphics`, `media-use` and other uncataloged upstream
 workflows are not installed. Documentation may name them as upstream context;
 never treat that as an installed dispatch target.
+
+The [mixing guide](../skills/hyperframes/references/mixing.md) and
+`hyperframes/audio/scripts/` retain scoped local audio work without installing
+the upstream media provider skill. Native audio remains sufficient unchanged;
+finalization does not authorize processing. Preserve source masters, preview
+edits with `--dry-run`, and verify actual playback after any authorized change.
 
 Do not run `hyperframes skills update`, `skills check`, `npx skills add`,
 global skill installers or plugin updates to resolve a missing capability.

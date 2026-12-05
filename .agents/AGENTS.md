@@ -1,6 +1,6 @@
 # Seed Animation Studio Agent Contract
 
-This repository curates 45 reusable capabilities for production, prompting,
+This repository curates 39 reusable capabilities for production, prompting,
 assets, composition and review. Animation is a repository use case, not a
 reason to fork skill behavior or invent new workflow names.
 
@@ -65,7 +65,7 @@ selection. The main entrypoints are:
 | Explicit editorial-illustration or Zelva-inspired story planning | `illustrated-story-short` |
 | Registered multi-scene or multi-modality production | `film-production` |
 | HyperFrames creation, resume or a scoped composition operation | `hyperframes` |
-| Runtime commands or Studio collaboration | `hyperframes-cli`, `hyperframes-studio` |
+| Runtime commands or Studio collaboration | `hyperframes-cli`, `hyperframes` |
 | Brief, story and continuity | `brief-intake`, `story-development`, `scene-craft`, `series-continuity` |
 | Performance plan and model-facing cue encoding | `acting-direction`, `seedance-acting-console` |
 | Independent image or video prompting | `seedream-prompt`, `seedance-prompt` |
@@ -291,6 +291,12 @@ remain separate actions.
 
 ## Runtime And Privacy
 
+The three HyperFrames skill bundles use v0.10.15; their composition, motion,
+design, Studio and audio guidance is consolidated under `hyperframes`.
+Read its [workspace overlay](skills/hyperframes/references/workspace-overlay.md)
+and [local routing](skills/hyperframes/references/animation-workspace.md).
+Updated skills do not establish support for newer runtime features.
+
 Use the inherited tested HyperFrames version `0.8.141` when invoking the
 support wrapper. Retain `HYPERFRAMES_SKIP_SKILLS=1`,
 `HYPERFRAMES_NO_UPDATE_CHECK=1`, `HYPERFRAMES_NO_TELEMETRY=1` and
@@ -343,7 +349,10 @@ uv run --no-sync mypy .agents/scripts
 uv run --no-sync mypy .agents/skills/scene-board-sheet/scripts
 uv run --no-sync mypy .agents/skills/subtitle-sidecars/scripts
 uv run --no-sync python -m compileall -q .agents tests
-node --test .agents/skills/hyperframes/scripts/plugin-cli.test.mjs
+node --test .agents/skills/hyperframes/scripts/*.test.mjs \
+  .agents/skills/hyperframes/scripts/lib/*.test.mjs \
+  .agents/skills/hyperframes/audio/scripts/*.test.mjs \
+  .agents/skills/hyperframes/audio/scripts/lib/*.test.mjs
 git diff --check
 ```
 

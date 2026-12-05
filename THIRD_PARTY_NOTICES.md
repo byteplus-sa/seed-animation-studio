@@ -10,7 +10,7 @@ Do not infer a blanket downstream license from this repository being public.
 | Material | Source And Treatment |
 | --- | --- |
 | Cinema-derived skills, shared runtime, contracts and tests | Imported from the revisions identified in [source migration](docs/SOURCE_MIGRATION.md). Preserve their existing notices and the per-file history in the [migration manifest](.agents/catalog/migration.json). |
-| HyperFrames skill bundles and adapters | The catalog records upstream `heygen-com/hyperframes` v0.8.141 and local overlays. Preserve upstream attribution and applicable terms; repository MIT does not independently relicense this material. |
+| HyperFrames skill bundles and helpers | The catalog records upstream `heygen-com/hyperframes` v0.10.15 with local overlays and selective audio helpers, separately from the retained 0.8.141 renderer. Preserve the bundled [Apache-2.0 license](.agents/skills/hyperframes/LICENSE), upstream attribution and applicable terms; repository MIT does not independently relicense this material. |
 | FFmpeg skill guidance | The [skill lock](skills-lock.json) records `digitalsamba/claude-code-video-toolkit` provenance and its original hash. An upstream commit was not recorded; do not invent one. |
 | RicksClips renderer and examples | Imported from the explicitly identified local snapshot, not a verified public Git release. On 2026-12-05 the repository maintainer explicitly confirmed permission to redistribute the copied renderer source. This records that confirmation, not an independently verified upstream license or a new blanket MIT grant. |
 | Roblox-style voice reference | The maintainer also confirmed permission to redistribute the unchanged bundled MP3 on 2026-12-05. This does not authorize a new enrollment, cloned-voice use or impersonation. Each use must have the necessary permission and account authorization. |
@@ -20,12 +20,12 @@ Do not infer a blanket downstream license from this repository being public.
 
 Keep these license files with any redistributed copies of their fonts:
 
-- [Inter license](.agents/skills/hyperframes-creative/frame-presets/code-editorial/fonts/OFL-inter.txt)
-- [EB Garamond license](.agents/skills/hyperframes-creative/frame-presets/code-editorial/fonts/OFL-eb-garamond.txt)
-- [JetBrains Mono license](.agents/skills/hyperframes-creative/frame-presets/code-editorial/fonts/OFL-jetbrains-mono.txt)
+- [Inter license](.agents/skills/hyperframes/assets/frame-presets/code-editorial/fonts/OFL-inter.txt)
+- [EB Garamond license](.agents/skills/hyperframes/assets/frame-presets/code-editorial/fonts/OFL-eb-garamond.txt)
+- [JetBrains Mono license](.agents/skills/hyperframes/assets/frame-presets/code-editorial/fonts/OFL-jetbrains-mono.txt)
 
-The external `animate-text` catalog is not bundled; its adapter's licensing
-caveat remains applicable before downloading or redistributing that catalog.
+The former `animate-text` adapter and its external catalog are not bundled in
+the consolidated skills. Any separately acquired catalog retains its own terms.
 
 ## Style References And Media
 

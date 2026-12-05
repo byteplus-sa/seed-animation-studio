@@ -8,9 +8,12 @@
   at `f7b43ff0db816f098a6c618636b9b0c051295137`.
 - Video character-sheet sync: committed Cinema revision
   `e1eeb7424762187f48e8d82470b7aa21f9892413`.
+- HyperFrames skills-only consolidation: official v0.10.15, commit
+  `d0472870e7be9813b95e80baaecff6f37f725693`; renderer remains 0.8.141.
 - Scope: the initial 29 reusable skills, ten generic core skills, three
   narrated-short skills, two local RicksClips capabilities and one video
-  character-sheet skill, for 45 installed capabilities, complete bundle resources, required
+  character-sheet skill formed 45 capabilities. The approved retirement of
+  six HyperFrames entrypoints leaves 39 installed capabilities, complete bundle resources, required
   shared contracts/runtime code, and portable regression tests.
 - Cinema method: import only explicitly selected bundles from pinned commits.
   The video character-sheet bundle was captured before its source commit;
@@ -20,6 +23,11 @@
   records each imported destination path, original path and original SHA-256.
   Per-file revisions and prior import history distinguish later synced bundles
   from the initial baseline.
+  Superseded files no longer installed are archived in the HyperFrames sync's
+  `retired_files`; replaced paths retain `previous_imports` and exact original
+  records in `replaced_files`. The prior catalog and lock entries remain in
+  `previous_skill_metadata`. The initial Cinema revision, generic-extension
+  inventory and earlier syncs remain historical facts.
   These are source hashes, not claims that adapted files remain unchanged.
 - Current reviewed bundle hashes: [integrity](../.agents/catalog/integrity.json).
 
@@ -199,18 +207,57 @@ Some runtime fields retain Cinema-compatible names, including workflow
 identifiers. Keeping these fields does not install an uncataloged skill.
 The generic `film-production` name now resolves locally without a schema rename.
 
+## HyperFrames Skills Consolidation
+
+The approved update replaces only `hyperframes`, `hyperframes-cli` and
+`hyperframes-registry` from official
+[v0.10.15](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.15),
+commit `d0472870e7be9813b95e80baaecff6f37f725693`. It retires
+`hyperframes-core`, `hyperframes-animation`, `hyperframes-keyframes`,
+`hyperframes-creative`, `hyperframes-studio` and `hyperframes-audio`, including
+their aliases and active catalog/lock entries.
+
+- Format, motion, runtime, design and Studio guidance now lives under
+  `hyperframes/references/`. Update callers rather than leaving retired skills
+  as aliases or discoverable compatibility shims.
+- Selectively retain the release's mixing guide, carve and audio extraction
+  helpers and their local dependencies under `hyperframes`. Source mappings
+  identify `skills/media-use/`; that provider skill is **not installed**.
+- Preserve generic production ownership, the canonical brief and generated
+  unit adapters, manual edits, native audio, privacy, creative freedom,
+  approved non-Latin copy and opt-in RicksClips. See
+  [workspace policy](../.agents/skills/hyperframes/references/workspace-overlay.md)
+  and [destination routing](../.agents/skills/hyperframes/references/animation-workspace.md).
+- Catalog `source_revision` is `v0.10.15`; catalog `upstream_hash` and lock
+  `computedHash` are hashes of each unmodified upstream `SKILL.md`.
+  Per-file source records carry the immutable upstream commit. Current local
+  bytes, including overlays, remain separately covered by bundle integrity.
+- The retained **renderer stays 0.8.141** and runtime wrappers, schemas,
+  production assets and lifecycle values are unchanged. The upstream launcher's
+  **0.9.80 security floor stays intact**; do not use it as a path around the
+  runtime pin. Check compatibility before using new documented features.
+- Preserve Apache-2.0 and bundled font notices at their new paths. Exclude
+  upstream monorepo-only tests, provider dependencies and generated caches;
+  retain standalone helper tests. Detailed selective-source adaptations are in
+  [vendor provenance](../.agents/skills/hyperframes/references/vendor-provenance.md).
+
+This is a skills migration, not runtime qualification. Passing packaging and
+helper tests does not establish new renderer capability or creative approval.
+
 ## Upstream Materials
 
-The HyperFrames bundles preserve source provenance for
+The original HyperFrames import recorded
 `heygen-com/hyperframes` tag `v0.8.141`, revision
 `4a335aa6a1daf7bea766d9bbacc0cb6d43b1ad46`, plus the reviewed Cinema overlays.
-The lock distinguishes upstream entrypoint hashes from local bundle integrity.
+Those historical source records remain preserved; the installed skill bundles
+now use the v0.10.15 revision above. The lock distinguishes upstream entrypoint
+hashes from local bundle integrity.
 
 Preserve notices and licenses included with fonts, scripts and other vendored
 assets. This repository does not grant new rights over third-party material.
 Verify the applicable terms before redistributing external registry items,
-character assets or catalogs. The bundled `animate-text` adapter's external
-catalog licensing caveat remains relevant; that catalog is not installed here.
+character assets or catalogs. The former `animate-text` adapter and its
+external catalog are not part of the consolidated bundle.
 
 ## Verification Boundary
 

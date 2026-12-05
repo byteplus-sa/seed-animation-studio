@@ -116,11 +116,20 @@ class RicksImportTests(unittest.TestCase):
         source_fields = {
             "source_path", "source_sha256", "source_revision", "previous_imports"
         }
+        imports = {
+            relative: entry
+            for relative, entry in self.manifest["imported_files"].items()
+            if entry.get("source_repository") != "heygen-com/hyperframes"
+        }
+        for sync in self.manifest["skill_syncs"]:
+            if sync.get("source_repository") == "heygen-com/hyperframes":
+                imports.update(sync["replaced_files"])
+                imports.update(sync["retired_files"])
         historical = {
             relative: {
                 key: value for key, value in entry.items() if key in source_fields
             }
-            for relative, entry in self.manifest["imported_files"].items()
+            for relative, entry in imports.items()
             if entry.get("source_workspace") != SOURCE_WORKSPACE
             and not relative.startswith(".agents/skills/seedance-character-sheet/")
         }
@@ -240,9 +249,9 @@ class RicksImportTests(unittest.TestCase):
                 )
         self.assertFalse((ROOT / VOICE_ROOT / "assets/voice-reference.mp3").exists())
 
-    def test_only_45_canonical_skills_and_relative_host_aliases_are_installed(self):
+    def test_only_selected_canonical_skills_and_relative_host_aliases_are_installed(self):
         canonical = list((ROOT / ".agents/skills").glob("*/SKILL.md"))
-        self.assertEqual(len(canonical), 45)
+        self.assertEqual(len(canonical), 39)
         self.assertEqual({path.parent.name for path in canonical}, set(SKILLS))
         aliases = list((ROOT / ".claude/skills").iterdir())
         self.assertEqual({path.name for path in aliases}, set(SKILLS))

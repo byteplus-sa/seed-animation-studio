@@ -78,7 +78,10 @@ jobs:
       - name: Compile and run credential-free smoke checks
         run: |
           PYTHONPYCACHEPREFIX="$RUNNER_TEMP/pycache" uv run --no-sync python -m compileall -q .agents tests
-          node --test .agents/skills/hyperframes/scripts/plugin-cli.test.mjs
+          node --test .agents/skills/hyperframes/scripts/*.test.mjs \
+            .agents/skills/hyperframes/scripts/lib/*.test.mjs \
+            .agents/skills/hyperframes/audio/scripts/*.test.mjs \
+            .agents/skills/hyperframes/audio/scripts/lib/*.test.mjs
           bash -n .agents/skills/seed3d/scripts/seed3d.sh
           bash .agents/skills/seed3d/scripts/seed3d.sh submit https://example.invalid/front.png --dry-run
           uv run --no-sync python -B .agents/scripts/workspace_preferences.py show

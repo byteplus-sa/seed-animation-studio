@@ -1,12 +1,12 @@
 # Seed Animation Studio
 
-A curated library of **45 reusable agent skills** for production, prompting,
+A curated library of **39 reusable agent skills** for production, prompting,
 assets, composition and review, from pinned Cinema revisions and an explicitly
 recorded local RicksClips snapshot.
 The repository serves animation use cases; the skills retain their existing
 names and reusable contracts. Medium, style and delivery come from the brief.
 
-Generic `film-production` orchestration, HyperFrames entry/CLI/Studio skills,
+Generic `film-production` orchestration, consolidated HyperFrames/CLI/registry skills,
 asset and performance specialists, setup and update are included. No
 animation-only workflow, new production profile or schema is introduced.
 Narrated-animation and illustrated-story planners are opt-in creative routes
@@ -46,6 +46,11 @@ Python 3.11+ is required. Rendering and media operations additionally need
 the relevant installed Node.js, Chrome/Chromium and FFmpeg runtimes.
 The inherited Studio wrapper uses HyperFrames `0.8.141`; do not silently
 upgrade it or install missing workflow skills.
+The HyperFrames skills use **v0.10.15**, with format, motion, design, Studio
+and selective audio helpers consolidated under `hyperframes`. New guidance
+does not establish compatibility with the retained renderer. The upstream
+launcher keeps its `0.9.80` security floor and is not the execution path for
+this legacy runtime. See the [runtime boundary](.agents/contracts/hyperframes-runtime.md).
 
 Source model guidance is not live capability evidence. Any generation needs
 explicit scope, current exact-model/tool verification and the retained
@@ -62,9 +67,8 @@ to write prompts or run offline metadata checks.
 | **narrated-animated-short** | Plan narration-first animated shorts across visual styles with measured cues, Seedream art, Seedance motion, and playback checks for style, camera and physics. |
 | **illustrated-story-short** | Plan original shorts with Seedream character and location art, measured Seed TTS 3 narration and Seedance camera movement. |
 | **film-production** | General narrative orchestrator for cinematic shorts, films, shows and custom production, with scoped Studio edits and preserved legacy workflows. |
-| **hyperframes** | HyperFrames entry point with local narrative routing to film-production, preserved micro-drama workflows, and composition/editing domains; no workflow installation. |
-| **hyperframes-cli** | HyperFrames CLI development loop — init, add, catalog, capture, lint, check, snapshot, and render workflows, run through the pinned workspace entry. |
-| **hyperframes-studio** | Working with a person in HyperFrames Studio — when a message asks for a change at all, how a new film is planned and built, and timeline layout conventions with safe zones; the final gate runs through studio_project.py check. |
+| **hyperframes** | Consolidated composition, motion, design, Studio and scoped audio guidance; preserve film-production ownership, opt-in RicksClips and the canonical brief. |
+| **hyperframes-cli** | HyperFrames checks, snapshots, previews, renders and diagnostics through the pinned workspace entry; verify newer features before use. |
 | **setup** | Interview users and remember safe workspace or production preferences across sessions without starting generation. |
 | **update** | Preview Git or staged ZIP updates, preserve local work and preferences, and apply only reviewed changes with backups. |
 
@@ -107,16 +111,18 @@ to write prompts or run offline metadata checks.
 | **seed-tts-3** | Author explicitly selected Seed TTS 3 speech with sentence-level tags, pronunciation guidance, multilingual passages and stable dialogue turns; no API calls or audio generation. |
 | **story-short-voice** | Write or synthesize story narration with selectable General Story, Roblox-style or custom authorized voice, preserving approved wording and pace. |
 
-### Motion Graphics
+### Registry Components
 
 | Skill | Purpose |
 | --- | --- |
-| **hyperframes-core** | Composition contract for renderable HTML video — timing data-attributes, clips, tracks, sub-compositions, variables, determinism rules, and validation. |
-| **hyperframes-animation** | Atomic motion rules, multi-phase scene blueprints, transitions, and the seven runtime adapters (GSAP, Lottie, Three.js, Anime.js, CSS, WAAPI, TypeGPU). |
-| **hyperframes-keyframes** | Seek-safe 2D/3D keyframes — punch-ins, camera moves, Ken Burns, match-cut handoffs, masks, SVG morph/draw, and runtime-specific APIs. |
-| **hyperframes-creative** | Non-animation creative direction — design specs, palettes, typography, narration, beat planning, audio-reactive visuals, and brand style. |
-| **hyperframes-audio** | Mixing audio already placed in a composition — fades, crossfades, ducking, effect chains, automation envelopes, and submix buses. |
-| **hyperframes-registry** | Search, install, and wire hosted registry blocks and components into compositions before hand-building named visuals. |
+| **hyperframes-registry** | Find and wire editable registry blocks and components; preserve privacy and verify compatibility with the retained renderer. |
+
+Composition guidance is under `hyperframes/references/`: `format.md`,
+`motion.md`, `look.md`, `runtimes.md` and `mixing.md`. Read
+[workspace rules](.agents/skills/hyperframes/references/workspace-overlay.md)
+and [local routing](.agents/skills/hyperframes/references/animation-workspace.md)
+first. Audio helpers live under `hyperframes/audio/`; `media-use` is not
+installed, and native audio needs no automatic finishing.
 
 ### Finishing And Review
 
@@ -134,7 +140,7 @@ to write prompts or run offline metadata checks.
 ```text
 .agents/
   AGENTS.md
-  skills/       Canonical 45 discoverable bundles
+  skills/       Canonical 39 discoverable bundles
   contracts/    Scope, execution boundaries and schemas
   scripts/      Shared validation, registry, boards and Studio support
   support/      Legacy implementation dependencies, not extra skills
@@ -184,7 +190,10 @@ uv run mypy .agents/scripts
 uv run mypy .agents/skills/scene-board-sheet/scripts
 uv run mypy .agents/skills/subtitle-sidecars/scripts
 uv run python -m compileall -q .agents tests
-node --test .agents/skills/hyperframes/scripts/plugin-cli.test.mjs
+node --test .agents/skills/hyperframes/scripts/*.test.mjs \
+  .agents/skills/hyperframes/scripts/lib/*.test.mjs \
+  .agents/skills/hyperframes/audio/scripts/*.test.mjs \
+  .agents/skills/hyperframes/audio/scripts/lib/*.test.mjs
 bash -n .agents/skills/seed3d/scripts/seed3d.sh
 uv run python -B -m unittest discover -s .agents/skills/seed3d/tests -v
 uv run python -B -m unittest discover -s .agents/skills/ricksclips-video/code/tests -v

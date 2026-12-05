@@ -2,7 +2,7 @@
 
 ## Installed Capabilities
 
-This repository contains exactly the 45 skills listed in the
+This repository contains exactly the 39 skills listed in the
 [catalog](../catalog/skills.json) and [README](../../README.md). It supports
 independent prompt writing, story development, boards, motion-design domains,
 deterministic graphics, subtitles, review and registered production.
@@ -13,6 +13,13 @@ their generic names and contracts. Medium and style come from the project
 brief; they do not require an animation-only workflow or schema.
 Installed capabilities do not establish live provider access, available
 assets, or measured end-to-end readiness.
+
+HyperFrames skills use v0.10.15 with three discoverable entrypoints:
+`hyperframes`, `hyperframes-cli` and `hyperframes-registry`. Composition,
+motion, design, Studio and selectively retained audio helpers now live inside
+`hyperframes`. This consolidation does not install `media-use` or change
+the retained renderer 0.8.141, production owner, workflow values or privacy
+controls. See the [runtime boundary](hyperframes-runtime.md).
 
 `narrated-animated-short` and `illustrated-story-short` are opt-in creative
 planners that hand authorized production to `film-production`, not new runtime
