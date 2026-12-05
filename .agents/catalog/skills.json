@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "skills": {
+    "acting-direction": {
+      "kind": "leaf",
+      "description": "Direct character objectives, tactics, listening and performance beats. Use for scene acting, dialogue delivery or flat performances. Not for generation or model-specific cue encoding.",
+      "readme_summary": "Plan character intentions, listening and performance beats before shot design; prompt-only direction, with no generation or take approval.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": null
+    },
+    "blocking-map": {
+      "kind": "leaf",
+      "description": "Project-agnostic method for giving Seedance character DISPOSITION via a color-coded outline schematic \u2014 a \"staging reference\" (blocking map). Use WHENEVER a user attaches a frame/still and asks for a blocking map / staging reference, whenever a video prompt needs precise multi-character staging (who is where, facing which way), whenever characters jump seats or swap places between shot sizes, when a clip with people must continue but Seedance cannot extend it, or when these terms clearly refer to cinematic staging. Do not trigger for generic software diagrams, architecture, charts, or maps. Figures are ALWAYS bound to letters A, B, C, D... in PROMPT TEXT ONLY \u2014 no letters are drawn on the map. The map is GEOMETRY ONLY \u2014 it must never bleed style, colors, wardrobe, or location into the shot.",
+      "readme_summary": "Tigran's project-agnostic method for giving Seedance character DISPOSITION via a color-coded outline schematic \u2014 a \"staging reference\" (blocking map).",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": "Portability overlay: preserve current-brief language, market, identity and project scope; remove prior-run assumptions and keep explicit localization examples opt-in."
+    },
+    "brief-intake": {
+      "kind": "leaf",
+      "description": "Shape intent-led production briefs and directing proposals while preserving confirmed choices and source material. Use for a new brief or scoped revision. Never generates media or invokes other skills.",
+      "readme_summary": "Shape intent-led briefs; hand off footage for native-first, capability-checked analysis while preserving confirmed decisions.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": "Selective native-analysis port from byteplus-sa/ark-director PR #47 at 391d5c67718c9c8b0606368ee4ad552fea79678b. Preserve selected-unit scope, source scripts, draft ledger and promotion window, shared canon, named deliveries and legacy layouts."
+    },
+    "editorial-review": {
+      "kind": "leaf",
+      "description": "Review actual cuts for coverage, pacing and continuity with hash-bound notes. Use for assembly or editorial feedback. Do not use for generation, rendering or automatic timeline edits.",
+      "readme_summary": "Review actual cuts and explicit edit snapshots for coverage, pacing and continuity without applying Studio edits.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": null
+    },
+    "ffmpeg": {
+      "kind": "vendored",
+      "description": "Video and audio processing with FFmpeg. Use for format conversion, resizing, compression, audio extraction, and preparing assets for Remotion. Triggers include converting GIF to MP4, resizing video, extracting audio, compressing files, or any media transformation task.",
+      "readme_summary": "Video and audio processing with FFmpeg. Use for format conversion, resizing, compression, audio extraction, and preparing assets for editing and assembly. Covers converting GIF to MP4, resizing video, extracting audio, compressing files, and any media transformation task.",
+      "dependencies": [],
+      "source_revision": null,
+      "upstream_hash": "8d5161a994a722d3da88e1183d73bcc2b024291f2773c7e9036b602da2ad579e",
+      "overlay_notes": "Installed bundle includes local adapter guidance; source commit was not recorded. Audio-preservation overlay in SKILL.md and references/comparison.md removes default padding and finishing passes, retains explicit editing recipes and read-only diagnostics, and copies comparison audio unchanged. Compare with upstream before re-vendoring."
+    },
+    "html-graphic-render": {
+      "kind": "leaf",
+      "description": "Author and render deterministic static graphics from one project-local HTML entrypoint with CSS/SVG dependencies into exact-size PNGs with exact typography, approved local assets, optional transparency, and hash-bound provenance. Use for posters, title or end cards, product grids, UI/screens, price and CTA treatments, lower-thirds, and static overlays when copy and layout must be exact. Use a hybrid when generated or acquired imagery needs deterministic type and composition. Do not use for invented photographic or illustrative imagery, semantic image edits, animation/video, or production review galleries.",
+      "readme_summary": "Author and render exact-size static posters, cards, product grids, UI, and transparent overlays from one project-local HTML entrypoint with CSS/SVG dependencies, exact-copy checks, and schema-valid provenance.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": "Portability overlay: preserve current-brief language, market, identity and project scope; remove prior-run assumptions and keep explicit localization examples opt-in."
+    },
+    "hyperframes-animation": {
+      "kind": "vendored",
+      "description": "Compose motion rules, transitions and runtime adapters. Use for deterministic HyperFrames animation and motion diagnostics. Not for generating media.",
+      "readme_summary": "Atomic motion rules, multi-phase scene blueprints, transitions, and the seven runtime adapters (GSAP, Lottie, Three.js, Anime.js, CSS, WAAPI, TypeGPU).",
+      "dependencies": [],
+      "source_revision": "v0.8.141",
+      "upstream_hash": "b35f1f8eff68e9ff480a5d5d343a1bf5a40ebb7d0d9be20b0b980cfdb36047f3",
+      "overlay_notes": "Vendored from github:heygen-com/hyperframes tag v0.8.141 (commit 4a335aa6a1daf7bea766d9bbacc0cb6d43b1ad46); previously CLI 0.8.38. upstream_hash and the lock computedHash are the sha256 of the unmodified upstream SKILL.md. Local portability overlay: preserve approved non-Latin copy, require licensed script-covering fonts, use explicit number locales and language-aware narration timing; retain upstream design and provenance. Audio-preservation overlay in techniques.md retains B-roll native sound instead of default muting."
+    },
+    "hyperframes-audio": {
+      "kind": "vendored",
+      "description": "Mix audio already placed in HyperFrames. Use for explicitly requested gain, fades, effects and automation. Not for sourcing audio or automatic finalization.",
+      "readme_summary": "Mixing audio already placed in a composition \u2014 fades, crossfades, ducking, effect chains, automation envelopes, and submix buses.",
+      "dependencies": [],
+      "source_revision": "v0.8.141",
+      "upstream_hash": "03007db5f0ea61f093c401f681e30d686c4a490f7462c6fd34949722e881b278",
+      "overlay_notes": "Vendored from github:heygen-com/hyperframes tag v0.8.141 (commit 4a335aa6a1daf7bea766d9bbacc0cb6d43b1ad46); previously CLI 0.8.38. upstream_hash and the lock computedHash remain the sha256 of the unmodified upstream SKILL.md. Local audio-preservation overlay in SKILL.md and references/attributes.md removes mandatory/default carve finishing instructions: native audio is sufficient unchanged and effects require explicit user scope. Effect implementations and carve.mjs remain upstream capabilities, not automatic callers. Studio provenance remains required and distinct from processing; checks use studio_project.py. Preserve this overlay when re-vendoring."
+    },
+    "hyperframes-core": {
+      "kind": "vendored",
+      "description": "Define deterministic HyperFrames compositions, timing and media placement. Use before writing composition HTML or editing a timeline.",
+      "readme_summary": "Composition contract for renderable HTML video \u2014 timing data-attributes, clips, tracks, sub-compositions, variables, determinism rules, and validation.",
+      "dependencies": [],
+      "source_revision": "v0.8.141",
+      "upstream_hash": "18ac7784765cc29af5a4d88f2a63a15deaf5395985009af188b5e3718edcfe3d",
+      "overlay_notes": "Vendored from github:heygen-com/hyperframes tag v0.8.141 (commit 4a335aa6a1daf7bea766d9bbacc0cb6d43b1ad46); previously CLI 0.8.38. upstream_hash and the lock computedHash remain the sha256 of the unmodified upstream SKILL.md. Local audio-preservation overlay in references/creator-editing-recipes.md and references/variables-and-media.md retains B-roll native sound; separate editing and muting require explicit scope. Runtime contracts remain unchanged."
+    },
+    "hyperframes-creative": {
+      "kind": "vendored",
+      "description": "Plan HyperFrames typography, palettes, visual hierarchy and beats. Use for design direction and composition, not atomic animation or media generation.",
+      "readme_summary": "Non-animation creative direction \u2014 design specs, palettes, typography, narration, beat planning, audio-reactive visuals, and brand style.",
+      "dependencies": [],
+      "source_revision": "v0.8.141",
+      "upstream_hash": "9da7b7ac84c8d884b54125887ecca1a645a38337013082b96af2fdc0259c945a",
+      "overlay_notes": "Vendored from github:heygen-com/hyperframes tag v0.8.141 (commit 4a335aa6a1daf7bea766d9bbacc0cb6d43b1ad46); previously CLI 0.8.38. upstream_hash and the lock computedHash are the sha256 of the unmodified upstream SKILL.md. Local portability overlay: preserve approved non-Latin copy, require licensed script-covering fonts, use explicit number locales and language-aware narration timing; retain upstream design and provenance. Local creative-policy overlay in SKILL.md and house-style, video-composition, motion-principles, design-adherence, prompt-expansion and beat-direction references: brief-led aesthetics without palette, decoration, focal-point or motion quotas; preserve brand locks and runtime safeguards when re-vendoring."
+    },
+    "hyperframes-keyframes": {
+      "kind": "vendored",
+      "description": "Author seek-safe transforms, camera paths, masks and keyframes. Use for HyperFrames motion edits and keyframe diagnostics, not broad production planning.",
+      "readme_summary": "Seek-safe 2D/3D keyframes \u2014 punch-ins, camera moves, Ken Burns, match-cut handoffs, masks, SVG morph/draw, and runtime-specific APIs.",
+      "dependencies": [],
+      "source_revision": "v0.8.141",
+      "upstream_hash": "d6484e8367ed522f2a89af9ec30ae3cd86ae243b5a23c5ab00a7a682e3d1a791",
+      "overlay_notes": "Vendored from github:heygen-com/hyperframes tag v0.8.141 (commit 4a335aa6a1daf7bea766d9bbacc0cb6d43b1ad46); previously CLI 0.8.38. upstream_hash and the lock computedHash are the sha256 of the unmodified upstream SKILL.md. No local overlays; bundle matches upstream."
+    },
+    "hyperframes-registry": {
+      "kind": "vendored",
+      "description": "Discover and wire HyperFrames registry components. Use for named visuals, transitions and project-local components, not installing workflow skills.",
+      "readme_summary": "Search, install, and wire hosted registry blocks and components into compositions before hand-building named visuals.",
+      "dependencies": [],
+      "source_revision": "v0.8.141",
+      "upstream_hash": "f1925b202cabd125b509658b11db593b55340b1926ecb056fc31aa4233a2b4f6",
+      "overlay_notes": "Vendored from github:heygen-com/hyperframes tag v0.8.141 (commit 4a335aa6a1daf7bea766d9bbacc0cb6d43b1ad46); previously CLI 0.8.38. upstream_hash and the lock computedHash are the sha256 of the unmodified upstream SKILL.md. Local overlay: one paragraph in SKILL.md; the rest of the bundle matches upstream. Workspace overlay: `hyperframes feedback --search-miss` is replaced by a note in handoff.md because it sends a report to an external service."
+    },
+    "prompt-review": {
+      "kind": "orchestrator",
+      "description": "Review BytePlus prompts for strict review_mode, explicit prompt QA or required rules. Default generation uses minimal inline preflight without this full checklist workflow. Never reviews generated media.",
+      "readme_summary": "Review BytePlus prompts in strict review_mode or for explicit review/required rules; default generation uses minimal inline preflight without full checklists.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": "Portability overlay: preserve current-brief language, market, identity and project scope; remove prior-run assumptions and keep explicit localization examples opt-in."
+    },
+    "scene-board-sheet": {
+      "kind": "leaf",
+      "description": "Assemble scene-board records, review sheets and timed animatics from existing panels. Use for board validation, repair planning and assembly. Never generates images or video references.",
+      "readme_summary": "Derive a scene's storyboard record from its shot plan at L1, L2 (default) or L3, register generated and edited panels, plan panel-only repairs, and build annotated sheets, an animatic and a static review page.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": null
+    },
+    "scene-craft": {
+      "kind": "leaf",
+      "description": "Write and audit screenplay scenes using an explicitly selected craft framework. Use for scene drafts or structural feedback; the bespoke five-element engine is an option, not a universal defect gate.",
+      "readme_summary": "Apply the five-element dramatic engine when selected, preserving supplied scripts, alternative narrative structures and intended shot duration.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": "Portability overlay: preserve current-brief language, market, identity and project scope; remove prior-run assumptions and keep explicit localization examples opt-in."
+    },
+    "seed-tts-3": {
+      "kind": "leaf",
+      "description": "Write and refine Seed TTS 3.0 speech prompts. Use for expressive narration, inline tags, pronunciation, multilingual speech, and dialogue. Do not use for API setup or voice-training operations.",
+      "readme_summary": "Author explicitly selected Seed TTS 3 speech with sentence-level tags, pronunciation guidance, multilingual passages and stable dialogue turns; no API calls or audio generation.",
+      "dependencies": [],
+      "source_revision": "user-supplied-consolidated-2026-12-02",
+      "upstream_hash": "d2e651239e9a44b85b0bdfc7446081d7e72fb6a6039b65062e07b65c62b9a6c2",
+      "overlay_notes": "User-supplied consolidated prompting bundle. Two internal-only reference links omitted while retaining tag revision 52 and language revision 135 snapshots checked on 2026-11-13. Peer-reviewed overlay distinguishes literal bracketed speech from intended controls and requires approval before a spoken rendering when escaping is unverified. Existing audio routes and defaults unchanged; maintained manually outside automated sync allowlists. No API calls, generation, training or script contracts."
+    },
+    "seedance-camera-presets": {
+      "kind": "leaf",
+      "description": "Turn a named camera move or preset \u2014 dolly, pan, tilt, orbit, crane, jib, tracking, handheld, FPV, aerial, bullet time, dolly zoom, crash zoom, whip pan, optical zoom, Dutch angle, one-take, or static \u2014 or a shot framing (single, two-shot, over-the-shoulder, over-the-hip, point of view, insert) \u2014 into a canonical, drop-in Camera block for a Seedance prompt formula. Use when the user asks for a camera preset, camera movement style, shot framing, or a shot's camera treatment, and when a shot plan names a move or framing to word. Bullet time here is the camera-orbit technique (freeze + orbit); speed-ramp and slow-mo timing belong to seedance-pacing-presets. One-take here is the pass-through camera path; single-shot no-cuts pacing belongs to seedance-pacing-presets. Lens and focal-length optics belong to seedance-lens-presets.",
+      "readme_summary": "Compose prompt-only camera moves and framing, including optical zoom, Dutch angle, dolly, orbit, FPV, whip pan, and single, two-shot, over-the-shoulder, point-of-view and insert framing.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": null
+    },
+    "seedance-pacing-presets": {
+      "kind": "leaf",
+      "description": "Write pacing direction for a Seedance clip when the brief asks for timing, a speed change, montage rhythm, a hold or a named transition. Prompt composition only.",
+      "readme_summary": "Compose prompt-only rhythm, speed ramps, time-lapse, freeze frame, progressive part-by-part changes and named picture/audio transitions, including match cuts, dissolves, wipes and J/L cuts.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": null
+    },
+    "seedance-prompt": {
+      "kind": "leaf",
+      "description": "Write and refine Seedance video prompts, including reference, edit and extension briefs. Use for any Seedance model. Do not use for image prompts, media execution or account setup.",
+      "readme_summary": "Use unified 2.5-based composition with reference, edit, extension and staging guidance for any selected Seedance model; preserve source locks and caller-owned execution.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": "Consolidated 2.5-based craft and useful 2.0 practices with exact-model capability boundaries, Cinema source preservation and independent dialogue/market specialists. No provider support inferred."
+    },
+    "seedance-prompt-25-dialogue": {
+      "kind": "leaf",
+      "description": "Write or revise spoken-dialogue direction for Seedance in any language: check whether the language is natively supported, preserve approved exact words, speaker identity and register, direct accent, code-switching and delivery, and handle unsupported languages through annotation, a supported spoken language with subtitles, or an explicitly requested audio-first track. Diagnose a specific heard pronunciation or delivery problem before proposing a word-scoped retake or splice. Use for micro-drama and other video prompts with non-English or multilingual dialogue; this independent prompt-only leaf returns a dialogue layer and does not submit generation tasks. Market packs such as seedance-prompt-25-filipino add language-specific depth.",
+      "readme_summary": "Direct spoken dialogue for Seedance in any language: native-language check, register and accent, code-switching, and word-scoped repairs.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": "Portability overlay: preserve current-brief language, market, identity and project scope; remove prior-run assumptions and keep explicit localization examples opt-in."
+    },
+    "seedance-shot-design": {
+      "kind": "leaf",
+      "description": "Design shot lists, requested camera paths and coverage for difficult staging, spatial continuity or a diagnosed readability problem. Preserve source locks, performance and timing. Ordinary shots can be authored directly from the brief.",
+      "readme_summary": "Design requested coverage, resolve difficult staging and preserve the scene\u2019s intended action, sound and source locks.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": "Portability overlay: preserve current-brief language, market, identity and project scope; remove prior-run assumptions and keep explicit localization examples opt-in."
+    },
+    "seedream-edit": {
+      "kind": "leaf",
+      "description": "Prepare bounded Seedream image edits with point or bounding-box targets. Use for replacing objects, changing regions, or placing elements in an existing image. Verify selected-model and tool support.",
+      "readme_summary": "Prepare bounded Seedream image edits with point or bounding-box targets, preserving the selected model and verifying provider and connected-tool support before submission.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": null
+    },
+    "seedream-prompt": {
+      "kind": "leaf",
+      "description": "Write Seedream image-generation and editing prompts with ordered references and composition control. Use for synthesized imagery, not exact typography, logo geometry, or deterministic layouts.",
+      "readme_summary": "Write Seedream prompts for synthesized or edited imagery while routing exact typography, pricing, CTA, product grids, logos, and pixel layouts to deterministic graphics.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": null
+    },
+    "seedream-prop-asset": {
+      "kind": "leaf",
+      "description": "Write structured Seedream prompts for prop and product identity sheets used as Seedance or storyboard references. Applies the prop threshold and acquisition-first rule, then plans the views - front and back by default, plus a side view when the user asks or the object's profile carries its identity. Invoke when the user asks for a prop sheet, product reference, hero object, vehicle, device, tool, scene-variant wearable, or prop state variant with Seedream.",
+      "readme_summary": "Writes structured Seedream prompts for prop and product identity sheets after the prop threshold and acquisition-first check. Shows front and back views by default, adding a side view when the user asks or the object needs it. Use for held, recurring, story-critical, or scene-variant objects that Seedance must reproduce.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": null
+    },
+    "seedream-storyboard": {
+      "kind": "leaf",
+      "description": "Create, revise, and optionally generate production-ready cinematic storyboards\u2014from one hero panel with alternatives to a multi-panel continuity sequence\u2014with BytePlus Seedream. Supports two delivery modes \u2014 single-image grid (one image containing all panels, default) and separate images (one image per panel). Boards are planning and review artifacts, never Seedance references. Use whenever the user asks for storyboards, shot boards, continuity boards, storyboard frames, visual sequences, previsualization, scene panels, or image planning for film, advertising, animation, games, or AI video.",
+      "readme_summary": "Create, revise, and optionally generate production-ready cinematic storyboards\u2014from one hero panel with alternatives to a multi-panel continuity sequence\u2014with BytePlus Seedream. Boards are planning and review artifacts, never Seedance references.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": null
+    },
+    "series-continuity": {
+      "kind": "leaf",
+      "description": "Maintain story-bible, state and character-knowledge continuity records. Use for connected scenes or episodes and continuity audits. Do not use for generation or changing canon.",
+      "readme_summary": "Maintain shared story state and character-knowledge continuity with scoped, evidence-backed contradiction audits.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": null
+    },
+    "sound-post": {
+      "kind": "leaf",
+      "description": "Write cue sheets, mix decisions and listening evidence for an edit. Use for dialogue, ambience, score or sound-post planning and review. Do not use for audio generation or rendering.",
+      "readme_summary": "Write edit-bound sound cue sheets, mix decisions and honest listening evidence without generating or mixing media.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": "Portability overlay: preserve current-brief language, market, identity and project scope; remove prior-run assumptions and keep explicit localization examples opt-in."
+    },
+    "story-development": {
+      "kind": "leaf",
+      "description": "Prepare premises, treatments, outlines and script-led scene lists. Use for narrative development or adapting supplied material. Do not use for generation or production orchestration.",
+      "readme_summary": "Prepare source-preserving premises, treatments, outlines and script-led scene lists without imposing a format formula.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": null
+    },
+    "subtitle-sidecars": {
+      "kind": "leaf",
+      "description": "Write multilingual SRT and WebVTT from locked text and measured timing. Use for film, short or episode sidecars. Do not use for translation, transcription or burned-in captions.",
+      "readme_summary": "Write multilingual SRT/WebVTT from locked text and measured timing using the retained shared subtitle engine.",
+      "dependencies": [],
+      "source_revision": "workspace",
+      "upstream_hash": null,
+      "overlay_notes": null
+    }
+  }
+}

@@ -1,0 +1,72 @@
+# Seedance Reference — Directorial Axes
+
+Canonical reference for composing directorial axes from the preset skills. Each
+preset skill resolves one axis into canonical prompt phrasing that drops into
+the six-part formula (Subject + Action + Scene + Visual Style + Camera + Audio);
+they are prompt-composition only and never call the API themselves.
+
+| Axis | Skill | Notes |
+|---|---|---|
+| Shot plan: coverage, per-shot camera, lens intent and light | `seedance-shot-design` | Decides shot count, purpose, size, angle, move or hold and light source from approved intent and readable evidence; repetition and equal durations are valid |
+| Camera movement & camera styles | `seedance-camera-presets` | Named or custom paths, compatible components and ordered style transitions; move simplicity is a heuristic, not a cap on requested or delegated choreography |
+| Lens / focal length / aperture / sensor | `seedance-lens-presets` | Always pairs numeric optics with the visible result; resolve requested 4K against current model capabilities |
+| Lighting | `seedance-lighting-presets` | Causal lighting presets; emit both the Seedream `Lighting:` recipe (elements) and the Seedance visual-style phrase so image + video share one lighting intent |
+| Color grading | `color-grade-palettes` | Named or custom looks in the Visual Style slot, including compatible combinations and ordered palette transitions; preserve approved look scope; optional FFmpeg match graphs in the mix step |
+| Performance intentions and listening | `acting-direction` | Scene-level motives, goals, tactics and trigger/registration/response ledger; source-bound performance plan before shot design |
+| Seedance performance encoding | `seedance-acting-console` | Encode supplied intentions with readable cues; emotion bank optional, no repeated scene analysis |
+| Staged fighting | `seedance-fight-choreography` | Stable participants and props, readable exchanges, reactions and settled end states |
+| Scene structure & dramaturgy | `scene-craft` | Selected framework; five-element engine is opt-in, never a universal defect gate |
+| Staging / blocking | `blocking-map` | Color-coded outline schematic for character disposition; geometry only, no style bleed |
+| Pacing / rhythm | `seedance-pacing-presets` | Speed ramps and montage pacing; second-level timestamps are opt-in and not frame-accurate |
+| Original music / vocal master, audio-first track | `seed-audio-prompt` | Seed Audio prompt structure (T2A/TA2A) for an original music or vocal master |
+| Production design: sets, props and locations with an emotional function | `seedream-location-asset`, `seedream-prop-asset` | The element manifest's optional `emotional_function` (see element identification) turns a feeling into visible design: fit, scale, height, pattern, age; a counterpoint location states a world rule |
+| Editorial structure: intercut, ellipsis, inserts | `seedance-pacing-presets`, `seedance-shot-design` | Blink cuts, intercuts and vision flashes are assembly-only cuts: each side is generated at a natural length and cut in post; the scene's shot plan records them. Describe a requested shift of focus and verify the result in the take |
+| Sonic motif and voice treatment | `seed-audio-prompt` | A recurring sound for a power or ordeal (layered voice, abrasive drone, solo vocal) with one curve keyed to the scene's beats |
+| Storyboard, full multi-scene production | `seedream-storyboard`, `scene-board-sheet`, `film-production` | Boards are planning and review artifacts, never Seedance references (`board.animatic_review_only`): their staging goes into prompt text. Scene boards run at L1, L2 (default) or L3 per scene, repair failed panels by editing, and assemble into a sheet and animatic; `film-production` orchestrates across scenes |
+
+## Composition rules
+
+Delegated creative authorship permits custom looks, fictional staging and
+camera, lens, lighting and palette proposals without user-specified preset or
+technical axis names. Choose only what serves the brief; recipes are optional,
+and quiet, ungraded or unchanged treatments remain valid. Label inventions as
+proposals, not source facts or user approvals. Preserve explicit locks, supplied
+scripts, identities, factual claims and user-specified use limits. Source-preserving
+edits and technical conform change only the authorized `may_change` scope;
+delegation does not reopen protected optics, palettes or ungraded delivery.
+Keep existing approval, generation and capability checks. Use only installed
+skills and available tools; missing departments remain gaps, not new installs.
+Keep proposals within the selected production/unit scope and preserve shared canon.
+
+For character-performance scenes, follow
+[Performance direction](performance-direction.md): establish the performance
+plan first, then reconcile readability with shot design and encode cues.
+Prompt review checks `acting.plan_bound` and, for fights,
+`fight.readable_exchange`. Take review and editorial review must inspect
+critical responses in actual playback/listening; camera fidelity alone does
+not establish acting quality.
+
+An ordinary shot can go straight to `seedance-prompt` when its event or sustained state, source locks and required inputs are known. Record its viewer-facing purpose in the scene. Choose `seedance-shot-design` when coverage, blocking or a failed take needs specialist attention. Use a single relevant preset for a requested technique or an unresolved problem. A clear plain-language hold, movement or light change needs no preset lookup. Keep actor energy, camera movement and edit rhythm independent.
+
+Carry a confirmed project axis or explicitly authorized override into the prompt. Preserve sustained holds, requested compound moves, scripts and source optics. Preserve requested focus transitions provisionally, inspect the selected binding and consider authorized post or blocking repairs when actual footage misses the intended focal plane.
+
+The production design, editorial and sonic motif axes do not live in the shot
+line alone. Production design reaches the element sheets and the prompt's scene
+description, editorial structure reaches the shot plan's assembly cuts and the
+Studio edit, and a sonic motif reaches the Audio block or the separate Seed
+Audio prompt. When one of them is confirmed, the scene records where it is
+carried.
+
+Compose compatible looks, motivated light sources and camera paths within the
+same interval. Ordered transitions may change palette, light or camera style
+across a shot or scene; state boundaries and endpoints and preserve locked
+continuity. A sustained source is a choice, not a universal lighting rule.
+One or two camera moves is a simplicity heuristic, not a cap on requested or
+delegated choreography. Return genuine simultaneous contradictions or verified
+capability conflicts; do not drop choices by count or require style purity.
+Record the plan and resolved phrases in `shot.md` alongside the prompt snapshot.
+
+Load `seedance-lighting-presets` / `color-grade-palettes` alongside
+`seedream-prompt` when generating matching element sheets. For animation
+media or music-driven timing, describe the medium or section map inside the
+`seedance-prompt` prompt.

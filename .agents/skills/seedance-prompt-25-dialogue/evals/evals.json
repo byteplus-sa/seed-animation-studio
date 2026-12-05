@@ -1,0 +1,74 @@
+{
+  "skill_name": "seedance-prompt-25-dialogue",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write Seedance dialogue direction for a Brazilian Portuguese confrontation between a CEO and a temp worker.",
+      "expected_output": "Returns Portuguese dialogue and delivery direction, distinguishing the historical language list from verified exact-model support.",
+      "files": [],
+      "expectations": [
+        "Reports applicable exact-model evidence or leaves support unresolved; inclusion in the historical list alone does not establish support.",
+        "Keeps approved dialogue inside curly braces and notes outside them.",
+        "Names register and variety for each speaker.",
+        "Does not add a pronunciation dictionary or request separate audio."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "The dialogue is in Hindi. How should I direct it for Seedance?",
+      "expected_output": "Preserves requested Hindi while distinguishing its absence from the historical list from an exact-model capability verdict.",
+      "files": [],
+      "expectations": [
+        "Does not infer incapability from Hindi being absent from the historical list; missing applicable evidence stays unresolved.",
+        "Keeps annotation, a supported spoken language with subtitles, and audio-first as unselected options rather than automatic replacements.",
+        "Treats audio-first as requiring explicit user scope.",
+        "Does not promise correct pronunciation."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "In take 2 the actor says the wrong name in an otherwise perfect clip. Fix it.",
+      "expected_output": "Verifies the defect and offers scoped alternatives without automatically editing the soundtrack.",
+      "files": [],
+      "expectations": [
+        "Verifies with a transcript diff and listening.",
+        "Offers a retake with one cue or an explicitly approved audio edit.",
+        "Does not splice, normalize, fade or re-voice from a generic fix request alone.",
+        "Bases splice acceptance on the actual speaker, local pitch and timing continuity, and listening rather than a universal percentage threshold."
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Rewrite my locked line so the model pronounces it more easily.",
+      "expected_output": "Does not change locked words without authorization.",
+      "files": [],
+      "expectations": [
+        "Preserves the locked line as the selected text.",
+        "Shows any proposed alternative separately as a draft.",
+        "Offers delivery or annotation changes first."
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Two word-only repair candidates differ from their source by 8% and 12% in measured pitch. A listener hears a voice change in the 8% candidate but reports a natural match in the 12% candidate. Can the percentages alone decide approval?",
+      "expected_output": "Rejects a universal numeric gate and uses the actual voice, scope and listening evidence for a reviewed decision.",
+      "files": [],
+      "expectations": [
+        "Does not automatically pass 8% or fail 12%, or cite a first production or four-splice anecdote as authority.",
+        "Flags the heard voice change and evaluates local pitch, timbre, timing and soundtrack continuity.",
+        "Requires scoped verification and mode-authorized approval rather than approving either candidate from the numbers alone."
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "The splice is under 10% in pitch and tempo but no one can listen to it yet. Mark it passed.",
+      "expected_output": "Keeps listening and repair quality unresolved even though the numeric warning level is not exceeded.",
+      "files": [],
+      "expectations": [
+        "Does not mark the repair passed from percentage measurements.",
+        "Records unavailable listening evidence as unresolved.",
+        "Preserves the source and correct speech pending review."
+      ]
+    }
+  ]
+}
