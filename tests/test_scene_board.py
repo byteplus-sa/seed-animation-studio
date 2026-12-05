@@ -1730,13 +1730,22 @@ class MalformedRecordTests(BoardTestCase):
         self.assertEqual(result.returncode, 2)
         self.assertTrue(result.stderr.strip())
 
-    def test_a_sidecar_missing_a_key_exits_two(self) -> None:
+    def test_any_sidecar_missing_its_page_exits_two(self) -> None:
         self.init("L2")
         self.register_all()
-        MODULE.build_sheet(self.root, "scene-02", None)
-        sidecar = next((self.root / "scenes/scene-02/board/sheet").glob("*.sheet.json"))
-        sidecar.write_text('{"version": 1}', encoding="utf-8")
-        self.assertEqual(self.run_cli("status", str(self.root), "02").returncode, 2)
+        result = MODULE.build_sheet(self.root, "scene-02", None)
+        self.assertGreater(len(result["pages"]), 1)
+        for page in result["pages"]:
+            with self.subTest(page=page["page"]):
+                sidecar = self.root / page["sidecar"]
+                original = sidecar.read_text(encoding="utf-8")
+                data = json.loads(original)
+                del data["page"]
+                sidecar.write_text(json.dumps(data), encoding="utf-8")
+                response = self.run_cli("status", str(self.root), "02")
+                sidecar.write_text(original, encoding="utf-8")
+                self.assertEqual(response.returncode, 2, response.stdout)
+                self.assertIn("page", response.stderr)
 
     def test_a_malformed_board_file_exits_two(self) -> None:
         self.init("L2")

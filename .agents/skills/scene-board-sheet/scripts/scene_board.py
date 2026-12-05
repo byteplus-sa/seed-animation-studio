@@ -1524,7 +1524,7 @@ def latest_sidecars(directory: Path, kind: str) -> list[Path]:
     latest: dict[int, tuple[int, Path]] = {}
     for path in sorted(directory.glob(f"*.{kind}.json")):
         data = read_json(path)
-        number, version = int(data.get("page", 1)), int(data["version"])
+        number, version = int(data["page"]), int(data["version"])
         if number not in latest or version > latest[number][0]:
             latest[number] = (version, path)
     return [latest[number][1] for number in sorted(latest)]

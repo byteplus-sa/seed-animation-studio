@@ -405,7 +405,7 @@
     ".agents/skills/scene-board-sheet/agents/openai.yaml": "90bd554cd3d1cee37c1c0ec8a36fc7a9b84572556939f3e46aeb4432a354ac32",
     ".agents/skills/scene-board-sheet/evals/evals.json": "22ed6d6950b36c35ab86dab92ecec00cf33e25822376560c0b3db36cc8737256",
     ".agents/skills/scene-board-sheet/evals/files/scene-03-with-shot-plan.md": "74ad6c25583d0c3bf8ce2c578ab6a4a10f6ccba975801a48fe276d1ce29f4296",
-    ".agents/skills/scene-board-sheet/scripts/scene_board.py": "bd3e92e2ab039f0a4efec12ce55c2140534a408d1282b9b8e422b9431ac123ab",
+    ".agents/skills/scene-board-sheet/scripts/scene_board.py": "080efc3121d7b59177e235323b1cba852ea266e2edead83506141c5fcc78b91f",
     ".agents/skills/scene-board-sheet/templates/overview.css": "751348cd64a9f343040d1d8cd9099bad0ae10cb63728c596c27bc24aee6f405b",
     ".agents/skills/scene-board-sheet/templates/review.css": "aab8e23f6b30e822fb0d9979ab86973a7f498ccc8325dc6e16f5ab3b8a1336bc",
     ".agents/skills/scene-board-sheet/templates/sheet.css": "394d15fcce4cc655208c80ed1a5afc826fc7b4b76119e4779b3418408f8354dc",

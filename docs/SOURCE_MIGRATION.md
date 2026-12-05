@@ -50,6 +50,23 @@ Historical references and optional composition hints do not advertise
 uninstalled skills. Source documentation links remain context only. The
 destination scope/routing contract takes precedence over upstream dispatch.
 
+## Release Portability Fixes
+
+The first hosted Ubuntu run exposed two issues not caught by the original
+macOS working-tree checks:
+
+- Compare imported files' executable status using the owner execute bit.
+  Git normalizes executable file modes, so group/other permission bits need
+  not match the original local snapshot. Preserve all original snapshot modes
+  and hashes as source evidence.
+- Require a sheet sidecar's explicit `page` field before selecting its latest
+  version. Defaulting a malformed record to page 1 could silently hide a
+  later-page record. The regression now corrupts each page deterministically,
+  rather than relying on filesystem enumeration order.
+
+The scene-board helper's original source hash remains unchanged in migration
+provenance; current reviewed bytes are recorded in bundle integrity.
+
 ## Generic Core Extension
 
 The same source revision supplies `film-production`, `hyperframes`,

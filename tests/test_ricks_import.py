@@ -161,8 +161,8 @@ class RicksImportTests(unittest.TestCase):
                 for relative in expected:
                     with self.subTest(executable=relative):
                         self.assertEqual(
-                            (ROOT / relative).stat().st_mode & 0o111,
-                            source[relative]["mode"] & 0o111,
+                            bool((ROOT / relative).stat().st_mode & 0o100),
+                            bool(source[relative]["mode"] & 0o100),
                         )
 
     def test_new_import_mappings_use_local_snapshot_provenance(self):
