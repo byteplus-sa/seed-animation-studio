@@ -308,15 +308,12 @@ class PR31SyncTests(unittest.TestCase):
         ]
         inventories.append(self.manifest["skills"])
         for name in (
-            "template-factory",
             "seedream-character-sheet-cleanup",
-            "seedance-lens-presets",
             "seedance-virtual-portrait",
             "seed-genjutsu",
             "micro-drama",
             "general-video",
             "motion-graphics",
-            "showcase-html",
             "microdrama-subtitles",
         ):
             with self.subTest(skill=name):

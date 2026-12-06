@@ -42,7 +42,14 @@
     "story-development",
     "story-short-voice",
     "subtitle-sidecars",
-    "update"
+    "update",
+    "production-localize",
+    "seed-audio-15-prompt",
+    "seedance-fight-choreography",
+    "seedance-lens-presets",
+    "seedance-lighting-presets",
+    "showcase-html",
+    "template-factory"
   ],
   "imported_files": {
     ".agents/skills/lemo-opuscar/SKILL.md": {
@@ -2749,6 +2756,162 @@
     "uv.lock": {
       "source_path": "uv.lock",
       "source_sha256": "601b47f783aa8094116998f6c937f41cad5214547a93936994b1e1c385670132"
+    },
+    ".agents/skills/production-localize/SKILL.md": {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "source_path": ".agents/skills/production-localize/SKILL.md",
+      "source_sha256": "24080efa2fa16761aeabad2d088038d0e0271a4294d50efa7f8baf1a92414b91"
+    },
+    ".agents/skills/seed-audio-15-prompt/SKILL.md": {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "source_path": ".agents/skills/seed-audio-15-prompt/SKILL.md",
+      "source_sha256": "f84aa4811c7b1b342bff074dd414a8b65e52aa7187a00e5070d0cf4f189964a6"
+    },
+    ".agents/skills/seed-audio-15-prompt/references/api-rules.md": {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "source_path": ".agents/skills/seed-audio-15-prompt/references/api-rules.md",
+      "source_sha256": "076856a8987e355642af28daf282b9e412b7dc1bf5413a664003b56f7c58a51c"
+    },
+    ".agents/skills/seed-audio-15-prompt/references/sound-writing-guide.md": {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "source_path": ".agents/skills/seed-audio-15-prompt/references/sound-writing-guide.md",
+      "source_sha256": "e39399b85d1f7ffc85e8eb088b9ce4695dad061f7cc5d4e7aed89e24fd62a9e8"
+    },
+    ".agents/skills/seed-audio-15-prompt/references/troubleshooting.md": {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "source_path": ".agents/skills/seed-audio-15-prompt/references/troubleshooting.md",
+      "source_sha256": "6ef517cd799ba45fe2fa68d075d2786aa550ef12f2c5678b16606c7405f1aa5a"
+    },
+    ".agents/skills/seedance-fight-choreography/SKILL.md": {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "source_path": ".agents/skills/seedance-fight-choreography/SKILL.md",
+      "source_sha256": "6d4178c3c599c53697ea6c121a8f0c3947cc649df591224cf8d8268d5bb8cd99"
+    },
+    ".agents/skills/seedance-fight-choreography/agents/openai.yaml": {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "source_path": ".agents/skills/seedance-fight-choreography/agents/openai.yaml",
+      "source_sha256": "05263b126daa90ed165a9419eb3f77130febbf17ea3975aa59360c881b54a9e4"
+    },
+    ".agents/skills/seedance-fight-choreography/evals/evals.json": {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "source_path": ".agents/skills/seedance-fight-choreography/evals/evals.json",
+      "source_sha256": "25bdddc465a5d0796c59a9f87d9f434e95323a85eb2a6a98b1eb636ca63497db"
+    },
+    ".agents/skills/seedance-fight-choreography/references/choreography-contract.md": {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "source_path": ".agents/skills/seedance-fight-choreography/references/choreography-contract.md",
+      "source_sha256": "681a6fa9b14e412d04d3d51f5cf9822eda44c919b77a9e0b21f22a08352d1663"
+    },
+    ".agents/skills/seedance-fight-choreography/references/continuity-qa.md": {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "source_path": ".agents/skills/seedance-fight-choreography/references/continuity-qa.md",
+      "source_sha256": "2666791925af562c00e4aa728015c8597dfa8d01125b8daba68b9968c56fa6ff"
+    },
+    ".agents/skills/seedance-fight-choreography/references/screen-action-vocabulary.md": {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "source_path": ".agents/skills/seedance-fight-choreography/references/screen-action-vocabulary.md",
+      "source_sha256": "e3dfd6a5a9f07a81eea0c5287b2f44c6f550958497efe6b1434a376809152729"
+    },
+    ".agents/skills/seedance-fight-choreography/references/screen-style-options.md": {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "source_path": ".agents/skills/seedance-fight-choreography/references/screen-style-options.md",
+      "source_sha256": "6f84beb2c13fc6f00a7f4f43fcc02f809736a1fc503e213859f4156cca65b013"
+    },
+    ".agents/skills/seedance-fight-choreography/references/source-notes.md": {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "source_path": ".agents/skills/seedance-fight-choreography/references/source-notes.md",
+      "source_sha256": "bba8b93dbc3b251d7c8849c82c3f19dc7577cdfd7fe8cc3e15eee17e189106a2"
+    },
+    ".agents/skills/seedance-lens-presets/SKILL.md": {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "source_path": ".agents/skills/seedance-lens-presets/SKILL.md",
+      "source_sha256": "0f29c396e92d92ca994f28d8e98944ea2efb3d6d670c61f1f607f3b8f6750238"
+    },
+    ".agents/skills/seedance-lens-presets/agents/openai.yaml": {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "source_path": ".agents/skills/seedance-lens-presets/agents/openai.yaml",
+      "source_sha256": "64a571098403db0c4884fe975d8498a76a6002b30843039f3ed7e656c1d58a34"
+    },
+    ".agents/skills/seedance-lens-presets/evals/evals.json": {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "source_path": ".agents/skills/seedance-lens-presets/evals/evals.json",
+      "source_sha256": "a0266985843e4ba8e46e573d41cf6b89b0f804cc8aab03947d0acd68482d5978"
+    },
+    ".agents/skills/seedance-lens-presets/references/anamorphic-treatment.md": {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "source_path": ".agents/skills/seedance-lens-presets/references/anamorphic-treatment.md",
+      "source_sha256": "8f3bf52cb7a801676b3ee5ec6e0300a75c1d0929c3fe235178acb25fd995c32d"
+    },
+    ".agents/skills/seedance-lens-presets/references/optics-repairs.md": {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "source_path": ".agents/skills/seedance-lens-presets/references/optics-repairs.md",
+      "source_sha256": "3854a792029725119bfc265d32a60ab71a99522fd61bd714d80358458892b828"
+    },
+    ".agents/skills/seedance-lighting-presets/SKILL.md": {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "source_path": ".agents/skills/seedance-lighting-presets/SKILL.md",
+      "source_sha256": "5719b1e09b5f017f68f51bc7e9378063784d3107b2a64b813b37348377eb4beb"
+    },
+    ".agents/skills/seedance-lighting-presets/agents/openai.yaml": {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "source_path": ".agents/skills/seedance-lighting-presets/agents/openai.yaml",
+      "source_sha256": "35fb1651a884d0a3130f0aea82f5c0c604607801cd67793c83967509b5d2ae8e"
+    },
+    ".agents/skills/seedance-lighting-presets/evals/evals.json": {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "source_path": ".agents/skills/seedance-lighting-presets/evals/evals.json",
+      "source_sha256": "6850f696155447c053720c7fb70a6eb1e7fbd08982b0868176a583779da9367e"
+    },
+    ".agents/skills/showcase-html/SKILL.md": {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "source_path": ".agents/skills/showcase-html/SKILL.md",
+      "source_sha256": "202c4bb72f736a25dea4b9dfab21d416a50ffb1babc02fc1077374d1744df205"
+    },
+    ".agents/skills/showcase-html/agents/openai.yaml": {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "source_path": ".agents/skills/showcase-html/agents/openai.yaml",
+      "source_sha256": "8be865e104ec97475b96d879abc81fa2daf9ff797da4fb3fd9f24ddb53f00853"
+    },
+    ".agents/skills/template-factory/SKILL.md": {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "source_path": ".agents/skills/template-factory/SKILL.md",
+      "source_sha256": "cef87ef9fc84a9123f538cc06de87532b79bea08077f4afe3dda321f1afdd2ee"
+    },
+    ".agents/skills/template-factory/agents/openai.yaml": {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "source_path": ".agents/skills/template-factory/agents/openai.yaml",
+      "source_sha256": "24d734c688ed9c606410f23631ce846dbb58120b39c79b229bdf066bf09e8509"
+    },
+    ".agents/skills/template-factory/evals/evals.json": {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "source_path": ".agents/skills/template-factory/evals/evals.json",
+      "source_sha256": "d12930fb59cd00f314f913a2a6d0d9b054e94206135bd39b7dce649b236ce426"
     }
   },
   "external_source_references": [
@@ -4210,6 +4373,91 @@
         ".agents/skills/hyperframes/scripts/plugin-cli.test.mjs": {
           "source_path": ".agents/skills/hyperframes/scripts/plugin-cli.test.mjs",
           "source_sha256": "91aacebf9418db63f29891188244a5cbfffc7b3aaf7a30cb76049faf751bd7ca"
+        }
+      }
+    },
+    {
+      "source_repository": "byteplus-sa/seed-cinema-studio",
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "added_skills": [
+        "seedance-lens-presets",
+        "seedance-lighting-presets",
+        "seedance-fight-choreography",
+        "template-factory",
+        "production-localize",
+        "showcase-html",
+        "seed-audio-15-prompt"
+      ],
+      "updated_skills": [
+        "illustrated-story-short",
+        "hyperframes",
+        "film-production"
+      ],
+      "scope": "Seven explicitly selected capabilities only; preserve all narration/rendering defaults. No source uncommitted files, provider calls, dependency installs or runtime schema changes.",
+      "destination_adaptations": {
+        "seedance-lens-presets": "Unchanged complete prompt-only bundle.",
+        "seedance-lighting-presets": "Keep physical lighting separate from grading; remove dispatch to the uninstalled grading specialist.",
+        "seedance-fight-choreography": "Unchanged complete fictional screen-direction bundle; no real-world combat instruction or generation.",
+        "template-factory": "Keep direct-video default and explicit storyboard mode; disclose unavailable Seed Genjutsu transformations rather than installing or recreating that specialist.",
+        "production-localize": "Use existing destination localization protocol, runtime and schema; no microdrama-localize dispatch.",
+        "showcase-html": "Expose optional comparisons and existing legacy canvases through the retained shared support implementation; no duplicate runtime or new production canvas.",
+        "seed-audio-15-prompt": "Explicitly selected prompt-only import; preserve supplied origin notes and audio defaults; maintain manually outside automatic sync allowlists."
+      },
+      "reused_support_files": {
+        ".agents/skills/showcase-html/assets/byteplus-logo.svg": {
+          "destination_path": ".agents/support/showcase-html/assets/byteplus-logo.svg",
+          "source_sha256": "a54ca43ac374a519e2889f90375a9ebce8da048c9b78af07321e874b1adeae95",
+          "disposition": "Reuse existing destination support; preserve its current bytes and prior provenance."
+        },
+        ".agents/skills/showcase-html/assets/production-canvas.json": {
+          "destination_path": ".agents/support/showcase-html/assets/production-canvas.json",
+          "source_sha256": "6faf645a6158bc17198200915a86fcc127ba2ad613c6db4e45c2c4e1bc2c6983",
+          "disposition": "Reuse existing destination support; preserve its current bytes and prior provenance."
+        },
+        ".agents/skills/showcase-html/assets/review-page.css": {
+          "destination_path": ".agents/support/showcase-html/assets/review-page.css",
+          "source_sha256": "dddf52f0a18ff7e4ecd9023c244cab3c312ed19dcccb84c1bcaf9d7246989d14",
+          "disposition": "Reuse existing destination support; preserve its current bytes and prior provenance."
+        },
+        ".agents/skills/showcase-html/references/production-canvas.md": {
+          "destination_path": ".agents/support/showcase-html/references/production-canvas.md",
+          "source_sha256": "1293bc26c10ef646994a63eaebbac7117ec772aca832016f00b29f3c60467633",
+          "disposition": "Reuse existing destination support; preserve its current bytes and prior provenance."
+        },
+        ".agents/skills/showcase-html/references/schema.md": {
+          "destination_path": ".agents/support/showcase-html/references/schema.md",
+          "source_sha256": "1beb0616d7e82e40f510262bfe9d029c1f3725dc5ab4391e4dffda6f4f68b88a",
+          "disposition": "Reuse existing destination support; preserve its current bytes and prior provenance."
+        },
+        ".agents/skills/showcase-html/renderer.js": {
+          "destination_path": ".agents/support/showcase-html/renderer.js",
+          "source_sha256": "55c3cc0bc58420929a00083c882be448d72c0e401d19a0a5fa0346e2a682fb5d",
+          "disposition": "Reuse existing destination support; preserve its current bytes and prior provenance."
+        },
+        ".agents/skills/showcase-html/scripts/generate_showcase.py": {
+          "destination_path": ".agents/support/showcase-html/scripts/generate_showcase.py",
+          "source_sha256": "051b105a74795a748aa600175b0b9bcae543101e1d3ae4a78a9b16e68aa65a74",
+          "disposition": "Reuse existing destination support; preserve its current bytes and prior provenance."
+        },
+        ".agents/skills/showcase-html/scripts/portfolio.py": {
+          "destination_path": ".agents/support/showcase-html/scripts/portfolio.py",
+          "source_sha256": "a507d49cbc8fa5d34c1eac8bcdd44471343758ffb39f24797368e3421339140d",
+          "disposition": "Reuse existing destination support; preserve its current bytes and prior provenance."
+        },
+        ".agents/skills/showcase-html/scripts/selection_service.py": {
+          "destination_path": ".agents/support/showcase-html/scripts/selection_service.py",
+          "source_sha256": "165d6842f8df5d93686d5fa60283f86d535ed7bfee0e63fe0f1fe6ad027bc818",
+          "disposition": "Reuse existing destination support; preserve its current bytes and prior provenance."
+        },
+        ".agents/skills/showcase-html/scripts/stage_lock.py": {
+          "destination_path": ".agents/support/showcase-html/scripts/stage_lock.py",
+          "source_sha256": "f410e4d865140b473c66dec19290d7c9d69ea8b4080a82c1f548879adfff509d",
+          "disposition": "Reuse existing destination support; preserve its current bytes and prior provenance."
+        },
+        ".agents/skills/showcase-html/template.html": {
+          "destination_path": ".agents/support/showcase-html/template.html",
+          "source_sha256": "796f6daa7e8be464f1d8a7b2445d4b4618a38d33b067c9a2d4793728ec320899",
+          "disposition": "Reuse existing destination support; preserve its current bytes and prior provenance."
         }
       }
     }

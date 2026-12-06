@@ -1,0 +1,4 @@
+interface:
+  display_name: "Template Factory"
+  short_description: "Adapt with video references or a storyboard"
+  default_prompt: "Use $template-factory to adapt this video. Identify the requested changes, use direct video reference by default or storyboard if I explicitly ask for it, and check installed capabilities before preparing assets. Return a bounded handoff for unavailable transformations; execute and compare only within authorized scope."

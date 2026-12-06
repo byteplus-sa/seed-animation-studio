@@ -1,6 +1,6 @@
 # Seed Animation Studio Agent Contract
 
-This repository curates 40 reusable capabilities for production, prompting,
+This repository curates 47 reusable capabilities for production, prompting,
 assets, composition and review. Animation is a repository use case, not a
 reason to fork skill behavior or invent new workflow names.
 
@@ -65,18 +65,24 @@ selection. The main entrypoints are:
 | Narration-first animated-short planning across visual styles | `narrated-animated-short` |
 | Explicit editorial-illustration or Zelva-inspired story planning | `illustrated-story-short` |
 | Registered multi-scene or multi-modality production | `film-production` |
+| Reference-led adaptation or remake | `template-factory`; direct video by default, storyboard only when requested |
+| Delivered production in another language or market | `production-localize` |
 | HyperFrames creation, resume or a scoped composition operation | `hyperframes` |
 | Runtime commands or Studio collaboration | `hyperframes-cli`, `hyperframes` |
 | Brief, story and continuity | `brief-intake`, `story-development`, `scene-craft`, `series-continuity` |
 | Performance plan and model-facing cue encoding | `acting-direction`, `seedance-acting-console` |
+| Lens, focus and lighting direction | `seedance-lens-presets`, `seedance-lighting-presets` |
+| Fictional staged fights and exchange continuity | `seedance-fight-choreography` |
 | Independent image or video prompting | `seedream-prompt`, `seedance-prompt` |
 | Character, outfit, location or prop references | `seedream-character-sheet`, `seedream-character-outfit`, `seedream-location-asset`, `seedream-prop-asset` |
 | Video character turnarounds or performance-card prompts | `seedance-character-sheet` |
 | Storyboard planning and existing-panel assembly | `seedream-storyboard`, `scene-board-sheet` |
 | Exact static graphics | `html-graphic-render` |
 | Speech text or dialogue direction | `seed-tts-3`, `seedance-prompt-25-dialogue` |
+| Explicit Seed Audio 1.5 prompt optimization | `seed-audio-15-prompt`; text only |
 | Story-short or Roblox-style narration, voice selection, audition or tagged revision | `story-short-voice` |
 | Prompt, edit or sound review and subtitle sidecars | `prompt-review`, `editorial-review`, `sound-post`, `subtitle-sidecars` |
+| Ad-hoc comparison galleries or existing legacy canvases | `showcase-html`; shared support runtime, never a new production canvas |
 | Local preferences | `setup` |
 | Repository updates | `update` |
 
@@ -93,6 +99,18 @@ scope; they do not automatically initialize a production lifecycle.
 or Studio video canon support. Static identity sheets retain
 `seedream-character-sheet`. Its optional `seedance-virtual-portrait` handoff
 is unavailable here; follow the destination routing rather than importing it.
+
+`template-factory` preserves the source and selected production owner. Its
+specialized character-swap, motion-transfer and restyle handoff requires the
+uninstalled `seed-genjutsu`; report that gap without importing it or claiming
+its scene-image recipe ran. `production-localize` preserves the delivered
+master and creates a separately reviewed target version through the existing
+localization contract. Neither route authorizes provider work by installation.
+
+Use `seed-audio-15-prompt` only for explicitly selected Seed Audio 1.5 prompt
+work. It does not inspect media, generate sound or call APIs; supplied limits
+are provisional guidance, not live support. Preserve existing audio defaults
+and keep this manually maintained bundle outside automated sync allowlists.
 
 Illustration and voice treatments are opt-in presets, not workspace defaults.
 Keep approved art direction, wording, voice and narration speed. The story
@@ -206,8 +224,10 @@ New registered productions use Studio. Existing pre-Studio projects with
 `showcase.json` retain their compatibility path and must not be migrated
 unasked. The shared selection service and review assets are under
 `.agents/support/showcase-html/`; the subtitle engine is under
-`.agents/support/subtitles/`. These are implementation dependencies, not
-additional installed workflow skills.
+`.agents/support/subtitles/`. The installed `showcase-html` entrypoint uses
+that shared runtime for optional static comparisons and existing legacy
+canvases. It does not duplicate the runtime, replace Studio review or initialize
+a new production canvas. The support directories are not extra skills.
 
 ## Operational Contracts
 
@@ -229,6 +249,7 @@ Load only the material required for the current stage:
 | Source-video reference roles and preservation | [Video inputs](contracts/video-to-video-inputs.md) |
 | Directorial axes and performance evidence | [Shot direction](contracts/seedance-reference.md), [performance](contracts/performance-direction.md) |
 | Actual edit snapshots and listening evidence | [Post evidence](contracts/production-post.md) |
+| Source-preserving target language or market versions | [Localization](contracts/production-localization.md) |
 | Sound ownership and requested synchronization | [Audio-video alignment](contracts/audio-video-alignment.md) |
 | Measured subtitle sidecars | [Subtitles](contracts/subtitle-sidecars.md) |
 | Explicit named outputs and final locks | [Named deliveries](contracts/production-deliverables.md) |

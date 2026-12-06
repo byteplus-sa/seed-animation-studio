@@ -145,7 +145,7 @@ between modalities.
 | Review of an actual edit for coverage, pacing and continuity | `editorial-review`; explicit `editorial.py` snapshots, no automatic edit application |
 | Edit-bound cue sheets, mix decisions and listening evidence | `sound-post`; caller executes authorized mixing/rendering |
 | Locked-text SRT/WebVTT with measured unit-local timing | `subtitle-sidecars`; shared implementation lives in `.agents/support/subtitles/`, not an installed `microdrama-subtitles` skill |
-| Source-preserving language versions of delivered work | `production-localize`; retain `microdrama-localize` for explicit micro-drama |
+| Source-preserving language versions of delivered work | `production-localize`; use the installed generic route, not the uninstalled micro-drama compatibility skill |
 | Character identity asset | `seedream-character-sheet` |
 | Character sheet cleanup | `seedream-character-sheet-cleanup` |
 | Portrait reference or managed character asset | `seedance-virtual-portrait` |
@@ -156,7 +156,7 @@ between modalities.
 | Storyboard for planning and review | `seedream-storyboard` |
 | Scene board record, annotated sheet, animatic and panel repair planning | `scene-board-sheet` |
 | Scene geography and crowd blocking | `blocking-map` |
-| Score, ambience, SFX or dialogue audio | `seed-audio-prompt` |
+| Explicit Seed Audio 1.5 sound prompt work | `seed-audio-15-prompt`; text-only, preserve existing audio defaults and verify execution separately |
 | Per-shot coverage, camera, lens intent and light for a scene | `seedance-shot-design` |
 | Seedance video prompt for any selected model | `seedance-prompt`; preserve the exact model and verify operation-specific controls |
 | Spoken dialogue in any language | `seedance-prompt-25-dialogue` with `seedance-prompt` |

@@ -1,6 +1,6 @@
 # Seed Animation Studio
 
-A curated library of **40 reusable agent skills** for production, prompting,
+A curated library of **47 reusable agent skills** for production, prompting,
 assets, composition and review, from pinned Cinema revisions and an explicitly
 recorded local RicksClips snapshot, with pinned upstream skill imports.
 The repository serves animation use cases; the skills retain their existing
@@ -19,6 +19,10 @@ inside `story-short-voice`, not a separate voice skill.
 `seedance-character-sheet` adds prompt-only video turnarounds and performance
 cards, separate from static sheets. It adds no Studio video canon support;
 the optional Virtual Portrait handoff is not installed.
+Lens, lighting and fictional fight-direction specialists, reference-led
+Template Factory, delivered-production localization and HTML comparisons are
+included. Seed Audio 1.5 optimization is prompt-only and explicitly selected.
+Template Factory's specialized `seed-genjutsu` handoff is not installed.
 A specialized upstream motion-graphics workflow and a general-purpose rigging
 pipeline are not included. No provider connection or global install is configured.
 
@@ -68,6 +72,8 @@ to write prompts or run offline metadata checks.
 | **narrated-animated-short** | Plan narration-first animated shorts across visual styles with measured cues, Seedream art, Seedance motion, and playback checks for style, camera and physics. |
 | **illustrated-story-short** | Plan original shorts with Seedream character and location art, measured Seed TTS 3 narration and Seedance camera movement. |
 | **film-production** | General narrative orchestrator for cinematic shorts, films, shows and custom production, with scoped Studio edits and preserved legacy workflows. |
+| **template-factory** | Adapt one video using direct reference by default or storyboard on explicit request, with installed specialists and explicit dependency gaps. |
+| **production-localize** | Localize delivered films, shorts and episodes through explicit routes with source preservation and honest language and lip-sync QA. |
 | **hyperframes** | Consolidated composition, motion, design, Studio and scoped audio guidance; preserve film-production ownership, opt-in RicksClips and the canonical brief. |
 | **hyperframes-cli** | HyperFrames checks, snapshots, previews, renders and diagnostics through the pinned workspace entry; verify newer features before use. |
 | **setup** | Interview users and remember safe workspace or production preferences across sessions without starting generation. |
@@ -82,6 +88,7 @@ to write prompts or run offline metadata checks.
 | **scene-craft** | Apply the five-element dramatic engine when selected, preserving supplied scripts, alternative narrative structures and intended shot duration. |
 | **acting-direction** | Plan character intentions, listening and performance beats before shot design; prompt-only direction, with no generation or take approval. |
 | **seedance-acting-console** | Encode supplied performance plans as concise Seedance intent, trigger and response cues; preserve framing, restraint and dialogue locks. |
+| **seedance-fight-choreography** | Plan fictional screen-fight beats with stable participants, readable reactions and prop continuity; prompt-only, with style explicitly selected and outcome locks preserved. |
 | **series-continuity** | Maintain shared story state and character-knowledge continuity with scoped, evidence-backed contradiction audits. |
 | **blocking-map** | Tigran's project-agnostic method for giving Seedance character DISPOSITION via a color-coded outline schematic — a "staging reference" (blocking map). |
 
@@ -107,9 +114,12 @@ to write prompts or run offline metadata checks.
 | **seedance-prompt** | Use unified 2.5-based composition with reference, edit, extension and staging guidance for any selected Seedance model; preserve source locks and caller-owned execution. |
 | **seedance-shot-design** | Design requested coverage, resolve difficult staging and preserve the scene’s intended action, sound and source locks. |
 | **seedance-camera-presets** | Compose prompt-only camera moves and framing, including optical zoom, Dutch angle, dolly, orbit, FPV, whip pan, and single, two-shot, over-the-shoulder, point-of-view and insert framing. |
+| **seedance-lens-presets** | Compose lens, focus and sensor intent as visible targets; scope reliability evidence and offer authorized post alternatives without changing the selected model. |
+| **seedance-lighting-presets** | Compose matching Seedream and Seedance lighting direction, motivated sources and timed light changes without assuming an installed grading specialist. |
 | **seedance-pacing-presets** | Compose prompt-only rhythm, speed ramps, time-lapse, freeze frame, progressive part-by-part changes and named picture/audio transitions, including match cuts, dissolves, wipes and J/L cuts. |
 | **seedance-prompt-25-dialogue** | Direct spoken dialogue for Seedance in any language: native-language check, register and accent, code-switching, and word-scoped repairs. |
 | **seed-tts-3** | Author explicitly selected Seed TTS 3 speech with sentence-level tags, pronunciation guidance, multilingual passages and stable dialogue turns; no API calls or audio generation. |
+| **seed-audio-15-prompt** | Repository-managed, prompt-only optimization for explicitly selected Seed Audio 1.5 speech, soundscapes, visual-script conversion and stem separation; no API execution. |
 | **story-short-voice** | Write or synthesize story narration with selectable General Story, Roblox-style or custom authorized voice, preserving approved wording and pace. |
 
 ### Registry Components
@@ -134,6 +144,7 @@ installed, and native audio needs no automatic finishing.
 | **prompt-review** | Review BytePlus prompts in strict review_mode or for explicit review/required rules; default generation uses minimal inline preflight without full checklists. |
 | **editorial-review** | Review actual cuts and explicit edit snapshots for coverage, pacing and continuity without applying Studio edits. |
 | **sound-post** | Write edit-bound sound cue sheets, mix decisions and honest listening evidence without generating or mixing media. |
+| **showcase-html** | Build optional static comparisons and maintain existing pre-Studio canvases using the single shared support runtime. |
 | **subtitle-sidecars** | Write multilingual SRT/WebVTT from locked text and measured timing using the retained shared subtitle engine. |
 
 ## Layout
@@ -141,7 +152,7 @@ installed, and native audio needs no automatic finishing.
 ```text
 .agents/
   AGENTS.md
-  skills/       Canonical 40 discoverable bundles
+  skills/       Canonical 47 discoverable bundles
   contracts/    Scope, execution boundaries and schemas
   scripts/      Shared validation, registry, boards and Studio support
   support/      Legacy implementation dependencies, not extra skills
@@ -153,8 +164,9 @@ tests/          Bootstrap and portable source regression tests
 
 The subtitle wrapper uses `.agents/support/subtitles/`. Studio's selection
 service and review assets live in `.agents/support/showcase-html/`.
-The legacy showcase/subtitle skills are not installed. Existing runtime
-workflow values stay compatible; dispatch requires a cataloged skill.
+The installed `showcase-html` skill reuses that support runtime; the legacy
+`microdrama-subtitles` skill remains uninstalled. Existing runtime workflow
+values stay compatible; dispatch requires a cataloged skill.
 
 ### Lemo-Opuscar
 
@@ -229,9 +241,10 @@ allowlist, adaptations and retained upstream notices.
 
 Keep generic capabilities generic. Changes for a demonstrated brief conflict
 should be reusable fixes, not animation-specific forks. Additional voice
-formats, source-video remakes, localization and a specialized motion-graphics
-workflow remain outside the selected set. Cinema's uncommitted work is
-deliberately excluded. Nothing was removed from Cinema.
+formats, specialized transformation packages and a specialized motion-graphics
+workflow remain outside the selected set. Imports use pinned Cinema source,
+not its uncommitted work. See the capability expansion in the migration notes
+for the seven explicitly added skills and destination adaptations.
 
 ## License
 

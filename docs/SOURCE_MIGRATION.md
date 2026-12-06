@@ -14,8 +14,9 @@
   narrated-short skills, two local RicksClips capabilities and one video
   character-sheet skill formed 45 capabilities. The approved retirement of
   six HyperFrames entrypoints left 39 installed capabilities. The separate
-  Lemo-Opuscar import below brings the current total to 40, with complete skill
-  bundles, required shared contracts/runtime code, and portable regression tests.
+  Lemo-Opuscar import brought the count to 40. The seven-skill capability
+  expansion below brings the current total to 47, with reviewed bundles, retained shared
+  contracts/runtime code, and portable regression tests.
 - Cinema method: import only explicitly selected bundles from pinned commits.
   The video character-sheet bundle was captured before its source commit;
   all seven captured hashes were verified unchanged at the committed revision.
@@ -32,9 +33,43 @@
   These are source hashes, not claims that adapted files remain unchanged.
 - Current reviewed bundle hashes: [integrity](../.agents/catalog/integrity.json).
 
-The Cinema repository and its local changes are untouched. Uncommitted Cinema
-workflows, its recorded voice assets, local preferences, project media,
+Imports read pinned Cinema source without importing its local changes.
+Uncommitted Cinema workflows, its recorded voice assets, local preferences, project media,
 credentials, temporary plans and unrelated files are excluded.
+
+## Cinema Capability Expansion
+
+**Seven explicitly selected skills** are imported from Cinema commit
+`a16752d0029409de2c0a32f3a21ce5382c011854`: `seedance-lens-presets`,
+`seedance-lighting-presets`, `seedance-fight-choreography`, `template-factory`,
+`production-localize`, `showcase-html` and `seed-audio-15-prompt`.
+
+- Preserve complete lens, fight and Seed Audio 1.5 prompt bundles unchanged.
+  Keep the audio bundle manually maintained, outside automatic sync allowlists,
+  with explicit model selection and no generation or media-inspection claim.
+- Remove the lighting entrypoint's dispatch to the absent grading specialist.
+  Physical light, post grading, source locks and model capabilities stay distinct.
+- Adapt Template Factory to the installed destination specialists and contracts.
+  Preserve direct-video default, opt-in storyboard planning, source footage,
+  canonical references, native Draft gates and audio ownership.
+  The missing `seed-genjutsu` transformation package is a reported capability
+  gap, not an implicit installation or a reconstructed workflow.
+- Localize delivered productions through the existing preservation protocol,
+  schema and validator. The absent `microdrama-localize` compatibility skill
+  is not imported. Subtitles, re-voice and regeneration retain explicit scopes.
+- Install showcase discovery and guidance while reusing the existing
+  `.agents/support/showcase-html/` runtime, assets and references. Do not
+  duplicate those implementations, replace Studio review, or initialize new
+  production canvases. The sync record maps every reused source file and keeps
+  its previous import provenance.
+- Update current routing, the illustrated planner's remake handoff, aliases,
+  catalog, lock and tests without changing production profiles, schemas,
+  narration presets or renderers. No other skill additions are included.
+
+The manifest records original source hashes separately from current reviewed
+integrity and destination adaptations. No paid model calls, runtime installs,
+global skill changes or production-asset migration are part of this expansion.
+Cinema's separately authorized skill removals are not an import source.
 
 ## Lemo-Opuscar Import
 

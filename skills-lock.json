@@ -36,7 +36,7 @@
       "source": "./local",
       "sourceType": "local",
       "skillPath": ".agents/skills/film-production/SKILL.md",
-      "computedHash": "9527fd7aaa1c9bed2c3f1c8c4f5264e4e427d5344ab532612286c137e2f9ff62"
+      "computedHash": "0c44b443d691a971aac9fbef551f8b9e90660c7a8e1153bf59c3fa7f5d0b0033"
     },
     "html-graphic-render": {
       "source": "./local",
@@ -66,7 +66,7 @@
       "source": "./local",
       "sourceType": "local",
       "skillPath": ".agents/skills/illustrated-story-short/SKILL.md",
-      "computedHash": "40bffdba0736fb20f5ad5a2f1724a680dd395da69286491f9bbd6e482a1a3137"
+      "computedHash": "c1ff7b7908360f2320d8b012670728f85c0063ef5f1264576ebdaf8c03f2b5cd"
     },
     "lemo-opuscar": {
       "source": "lemomo-ai/lemo-opuscar",
@@ -247,6 +247,55 @@
       "skillPath": ".agents/skills/update/SKILL.md",
       "sourceNotes": "Staged archive updates and preview-first Git integration for this repository, preserving production and preference state.",
       "computedHash": "c4caa634680d9d1b4459eb21cdf0cb35bf1f3a9f5dc11d3930b51bbfb64d152e"
+    },
+    "production-localize": {
+      "source": "./local",
+      "sourceType": "local",
+      "skillPath": ".agents/skills/production-localize/SKILL.md",
+      "computedHash": "0f6b37fc7335b1ff8b16f0938a5d56caab29fb36c1c41d55e295ad3c4ff0edc2",
+      "sourceNotes": "Imported from byteplus-sa/seed-cinema-studio at a16752d0029409de2c0a32f3a21ce5382c011854. Use existing destination localization protocol, runtime and schema; no microdrama-localize dispatch."
+    },
+    "seed-audio-15-prompt": {
+      "source": "./local",
+      "sourceType": "local",
+      "skillPath": ".agents/skills/seed-audio-15-prompt/SKILL.md",
+      "computedHash": "f84aa4811c7b1b342bff074dd414a8b65e52aa7187a00e5070d0cf4f189964a6",
+      "sourceNotes": "Adapted from a user-supplied prompt-only bundle, source version 1.4.2 (original entrypoint SHA-256 3ddd40aa66534616788bddeda9fb7478f69fb1dcf1d4f8b63124e260cea91849). Scoped to explicit Seed Audio 1.5 prompt work; automatic updater removed, private source URLs replaced with provenance labels, supplied planning limits distinguished from verified API support. Existing audio defaults remain unchanged. Imported from byteplus-sa/seed-cinema-studio at a16752d0029409de2c0a32f3a21ce5382c011854. Explicitly selected prompt-only import; preserve supplied origin notes and audio defaults; maintain manually outside automatic sync allowlists."
+    },
+    "seedance-fight-choreography": {
+      "source": "./local",
+      "sourceType": "local",
+      "skillPath": ".agents/skills/seedance-fight-choreography/SKILL.md",
+      "computedHash": "6d4178c3c599c53697ea6c121a8f0c3947cc649df591224cf8d8268d5bb8cd99",
+      "sourceNotes": "Independently authored local prompt-only screen direction informed by the user-supplied higgsfield-fight-scene.skill archive, whose entrypoint identifies v2.4. No external revision, hash or license grant is asserted. Source libraries and real-world combat instruction are excluded; see references/source-notes.md. Imported from byteplus-sa/seed-cinema-studio at a16752d0029409de2c0a32f3a21ce5382c011854. Unchanged complete fictional screen-direction bundle; no real-world combat instruction or generation."
+    },
+    "seedance-lens-presets": {
+      "source": "./local",
+      "sourceType": "local",
+      "skillPath": ".agents/skills/seedance-lens-presets/SKILL.md",
+      "computedHash": "0f29c396e92d92ca994f28d8e98944ea2efb3d6d670c61f1f607f3b8f6750238",
+      "sourceNotes": "Imported from byteplus-sa/seed-cinema-studio at a16752d0029409de2c0a32f3a21ce5382c011854. Unchanged complete prompt-only bundle."
+    },
+    "seedance-lighting-presets": {
+      "source": "./local",
+      "sourceType": "local",
+      "skillPath": ".agents/skills/seedance-lighting-presets/SKILL.md",
+      "computedHash": "175a18fc541d3de1c084efee1472ad1a9c5c4f0562335d9a914ed54763b452ec",
+      "sourceNotes": "Imported from byteplus-sa/seed-cinema-studio at a16752d0029409de2c0a32f3a21ce5382c011854. Keep physical lighting separate from grading; remove dispatch to the uninstalled grading specialist."
+    },
+    "showcase-html": {
+      "source": "./local",
+      "sourceType": "local",
+      "skillPath": ".agents/skills/showcase-html/SKILL.md",
+      "computedHash": "245edfeb75ce2614d99b09eb133186c452bca72a18f712229b49a25fa345323c",
+      "sourceNotes": "Imported from byteplus-sa/seed-cinema-studio at a16752d0029409de2c0a32f3a21ce5382c011854. Expose optional comparisons and existing legacy canvases through the retained shared support implementation; no duplicate runtime or new production canvas."
+    },
+    "template-factory": {
+      "source": "./local",
+      "sourceType": "local",
+      "skillPath": ".agents/skills/template-factory/SKILL.md",
+      "computedHash": "3556aac8e8c968383fe0b476215fe494b82bf6444066cea3e018677796691cc1",
+      "sourceNotes": "Imported from byteplus-sa/seed-cinema-studio at a16752d0029409de2c0a32f3a21ce5382c011854. Keep direct-video default and explicit storyboard mode; disclose unavailable Seed Genjutsu transformations rather than installing or recreating that specialist."
     }
   }
 }

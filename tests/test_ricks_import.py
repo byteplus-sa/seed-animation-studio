@@ -7,6 +7,7 @@ import unittest
 from pathlib import Path
 
 from test_bootstrap import SKILLS
+from test_cinema_capability_import import SOURCE_REVISION as CAPABILITY_SOURCE_REVISION
 from test_pr31_sync import (
     SOURCE_HASHES,
     VOICE_ADDITIONS,
@@ -134,6 +135,7 @@ class RicksImportTests(unittest.TestCase):
             for relative, entry in imports.items()
             if entry.get("source_workspace") != SOURCE_WORKSPACE
             and not relative.startswith(".agents/skills/seedance-character-sheet/")
+            and entry.get("source_revision") != CAPABILITY_SOURCE_REVISION
         }
         self.assertEqual(len(historical), 541)
         serialized = json.dumps(
@@ -253,7 +255,7 @@ class RicksImportTests(unittest.TestCase):
 
     def test_only_selected_canonical_skills_and_relative_host_aliases_are_installed(self):
         canonical = list((ROOT / ".agents/skills").glob("*/SKILL.md"))
-        self.assertEqual(len(canonical), 40)
+        self.assertEqual(len(canonical), len(SKILLS))
         self.assertEqual({path.parent.name for path in canonical}, set(SKILLS))
         aliases = list((ROOT / ".claude/skills").iterdir())
         self.assertEqual({path.name for path in aliases}, set(SKILLS))

@@ -24,15 +24,20 @@ SKILLS = (
     "illustrated-story-short",
     "lemo-opuscar",
     "narrated-animated-short",
+    "production-localize",
     "prompt-review",
     "ricksclips-video",
     "scene-board-sheet",
     "scene-craft",
+    "seed-audio-15-prompt",
     "seed-tts-3",
     "seed3d",
     "seedance-acting-console",
     "seedance-camera-presets",
     "seedance-character-sheet",
+    "seedance-fight-choreography",
+    "seedance-lens-presets",
+    "seedance-lighting-presets",
     "seedance-pacing-presets",
     "seedance-prompt",
     "seedance-prompt-25-dialogue",
@@ -46,10 +51,12 @@ SKILLS = (
     "seedream-storyboard",
     "series-continuity",
     "setup",
+    "showcase-html",
     "sound-post",
     "story-development",
     "story-short-voice",
     "subtitle-sidecars",
+    "template-factory",
     "update",
 )
 
@@ -59,7 +66,7 @@ class AnimationBootstrapTests(unittest.TestCase):
         installed = {
             path.parent.name for path in (ROOT / ".agents/skills").glob("*/SKILL.md")
         }
-        self.assertEqual(len(SKILLS), 40)
+        self.assertEqual(len(SKILLS), 47)
         self.assertEqual(installed, set(SKILLS))
 
     def test_catalog_and_lock_match_the_selected_skills(self):
@@ -151,15 +158,15 @@ class AnimationBootstrapTests(unittest.TestCase):
         )
         self.assertEqual(set(source["skills"]), set(SKILLS))
 
-    def test_shared_helpers_do_not_install_legacy_skills(self):
+    def test_shared_helpers_remain_available_without_microdrama_subtitles(self):
         self.assertTrue(
             (ROOT / ".agents/support/showcase-html/scripts/selection_service.py").is_file()
         )
         self.assertTrue(
             (ROOT / ".agents/support/subtitles/scripts/make_subtitles.py").is_file()
         )
-        for name in ("showcase-html", "microdrama-subtitles"):
-            self.assertFalse((ROOT / ".agents/skills" / name).exists())
+        self.assertTrue((ROOT / ".agents/skills/showcase-html/SKILL.md").is_file())
+        self.assertFalse((ROOT / ".agents/skills/microdrama-subtitles").exists())
 
     def test_subtitle_wrapper_works_outside_the_repository(self):
         with tempfile.TemporaryDirectory() as directory:

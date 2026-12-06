@@ -1,0 +1,4 @@
+interface:
+  display_name: "Showcase HTML"
+  short_description: "Compare local media and maintain existing legacy canvases"
+  default_prompt: "Use $showcase-html to author an HTML gallery with the shared support runtime. Keep Studio comparisons optional and stateless; maintain lifecycle state only for existing legacy canvases."

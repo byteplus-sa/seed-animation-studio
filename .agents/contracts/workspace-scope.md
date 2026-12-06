@@ -2,7 +2,7 @@
 
 ## Installed Capabilities
 
-This repository contains exactly the 40 skills listed in the
+This repository contains exactly the 47 skills listed in the
 [catalog](../catalog/skills.json) and [README](../../README.md). It supports
 independent prompt writing, story development, boards, motion-design domains,
 deterministic graphics, subtitles, review and registered production.
@@ -44,11 +44,23 @@ cards, not static-sheet replacement, generation or Studio video canon support.
 Its optional Virtual Portrait handoff remains unavailable; use the destination
 routing to report that gap without importing another skill.
 
+Lens, lighting and fictional fight choreography are installed prompt-only
+specialists. Seed Audio 1.5 optimization is explicitly selected, text-only
+and does not change audio defaults or establish provider access.
+
+`template-factory` adds reference-led adaptations with direct video as the
+default and storyboard mode only on request. Its specialized `seed-genjutsu`
+transformation handoff remains unavailable. `production-localize` adds
+source-preserving target language/market versions through the retained
+localization protocol. `showcase-html` exposes the existing shared support
+runtime for optional comparisons and pre-Studio canvases, not new production
+canvas initialization.
+
 ## Deferred Skills
 
 `micro-drama`, `motion-graphics`, `general-video`,
 `seedream-character-sheet-cleanup`, `seedance-virtual-portrait`,
-`seed-genjutsu`, `template-factory`, localization and other format-specific voice
+`seed-genjutsu`, `microdrama-localize`, `color-grade-palettes` and other format-specific voice
 workflows are not installed unless listed in the catalog. No
 `animation-production` fork is introduced.
 
@@ -83,7 +95,8 @@ source runtime's request, context, provenance and validation contracts.
 They are callable support infrastructure, not extra skills.
 
 - `.agents/support/showcase-html/` retains the selection service, review assets
-  and compatibility helpers required by Studio, editorial and delivery APIs.
+  and compatibility helpers required by Studio, editorial, delivery APIs and
+  the installed `showcase-html` entrypoint; there is one shared implementation.
 - `.agents/support/subtitles/` retains the shared subtitle implementation.
 - `.agents/support/policy/` retains normative rule-owner references for existing
   request validation without installing their original specialist skills.

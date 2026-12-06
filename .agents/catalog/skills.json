@@ -118,6 +118,15 @@
       "upstream_hash": null,
       "overlay_notes": null
     },
+    "production-localize": {
+      "kind": "orchestrator",
+      "description": "Orchestrator for localizing delivered films, shorts and episodes with preserved sources. Use for new language or market versions. Do not use for first production or isolated subtitle files.",
+      "readme_summary": "Localize delivered films, shorts and episodes through explicit routes with source preservation and honest language and lip-sync QA.",
+      "dependencies": [],
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "upstream_hash": null,
+      "overlay_notes": "Imported from byteplus-sa/seed-cinema-studio at a16752d0029409de2c0a32f3a21ce5382c011854. Use existing destination localization protocol, runtime and schema; no microdrama-localize dispatch."
+    },
     "prompt-review": {
       "kind": "orchestrator",
       "description": "Review BytePlus prompts for strict review_mode, explicit prompt QA or required rules. Default generation uses minimal inline preflight without this full checklist workflow. Never reviews generated media.",
@@ -153,6 +162,15 @@
       "source_revision": "workspace",
       "upstream_hash": null,
       "overlay_notes": "Portability overlay: preserve current-brief language, market, identity and project scope; remove prior-run assumptions and keep explicit localization examples opt-in."
+    },
+    "seed-audio-15-prompt": {
+      "kind": "leaf",
+      "description": "Optimize Seed Audio 1.5 prompts for speech, soundscapes, video accompaniment and stem separation. Use for explicitly selected 1.5 prompt work; never generates media or calls APIs.",
+      "readme_summary": "Repository-managed, prompt-only optimization for explicitly selected Seed Audio 1.5 speech, soundscapes, visual-script conversion and stem separation; no API execution.",
+      "dependencies": [],
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "upstream_hash": "3ddd40aa66534616788bddeda9fb7478f69fb1dcf1d4f8b63124e260cea91849",
+      "overlay_notes": "Adapted from a user-supplied prompt-only bundle, source version 1.4.2 (original entrypoint SHA-256 3ddd40aa66534616788bddeda9fb7478f69fb1dcf1d4f8b63124e260cea91849). Scoped to explicit Seed Audio 1.5 prompt work; automatic updater removed, private source URLs replaced with provenance labels, supplied planning limits distinguished from verified API support. Existing audio defaults remain unchanged. Imported from byteplus-sa/seed-cinema-studio at a16752d0029409de2c0a32f3a21ce5382c011854. Explicitly selected prompt-only import; preserve supplied origin notes and audio defaults; maintain manually outside automatic sync allowlists."
     },
     "seed-tts-3": {
       "kind": "leaf",
@@ -198,6 +216,33 @@
       "source_revision": "e1eeb7424762187f48e8d82470b7aa21f9892413",
       "upstream_hash": "3412abb0157ea0e290741bf2e76eabd2c0d7e5580b2ea4a15d2866a54525b26e",
       "overlay_notes": "Independently authored local adaptation of the public Higgsfield animated-character guide. Prompt-only, with caller-owned execution/review, exact-model Draft gates and no Studio video canon implementation. Imported verbatim from the pinned Cinema commit; destination routing records the unavailable optional Virtual Portrait handoff."
+    },
+    "seedance-fight-choreography": {
+      "kind": "leaf",
+      "description": "Plan fictional screen fights with readable action and continuity. Use for fight choreography, brawls or staged combat prompts. Not for real-world combat instruction or generation.",
+      "readme_summary": "Plan fictional screen-fight beats with stable participants, readable reactions and prop continuity; prompt-only, with style explicitly selected and outcome locks preserved.",
+      "dependencies": [],
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "upstream_hash": null,
+      "overlay_notes": "Imported from byteplus-sa/seed-cinema-studio at a16752d0029409de2c0a32f3a21ce5382c011854. Unchanged complete fictional screen-direction bundle; no real-world combat instruction or generation."
+    },
+    "seedance-lens-presets": {
+      "kind": "leaf",
+      "description": "Turns a lens, focal length, aperture, focus or sensor request into a canonical visible-result phrase for Seedance prompts or the Seedream style. Trigger words: lens, focal length, 35mm, 50mm, 85mm, wide angle, telephoto, anamorphic, fisheye, macro, aperture, f-stop, f/1.4, depth of field, bokeh, shallow DOF, deep focus, rack focus, focus pull, or a lens intent from a shot plan. Keep optical look separate from supported output parameters; preserve the selected model and send unresolved resolution needs to the caller rather than switching models automatically.",
+      "readme_summary": "Compose lens, focus and sensor intent as visible targets; scope reliability evidence and offer authorized post alternatives without changing the selected model.",
+      "dependencies": [],
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "upstream_hash": null,
+      "overlay_notes": "Imported from byteplus-sa/seed-cinema-studio at a16752d0029409de2c0a32f3a21ce5382c011854. Unchanged complete prompt-only bundle."
+    },
+    "seedance-lighting-presets": {
+      "kind": "leaf",
+      "description": "Write matching Seedream and Seedance lighting direction. Use for lighting setups, motivated sources and timed light changes. Not for post-production color grading or generation.",
+      "readme_summary": "Compose matching Seedream and Seedance lighting direction, motivated sources and timed light changes without assuming an installed grading specialist.",
+      "dependencies": [],
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "upstream_hash": null,
+      "overlay_notes": "Imported from byteplus-sa/seed-cinema-studio at a16752d0029409de2c0a32f3a21ce5382c011854. Keep physical lighting separate from grading; remove dispatch to the uninstalled grading specialist."
     },
     "seedance-pacing-presets": {
       "kind": "leaf",
@@ -316,6 +361,15 @@
       "upstream_hash": null,
       "overlay_notes": "Local preference interview with workspace defaults, production overrides and capability-and-consent boundaries."
     },
+    "showcase-html": {
+      "kind": "tooling",
+      "description": "Build local HTML galleries and maintain legacy canvases. Use for asset comparisons, before/after views or existing showcase.json reviews. Not for new production setup or Lark documents.",
+      "readme_summary": "Build optional static comparisons and maintain existing pre-Studio canvases using the single shared support runtime.",
+      "dependencies": [],
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "upstream_hash": null,
+      "overlay_notes": "Portability overlay: preserve current-brief language, market, identity and project scope; remove prior-run assumptions and keep explicit localization examples opt-in. Imported from byteplus-sa/seed-cinema-studio at a16752d0029409de2c0a32f3a21ce5382c011854. Expose optional comparisons and existing legacy canvases through the retained shared support implementation; no duplicate runtime or new production canvas."
+    },
     "sound-post": {
       "kind": "leaf",
       "description": "Write cue sheets, mix decisions and listening evidence for an edit. Use for dialogue, ambience, score or sound-post planning and review. Do not use for audio generation or rendering.",
@@ -351,6 +405,15 @@
       "source_revision": "workspace",
       "upstream_hash": null,
       "overlay_notes": null
+    },
+    "template-factory": {
+      "kind": "orchestrator",
+      "description": "Orchestrator for reference-led video adaptations and remakes. Use direct video reference by default, or storyboard mode on explicit request. Unavailable specialized transformations return a handoff.",
+      "readme_summary": "Adapt one video using direct reference by default or storyboard on explicit request, with installed specialists and explicit dependency gaps.",
+      "dependencies": [],
+      "source_revision": "a16752d0029409de2c0a32f3a21ce5382c011854",
+      "upstream_hash": null,
+      "overlay_notes": "Default direct-video reference and opt-in storyboard modes with optional change-specific assets and selected-unit production. Imported from byteplus-sa/seed-cinema-studio at a16752d0029409de2c0a32f3a21ce5382c011854. Keep direct-video default and explicit storyboard mode; disclose unavailable Seed Genjutsu transformations rather than installing or recreating that specialist."
     },
     "update": {
       "kind": "tooling",

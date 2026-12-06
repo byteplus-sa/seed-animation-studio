@@ -14,6 +14,8 @@ Choose the narrowest installed capability for the requested result.
 | Original narrated editorial-illustration or Zelva-inspired short | `illustrated-story-short`; opt-in creative planning, then `film-production` once if production is authorized |
 | Original narration-led animated short across visual styles | `narrated-animated-short`; narration cues and visual beats, then `film-production` once if production is authorized |
 | Multi-scene or multi-modality registered production | `film-production`; preserve the supplied format, medium and scope |
+| Reference-led adaptation or remake | `template-factory`; source video by default, storyboard mode only when explicitly requested; preserve the selected production owner |
+| New language or market version of a delivered production | `production-localize`; preserve source masters and choose subtitles, re-voice or regeneration explicitly |
 | HyperFrames creation, resume, inspection or scoped composition edit | `hyperframes`; preserve the installed owner and use same-skill references |
 | Selected HyperFrames commands and diagnostics | `hyperframes-cli`; retain the pinned runtime and privacy controls |
 | Studio layout and collaboration conventions | `hyperframes` with [format](../skills/hyperframes/references/format.md) and [local ownership](../skills/hyperframes/references/animation-workspace.md); preserve manual edits and project authority |
@@ -38,9 +40,13 @@ Choose the narrowest installed capability for the requested result.
 | Generated-motion prompts, including supported edit and extension briefs | `seedance-prompt` |
 | Requested coverage or difficult staging | `seedance-shot-design` |
 | Camera moves, framing and static holds | `seedance-camera-presets` |
+| Lens, focal length, aperture, sensor or focus direction | `seedance-lens-presets`; visible intent, not unverified API controls |
+| Lighting setups, motivated sources and timed light changes | `seedance-lighting-presets`; lighting intent, not a post grade |
+| Fictional screen fights and readable staged exchanges | `seedance-fight-choreography`; prompt-only action, reaction and prop continuity |
 | Timing, rhythm, holds and transitions in a generated clip | `seedance-pacing-presets` |
 | Spoken dialogue direction and multilingual speech constraints | `seedance-prompt-25-dialogue` |
 | Literal speech text, delivery tags and narration prompting | `seed-tts-3` |
+| Explicit Seed Audio 1.5 soundscape, speech or separation prompt work | `seed-audio-15-prompt`; prompt-only, no media inspection or execution |
 | Story-short or Roblox-style narration, voice selection, audition or tag-only revision | `story-short-voice`; selectable General Story, Roblox-style or custom voice; preserve approved words, voice and pace |
 | Deterministic composition structure, timeline and media placement | `hyperframes` with [format](../skills/hyperframes/references/format.md) |
 | Atomic motion, choreography, transitions and runtime adapters | `hyperframes` with [motion](../skills/hyperframes/references/motion.md) and [runtimes](../skills/hyperframes/references/runtimes.md) |
@@ -53,6 +59,7 @@ Choose the narrowest installed capability for the requested result.
 | Explicit prompt QA, strict review or required-rule checks | `prompt-review` |
 | Review of an actual Draft, take or cut with playback evidence | `editorial-review`; candidate review does not fabricate a Studio cut snapshot or grant promotion |
 | Sound-post plans and actual listening evidence | `sound-post` |
+| HTML gallery, before/after comparison or existing legacy canvas | `showcase-html`; shared support commands, optional quick pages for Studio, no new canvas production |
 | Locked-text SRT/WebVTT with measured timing | `subtitle-sidecars` |
 
 ## Coordination
@@ -100,8 +107,26 @@ authorization; copying the kit does not authorize them.
 Composition-only work can use the consolidated design, format, motion and
 runtime references without pretending a specialized upstream workflow is
 installed. Do not force narrative or acting requirements onto abstract work.
-Reference-led remakes, specialized micro-drama, localization and other
-uncataloged workflows remain unavailable. Report any missing required role.
+Reference-led remakes use `template-factory`; delivered language versions use
+`production-localize`. Specialized micro-drama and other uncataloged workflows
+remain unavailable. Report any missing required role.
+
+`seed-genjutsu` is not installed. Template Factory can plan supported direct
+video adaptations and explicit boards with installed specialists, but must
+return a bounded handoff for transformations requiring that specialist's
+scene-image package. Do not recreate its recipe or silently install it.
+`color-grade-palettes` is not installed; keep requested grading separate from
+physical lighting and return the look specification to the caller.
+
+The audio optimizer is opt-in for explicitly named Seed Audio 1.5 prompt work.
+It does not replace story narration, select an audio model by default, authorize
+separation or claim that supplied planning limits establish live API support.
+
+`showcase-html` uses `.agents/support/showcase-html/` as its sole runtime.
+Quick comparisons do not create a production manifest or approve a stage.
+Existing pre-Studio canvases keep their compatibility path; new productions
+remain in Studio. Localization also retains source master, audio and timing
+locks unless the chosen route explicitly authorizes changes.
 
 Leaf skills return their work to the caller. Composition hints do not make a
 sibling skill mandatory. Use only assets and tools actually available.

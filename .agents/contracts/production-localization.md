@@ -1,10 +1,13 @@
 # Shared Localization Protocol
 
-This is the Phase 4 localization route from `PLAN_SEED_CINEMA_STUDIO.md`.
-`production-localize` and retained `microdrama-localize` are explicit
-orchestrators following this protocol. Neither invokes the other. The
-[production policy](production-policy.md) retains lifecycle, cost and
-approval authority. Localization is not permission to rewrite source material.
+This protocol originated in Phase 4 of Cinema's `PLAN_SEED_CINEMA_STUDIO.md`.
+`production-localize` is the installed orchestrator for this destination.
+`microdrama-localize` is not installed; do not dispatch to it. Historical
+source references do not install that workflow. Use the existing localization
+runtime and schema with no new workflow values. The
+[production policy](production-policy.md) retains lifecycle, cost and approval
+authority. Apply [generation access](generation-access.md) before provider work.
+Localization is not permission to rewrite source material.
 
 ## Inventory and Translation
 
@@ -59,16 +62,22 @@ speaker identity and audible continuity against the actual source and intended
 delivery. A fixed percentage from another production neither approves nor
 rejects a patch; unavailable listening leaves it unresolved.
 
-Regenerate uses current canon bindings, the existing production workflow,
-inline prompt review, registered 480p drafts, inspected selections and
-separately reviewed finals. Regeneration can change picture despite identical
+Regenerate uses current canon bindings, the existing installed production
+workflow, review-mode preflight, registered drafts, inspected selections and
+separately reviewed finals. Preserve explicit model pins and verify the exact
+[execution profile](seedance-execution-profiles.md). Required native Draft uses
+both `resolution: "480p"` and `draft: true`; plain 480p is not native Draft.
+Follow [Draft and promotion](draft-promotion.md) for selected-task promotion,
+retained IDs and expiry. Other exact bindings need their verified preview
+mechanics. Regeneration can change picture despite identical
 references. Treat it as a new version with new picture, continuity, sound
 and final decisions.
 
 ## Durable Execution and QA
 
-The orchestrator sequences specialists; independent leaves never sequence each
-other. Any generation-bound prompt receives inline review. Register prepared
+The orchestrator sequences installed specialists; independent leaves never
+sequence each other. Generation-bound prompts receive review-mode preflight,
+with full review in strict mode or for explicit required checks. Register prepared
 operations before submission, persist acknowledged task IDs, and reconcile
 timeouts from `task_ids.json`. Do not resubmit unknown paid operations through
 another transport. Bind the selected references in the supported input roles.
@@ -121,7 +130,8 @@ input and every completed output. Planning may record the inventory separately;
 this completed-file validator requires outputs to exist. Source hashes must be
 the pre-work hashes, not refreshed after an unauthorized source edit.
 
-The read-only `validate_localization` interface is documented in
+The existing `.agents/scripts/production_post.py` read-only
+`validate_localization` interface is documented in
 [production-post.md](production-post.md). It checks current hashes,
 containment, unit matching when supplied, output/source aliasing (including
 hardlinks), and route/verdict consistency. Both `native` and `approximate`
@@ -131,7 +141,8 @@ approval authority. It cannot detect an omitted source file or a falsely
 rebaselined source hash. Main must bind the inventory to its trusted source
 decision/render before treating preservation as a delivery gate.
 
-Retain all old skill/script/reference paths. There was no legacy localization
-executable to replace; the shared implementation is this protocol and the new
-read-only validator. Subtitle commands call one engine through the documented
-[subtitle compatibility route](subtitle-sidecars.md).
+Keep existing runtime/schema paths and historical records. There is no legacy
+localization executable to recreate. `subtitle-sidecars` calls the single engine
+under `.agents/support/subtitles/` through the documented
+[subtitle compatibility route](subtitle-sidecars.md); upstream micro-drama
+skill references are historical context, not installed dispatch targets.

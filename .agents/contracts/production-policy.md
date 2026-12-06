@@ -300,8 +300,9 @@ Legacy root projects and units without named definitions retain their
 context-local newest-render and stage-lock behavior.
 
 Use `subtitle-sidecars` for measured locked-text sidecars and
-`production-localize` for source-preserving language versions; retain the old
-`microdrama-subtitles` and `microdrama-localize` routes. Sidecars alone do not
+`production-localize` for source-preserving language versions. The old
+`microdrama-subtitles` and `microdrama-localize` skills are not installed;
+historical records do not authorize dispatch to them. Sidecars alone do not
 require re-rendering unchanged picture. Alternate-cut workflows, automatic
 creative proof, live migration and external delivery are not enabled by these
 APIs. Feature-length readiness requires measured trials.

@@ -11,17 +11,17 @@ they are prompt-composition only and never call the API themselves.
 | Camera movement & camera styles | `seedance-camera-presets` | Named or custom paths, compatible components and ordered style transitions; move simplicity is a heuristic, not a cap on requested or delegated choreography |
 | Lens / focal length / aperture / sensor | `seedance-lens-presets` | Always pairs numeric optics with the visible result; resolve requested 4K against current model capabilities |
 | Lighting | `seedance-lighting-presets` | Causal lighting presets; emit both the Seedream `Lighting:` recipe (elements) and the Seedance visual-style phrase so image + video share one lighting intent |
-| Color grading | `color-grade-palettes` | Named or custom looks in the Visual Style slot, including compatible combinations and ordered palette transitions; preserve approved look scope; optional FFmpeg match graphs in the mix step |
+| Color grading | Caller-owned look specification | The upstream grading specialist is not installed; preserve approved look scope and return the specification without claiming specialist execution |
 | Performance intentions and listening | `acting-direction` | Scene-level motives, goals, tactics and trigger/registration/response ledger; source-bound performance plan before shot design |
 | Seedance performance encoding | `seedance-acting-console` | Encode supplied intentions with readable cues; emotion bank optional, no repeated scene analysis |
 | Staged fighting | `seedance-fight-choreography` | Stable participants and props, readable exchanges, reactions and settled end states |
 | Scene structure & dramaturgy | `scene-craft` | Selected framework; five-element engine is opt-in, never a universal defect gate |
 | Staging / blocking | `blocking-map` | Color-coded outline schematic for character disposition; geometry only, no style bleed |
 | Pacing / rhythm | `seedance-pacing-presets` | Speed ramps and montage pacing; second-level timestamps are opt-in and not frame-accurate |
-| Original music / vocal master, audio-first track | `seed-audio-prompt` | Seed Audio prompt structure (T2A/TA2A) for an original music or vocal master |
+| Explicit Seed Audio 1.5 sound prompt | `seed-audio-15-prompt` | Text-only optimization when 1.5 is selected; no audio inspection, generation or default model change |
 | Production design: sets, props and locations with an emotional function | `seedream-location-asset`, `seedream-prop-asset` | The element manifest's optional `emotional_function` (see element identification) turns a feeling into visible design: fit, scale, height, pattern, age; a counterpoint location states a world rule |
 | Editorial structure: intercut, ellipsis, inserts | `seedance-pacing-presets`, `seedance-shot-design` | Blink cuts, intercuts and vision flashes are assembly-only cuts: each side is generated at a natural length and cut in post; the scene's shot plan records them. Describe a requested shift of focus and verify the result in the take |
-| Sonic motif and voice treatment | `seed-audio-prompt` | A recurring sound for a power or ordeal (layered voice, abrasive drone, solo vocal) with one curve keyed to the scene's beats |
+| Sonic motif and voice treatment | `sound-post`, `seed-tts-3` | Plan sound intent and explicitly selected speech prompting; preserve audio defaults and verify execution separately |
 | Storyboard, full multi-scene production | `seedream-storyboard`, `scene-board-sheet`, `film-production` | Boards are planning and review artifacts, never Seedance references (`board.animatic_review_only`): their staging goes into prompt text. Scene boards run at L1, L2 (default) or L3 per scene, repair failed panels by editing, and assemble into a sheet and animatic; `film-production` orchestrates across scenes |
 
 ## Composition rules
@@ -66,7 +66,8 @@ delegated choreography. Return genuine simultaneous contradictions or verified
 capability conflicts; do not drop choices by count or require style purity.
 Record the plan and resolved phrases in `shot.md` alongside the prompt snapshot.
 
-Load `seedance-lighting-presets` / `color-grade-palettes` alongside
-`seedream-prompt` when generating matching element sheets. For animation
+The caller may compose `seedance-lighting-presets` with `seedream-prompt`
+for matching element sheets. Leaves do not load each other; grading remains
+a separate caller-owned specification without the absent specialist. For animation
 media or music-driven timing, describe the medium or section map inside the
 `seedance-prompt` prompt.

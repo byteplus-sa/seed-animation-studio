@@ -13,6 +13,8 @@ intake, type recipes, Studio conventions or commands.
 | Original narrated editorial illustration or Zelva-inspired story | `illustrated-story-short` plans the creative packet; authorized production hands to `film-production` once |
 | Narration-led animated short across visual styles | `narrated-animated-short` plans narration and visual beats; authorized production hands to `film-production` once |
 | Film, episode, custom narrative or unspecified registered production | `film-production`; preserve the supplied script, format, medium and selected compatible workflow |
+| Reference-led adaptation or remake | `template-factory`; preserve direct-video default, explicit storyboard choice and destination dependency boundaries |
+| Delivered production in another language or market | `production-localize`; preserve sources and the explicitly selected subtitle, re-voice or regeneration route |
 | Standalone composition, edit, inspection or render | Stay within the requested operation using the consolidated references and pinned workspace commands |
 
 A wordless film does not acquire narration, a style preset or a second intake.
@@ -52,6 +54,12 @@ their work to that caller. Exact static graphics use `html-graphic-render`;
 time-varying compositions use `format.md`, `motion.md`, `look.md` and
 `runtimes.md` in this directory. Studio layout lives in `format.md` and the
 entrypoint's editable-composition guidance.
+
+Use `seedance-lens-presets`, `seedance-lighting-presets` and
+`seedance-fight-choreography` for the corresponding prompt-only direction.
+`seed-audio-15-prompt` remains explicitly selected text optimization, never
+an implicit audio model switch. Optional `showcase-html` comparison pages
+reuse shared support and do not replace Studio or its review evidence.
 
 `story-short-voice` keeps General Story, explicitly selected Roblox-style and
 custom authorized voices distinct. Preserve approved words, voice and pace;

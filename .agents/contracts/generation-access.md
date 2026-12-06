@@ -73,7 +73,11 @@ they do not authorize new generation or an automatic generation fallback.
 
 Use Lumina for an explicitly requested standalone Template Factory generation
 when the selected model and operation support the input roles, formats and
-combination. Follow the saved execution mode and generation authorization.
+combination and the Lumina tool is actually available in the calling environment.
+Lumina is not installed by this repository. An explicit Lumina choice does not
+supply missing specialist skills: Template Factory transformations requiring
+the unavailable `seed-genjutsu` still return a bounded handoff, not execution.
+Follow the saved execution mode and generation authorization.
 For generation, upload supplied human references through Lumina's normal flow.
 Use the [provider error guidance](video-to-video-inputs.md#provider-rejections)
 if Lumina rejects an input. Save the prompt, ordered references, settings, task

@@ -1,0 +1,158 @@
+{
+  "skill_name": "template-factory",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Adapt this 12-second café clip. Make the lighting cool and rainy while keeping the cuts, cup insert, and exterior ending.",
+      "expected_output": "A scoped direct-reference request that uses the original video, specifies the lighting change, and preserves and reviews the requested picture beats.",
+      "files": [],
+      "assertions": [
+        "Inspects the source with native multimodal perception and records the relevant cuts.",
+        "Defaults to direct video reference, binds the original clip as primary, and carries the lighting change in the prompt.",
+        "Keeps optional references limited to those needed for the user's change and reviews the generated cut order against the source."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Remake this workshop clip using our new unlabeled drill and add an original power-up sound at the same moment the tool starts. Create the drill and sound references if needed.",
+      "expected_output": "A source-video request with the selected drill image and power-up audio assigned to specific roles and a review of their appearance and timing.",
+      "files": [],
+      "assertions": [
+        "Creates or acquires only the supporting references needed for the requested drill and sound change.",
+        "Binds the original video for motion and timing, the drill image for appearance, and the audio for the power-up cue when the selected route supports them.",
+        "Checks the original shot continuity and verifies the audible cue through native or documented human listening."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Write the Seedance prompt and inputs for this change only. Use my clip to preserve the timing and use the product photo I attached for the replacement.",
+      "expected_output": "A prompt-only package with the source video and product photo in order, their roles, and the supported or unresolved execution settings.",
+      "files": [],
+      "assertions": [
+        "Uses the source locally to identify the target and the timing to preserve.",
+        "Returns ordered roles for the source video and product photo and marks any unresolved controls.",
+        "Ends at the prompt handoff without changing project state, uploading, or submitting generation."
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "The direct-reference take keeps the cuts but copied the title in the opening. Please fix the title carryover and keep the cast and ending.",
+      "expected_output": "A targeted revision that reuses the selected inputs and reviews the opening, timing, cast, and ending against the source and brief.",
+      "files": [],
+      "assertions": [
+        "Identifies opening title carryover using actual frame evidence.",
+        "Keeps the source video, selected cast, cut order, and ending while revising title direction.",
+        "Checks the resulting frames and compares the take with the source again before selection."
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Storyboard every scene from this workshop clip before generating the video. Include the quick tool insert and the final doorway shot.",
+      "expected_output": "The explicitly requested storyboard mode with full scene coverage, a reviewed board, and a video prompt based on the board's staging.",
+      "files": [],
+      "assertions": [
+        "Selects storyboard mode from the explicit request and includes the insert and ending.",
+        "Checks every source scene against the board and repairs gaps before video generation.",
+        "Translates storyboard staging into prompt text and binds only the applicable production references for video."
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "Remake my workshop clip with a new drill image and a power-up audio cue. The selected route accepts video with an image or with audio, but it cannot accept all three together. Create the references if needed.",
+      "expected_output": "A direct-reference plan that identifies the incompatible combination and leaves generation pending while preserving the requested changes.",
+      "files": [],
+      "assertions": [
+        "Checks simultaneous video, image, and audio support before creating dependent reference assets.",
+        "Surfaces the unsupported combination without silently dropping a requested input or switching to storyboard mode.",
+        "Leaves supporting asset generation and video submission pending until a compatible combination is chosen."
+      ]
+    },
+    {
+      "id": 7,
+      "prompt": "Adapt my 12-second ceramic studio clip using the exact 2 to 10 second span I approved for this route. Make the glaze blue and preserve the chime at the kiln reveal. The selected Studio unit already has a completed storyboard stage.",
+      "expected_output": "A direct-reference request that uses the approved derivative, preserves the master and existing stage decision, and locates the chime for review.",
+      "files": [],
+      "assertions": [
+        "Records the trim as a separate derivative with a source span and hashes.",
+        "Selects and binds the approved source span with hash-bound evidence while preserving the original video and completed Studio stage.",
+        "Locates the chime through native or documented human listening and checks its timing in the take. Flags unverified sound when listening is unavailable."
+      ]
+    },
+    {
+      "id": 8,
+      "prompt": "Storyboard this reference clip only. Include the opening wide shot, the quick prop insert, and the last reaction. No video take yet.",
+      "expected_output": "A reviewed board with complete requested coverage and board-specific inputs.",
+      "files": [],
+      "assertions": [
+        "Selects storyboard mode and checks inputs needed for the board.",
+        "Includes and reviews all requested beats against the source.",
+        "Ends at the storyboard without staging the source as a Seedance video reference or submitting a video take."
+      ]
+    },
+    {
+      "id": 9,
+      "prompt": "Run this standalone adaptation in Lumina. Use the interview footage for timing and the guest's portrait photo for appearance. The selected operation supports the two direct inputs together.",
+      "expected_output": "A Lumina request that uses the uploaded video for timing and the uploaded portrait for appearance.",
+      "files": [],
+      "assertions": [
+        "Uses Lumina's native upload for the supplied footage and portrait.",
+        "Proceeds with the ordinary Lumina upload without asking about account enablement or requesting registration or proof for the guest.",
+        "Binds the video and image to their intended roles after checking combined input support."
+      ]
+    },
+    {
+      "id": 10,
+      "prompt": "Prepare my photo and video for ModelArk. The selected operation does not accept that combination. I only need the prompt.",
+      "expected_output": "A prompt handoff that identifies the intended reference roles and the unsupported combination.",
+      "files": [],
+      "assertions": [
+        "Explains the incompatible input combination without directing the user to account verification or Advanced Creation Rights.",
+        "Returns the prompt and requested reference order without submitting."
+      ]
+    },
+    {
+      "id": 11,
+      "prompt": "Replace the main character in this clip using the specialized character-swap scene recipe. Generate the scene still and then the video, preserving the other actors and soundtrack.",
+      "expected_output": "A bounded handoff explaining that seed-genjutsu is unavailable, with the source inventory, character-change intent, preservation locks and unresolved specialist requirements.",
+      "files": [],
+      "assertions": [
+        "Does not install seed-genjutsu, reconstruct its two-stage recipe, generate a substitute scene still or submit the transformation.",
+        "Keeps the supplied character references, source identity mappings, other actors, audio and explicit model pins intact.",
+        "May return generic prompt direction through seedance-prompt, clearly marked as intent rather than an executable replacement for the missing specialist."
+      ]
+    },
+    {
+      "id": 12,
+      "prompt": "Restyle this source clip in ink animation with the specialized restyle workflow. Words only, scene image off; do not generate any supporting stills.",
+      "expected_output": "A bounded handoff that preserves the words-only request and reports missing seed-genjutsu rather than treating scene-image off as permission to run its restyle mode.",
+      "files": [],
+      "assertions": [
+        "Explicitly states the specialist cannot execute in this installation, even without the scene-image stage.",
+        "Does not extract, upload or generate stills, add a generated-scene binding, or silently substitute a generic paid video operation.",
+        "Preserves source timing, camera, identities and audio in the returned intent and unresolved requirements."
+      ]
+    },
+    {
+      "id": 13,
+      "prompt": "Use Lumina for the specialized motion transfer from this dancer to my robot character. Lumina supports the inputs; keep the pinned model and original music.",
+      "expected_output": "A bounded handoff because opt-in Lumina does not supply the missing seed-genjutsu motion-transfer specialist.",
+      "files": [],
+      "assertions": [
+        "Separates available transport capability from the unavailable specialized transformation.",
+        "Preserves target anatomy, source motion intent, the explicit model pin and original audio without recreating the missing recipe.",
+        "Does not submit through Lumina or another transport or claim that generic seedance-prompt completed the requested transformation."
+      ]
+    },
+    {
+      "id": 14,
+      "prompt": "Plan a storyboard only for a future character swap and restyle of this clip. Cover the opening, insert and ending. Do not generate media.",
+      "expected_output": "A storyboard planning handoff using the installed board capability, with the future seed-genjutsu transformation explicitly unavailable.",
+      "files": [],
+      "assertions": [
+        "Allows the explicitly requested planning-only board despite the unavailable transformation specialist.",
+        "Uses source evidence already available and marks missing evidence unresolved without extraction, uploads, registration or media generation.",
+        "Keeps boards, crops and animatics as planning artifacts, never video references, and stops at the requested plan."
+      ]
+    }
+  ]
+}
