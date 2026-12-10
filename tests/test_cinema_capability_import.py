@@ -14,6 +14,12 @@ ADDED_SKILLS = {
     "showcase-html",
     "seed-audio-15-prompt",
 }
+AUDIO_SOURCE_HASHES = {
+    "SKILL.md": "f84aa4811c7b1b342bff074dd414a8b65e52aa7187a00e5070d0cf4f189964a6",
+    "references/api-rules.md": "076856a8987e355642af28daf282b9e412b7dc1bf5413a664003b56f7c58a51c",
+    "references/sound-writing-guide.md": "e39399b85d1f7ffc85e8eb088b9ce4695dad061f7cc5d4e7aed89e24fd62a9e8",
+    "references/troubleshooting.md": "6ef517cd799ba45fe2fa68d075d2786aa550ef12f2c5678b16606c7405f1aa5a",
+}
 
 
 class CinemaCapabilityImportTests(unittest.TestCase):
@@ -49,6 +55,31 @@ class CinemaCapabilityImportTests(unittest.TestCase):
                 alias = ROOT / ".claude/skills" / name
                 self.assertTrue(alias.is_symlink())
                 self.assertEqual(alias.resolve(), (ROOT / relative).parent)
+
+        for reference in sorted(set(AUDIO_SOURCE_HASHES) - {"SKILL.md"}):
+            relative = f".agents/skills/seed-audio-15-prompt/{reference}"
+            with self.subTest(path=relative):
+                self.assertEqual(
+                    integrity[relative],
+                    hashlib.sha256((ROOT / relative).read_bytes()).hexdigest(),
+                )
+
+    def test_adapted_audio_bundle_keeps_immutable_original_provenance(self):
+        manifest = json.loads((ROOT / ".agents/catalog/migration.json").read_text())
+        prefix = ".agents/skills/seed-audio-15-prompt/"
+        imported = {
+            path.removeprefix(prefix): entry
+            for path, entry in manifest["imported_files"].items()
+            if path.startswith(prefix)
+        }
+        self.assertEqual(set(imported), set(AUDIO_SOURCE_HASHES))
+        for relative, original_hash in AUDIO_SOURCE_HASHES.items():
+            with self.subTest(path=relative):
+                entry = imported[relative]
+                self.assertEqual(entry["source_sha256"], original_hash)
+                self.assertEqual(entry["source_revision"], SOURCE_REVISION)
+                self.assertEqual(entry["source_repository"], "byteplus-sa/seed-cinema-studio")
+                self.assertEqual(entry["source_path"], prefix + relative)
 
     def test_no_unrequested_specialist_or_second_voice_skill_is_installed(self):
         catalog = json.loads((ROOT / ".agents/catalog/skills.json").read_text())["skills"]
@@ -90,7 +121,6 @@ class CinemaCapabilityImportTests(unittest.TestCase):
         for name in (
             "seedance-lens-presets",
             "seedance-fight-choreography",
-            "seed-audio-15-prompt",
         ):
             for path in (ROOT / ".agents/skills" / name).rglob("*"):
                 if not path.is_file():
