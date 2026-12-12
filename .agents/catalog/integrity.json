@@ -22,7 +22,7 @@
     ".agents/skills/ffmpeg/agents/openai.yaml": "0f5bd901cb86e3fac8bcee678e52b17f5ae804db095710ce62edcf24583beb73",
     ".agents/skills/ffmpeg/reference.md": "eb19b2752e49bb332b24675bd2fa08f780ecbfd409817fcd81ced93f6da5e8c8",
     ".agents/skills/ffmpeg/references/comparison.md": "6fdddac3bd75ad85757d01035afc95e30a0235da3d5077c0192e8c00fa5027eb",
-    ".agents/skills/ffmpeg/references/platform-exports.md": "5cc36d345d4aca816c21eef9b7ec430181896988f1e9aa0ba0001cb3ad87530c",
+    ".agents/skills/ffmpeg/references/platform-exports.md": "dd766f1d0b16c4497ccdee2244a20100eea4a24f76abe142ccca7437b6739adc",
     ".agents/skills/ffmpeg/references/remotion-patterns.md": "eba42762951caaf539cf68d0f41e185616401e1d3bf3fe2b51027885e992892c",
     ".agents/skills/film-production/SKILL.md": "0496ccd15d05d9fe2c96dc7d1dfae1ae711dc47538cf20fb192f2cfe67ae885b",
     ".agents/skills/film-production/agents/openai.yaml": "2b219efe3f66c0bd66485ccd80c770e0a571226f67f87e2ce48b9aecf700cedb",
