@@ -1,6 +1,6 @@
 ---
 name: narrated-animated-short
-description: Orchestrate original narration-first animated shorts across visual styles. Use when a premise, script, or recorded voiceover drives animated images, camera moves, and timed reveals with Seedream, Seedance, and Seed TTS 3. Hand authorized production to film-production for HyperFrames Studio delivery.
+description: Plan original narration-led animated shorts across visual styles. Use for timed reveals, voiceover cues and motion beats. Hand authorized production to film-production.
 ---
 
 # Narrated Animated Short

@@ -211,11 +211,18 @@ Fix failed panels, not the board.
    Studio project when the decision comes from the user's chat words (`--user-words`
    makes the actor the user in either mode). Use its `ref` output as the request
    reference. The decision cannot later approve the final panel.
-4. **Edit** via `ark_job_submit` targeting the discovered `seedream_generate_image` tool (pass ordered references in `images`): the failed panel as `@Image 1`, the approved
-   element sheet as `@Image 2` when identity or a prop changes, using reference kinds accepted by the connected image schema. Supply a bounding box for this localized repair
-   (`repair-plan` defaults to
+4. **Edit** only through an authorized, verified image-edit binding. Treat
+   tool names in a repair plan as schema-specific hints. For legacy Ark jobs,
+   use `ark_job_submit` targeting the discovered `seedream_generate_image` with
+   ordered `images`. With a different supported binding, use its actual schema
+   and accepted reference types. Use `media_upload` or `media_presign` only
+   when available and required for authorized references.
+   Bind the failed panel as `@Image 1` and the approved element sheet as
+   `@Image 2` for identity or prop changes. Supply a supported bounding box
+   for this localized repair. If required controls are missing, stop at the
+   plan. The `repair-plan` command defaults to
    the full frame and warns, and a global change usually drifts, so prefer a box or
-   regeneration). Put the box in the request params as the object printed in
+   regeneration. Put the box in the request params as the object printed in
    `bbox_request_format`, not as the comma string. One failed dimension per edit.
    State the image count, report cost estimates when available without requiring
    them, and register the operation before submitting. If the tool

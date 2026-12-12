@@ -12,7 +12,7 @@
     },
     "blocking-map": {
       "kind": "leaf",
-      "description": "Project-agnostic method for giving Seedance character DISPOSITION via a color-coded outline schematic \u2014 a \"staging reference\" (blocking map). Use WHENEVER a user attaches a frame/still and asks for a blocking map / staging reference, whenever a video prompt needs precise multi-character staging (who is where, facing which way), whenever characters jump seats or swap places between shot sizes, when a clip with people must continue but Seedance cannot extend it, or when these terms clearly refer to cinematic staging. Do not trigger for generic software diagrams, architecture, charts, or maps. Figures are ALWAYS bound to letters A, B, C, D... in PROMPT TEXT ONLY \u2014 no letters are drawn on the map. The map is GEOMETRY ONLY \u2014 it must never bleed style, colors, wardrobe, or location into the shot.",
+      "description": "Map screen positions, facing and eyelines from a still or scene for multi-character staging and continuity. Geometry only, with labels in prompt text. Exclude software diagrams and geographic maps.",
       "readme_summary": "Tigran's project-agnostic method for giving Seedance character DISPOSITION via a color-coded outline schematic \u2014 a \"staging reference\" (blocking map).",
       "dependencies": [],
       "source_revision": "workspace",
@@ -39,8 +39,8 @@
     },
     "ffmpeg": {
       "kind": "vendored",
-      "description": "Video and audio processing with FFmpeg. Use for format conversion, resizing, compression, audio extraction, and preparing assets for Remotion. Triggers include converting GIF to MP4, resizing video, extracting audio, compressing files, or any media transformation task.",
-      "readme_summary": "Video and audio processing with FFmpeg. Use for format conversion, resizing, compression, audio extraction, and preparing assets for editing and assembly. Covers converting GIF to MP4, resizing video, extracting audio, compressing files, and any media transformation task.",
+      "description": "Use FFmpeg for clip inspection, conversion, resizing, compression, trimming, audio extraction or Remotion preparation. Also handles clip assembly, crossfades and comparison layouts.",
+      "readme_summary": "Use FFmpeg for clip inspection, conversion, resizing, compression, trimming, audio extraction or Remotion preparation. Also handles clip assembly, crossfades and comparison layouts.",
       "dependencies": [],
       "source_revision": null,
       "upstream_hash": "8d5161a994a722d3da88e1183d73bcc2b024291f2773c7e9036b602da2ad579e",
@@ -57,7 +57,7 @@
     },
     "html-graphic-render": {
       "kind": "leaf",
-      "description": "Author and render deterministic static graphics from one project-local HTML entrypoint with CSS/SVG dependencies into exact-size PNGs with exact typography, approved local assets, optional transparency, and hash-bound provenance. Use for posters, title or end cards, product grids, UI/screens, price and CTA treatments, lower-thirds, and static overlays when copy and layout must be exact. Use a hybrid when generated or acquired imagery needs deterministic type and composition. Do not use for invented photographic or illustrative imagery, semantic image edits, animation/video, or production review galleries.",
+      "description": "Render precise static PNG graphics from local HTML, CSS and SVG. Use for exact copy, title cards, UI, logos, product grids and transparent overlays. Exclude invented imagery, video and galleries.",
       "readme_summary": "Author and render exact-size static posters, cards, product grids, UI, and transparent overlays from one project-local HTML entrypoint with CSS/SVG dependencies, exact-copy checks, and schema-valid provenance.",
       "dependencies": [],
       "source_revision": "workspace",
@@ -111,7 +111,7 @@
     },
     "narrated-animated-short": {
       "kind": "orchestrator",
-      "description": "Orchestrate original narration-first animated shorts across visual styles. Use when a premise, script, or recorded voiceover drives animated images, camera moves, and timed reveals with Seedream, Seedance, and Seed TTS 3. Hand authorized production to film-production for HyperFrames Studio delivery.",
+      "description": "Plan original narration-led animated shorts across visual styles. Use for timed reveals, voiceover cues and motion beats. Hand authorized production to film-production.",
       "readme_summary": "Plan narration-first animated shorts across visual styles with measured cues, Seedream art, Seedance motion, and playback checks for style, camera and physics.",
       "dependencies": [],
       "source_revision": "workspace",
@@ -201,7 +201,7 @@
     },
     "seedance-camera-presets": {
       "kind": "leaf",
-      "description": "Turn a named camera move or preset \u2014 dolly, pan, tilt, orbit, crane, jib, tracking, handheld, FPV, aerial, bullet time, dolly zoom, crash zoom, whip pan, optical zoom, Dutch angle, one-take, or static \u2014 or a shot framing (single, two-shot, over-the-shoulder, over-the-hip, point of view, insert) \u2014 into a canonical, drop-in Camera block for a Seedance prompt formula. Use when the user asks for a camera preset, camera movement style, shot framing, or a shot's camera treatment, and when a shot plan names a move or framing to word. Bullet time here is the camera-orbit technique (freeze + orbit); speed-ramp and slow-mo timing belong to seedance-pacing-presets. One-take here is the pass-through camera path; single-shot no-cuts pacing belongs to seedance-pacing-presets. Lens and focal-length optics belong to seedance-lens-presets.",
+      "description": "Write Seedance camera blocks for framing, angles, static holds and moves such as dolly, orbit, pan, FPV and tracking. Use for camera paths, including bullet time. Optics and pacing are separate.",
       "readme_summary": "Compose prompt-only camera moves and framing, including optical zoom, Dutch angle, dolly, orbit, FPV, whip pan, and single, two-shot, over-the-shoulder, point-of-view and insert framing.",
       "dependencies": [],
       "source_revision": "workspace",
@@ -264,7 +264,7 @@
     },
     "seedance-prompt-25-dialogue": {
       "kind": "leaf",
-      "description": "Write or revise spoken-dialogue direction for Seedance in any language: check whether the language is natively supported, preserve approved exact words, speaker identity and register, direct accent, code-switching and delivery, and handle unsupported languages through annotation, a supported spoken language with subtitles, or an explicitly requested audio-first track. Diagnose a specific heard pronunciation or delivery problem before proposing a word-scoped retake or splice. Use for micro-drama and other video prompts with non-English or multilingual dialogue; this independent prompt-only leaf returns a dialogue layer and does not submit generation tasks. Market packs such as seedance-prompt-25-filipino add language-specific depth.",
+      "description": "Write Seedance dialogue direction in any language. Check support, preserve locked words and direct accent, register, code-switching or heard pronunciation repairs. Prompt-only, separate from synthesis.",
       "readme_summary": "Direct spoken dialogue for Seedance in any language: native-language check, register and accent, code-switching, and word-scoped repairs.",
       "dependencies": [],
       "source_revision": "workspace",
@@ -327,7 +327,7 @@
     },
     "seedream-prop-asset": {
       "kind": "leaf",
-      "description": "Write structured Seedream prompts for prop and product identity sheets used as Seedance or storyboard references. Applies the prop threshold and acquisition-first rule, then plans the views - front and back by default, plus a side view when the user asks or the object's profile carries its identity. Invoke when the user asks for a prop sheet, product reference, hero object, vehicle, device, tool, scene-variant wearable, or prop state variant with Seedream.",
+      "description": "Plan Seedream prop or product identity sheets, hero objects, vehicles, scene-only wearables and state variants. Check existing references and acquisition first. Exclude standalone product advertising.",
       "readme_summary": "Writes structured Seedream prompts for prop and product identity sheets after the prop threshold and acquisition-first check. Shows front and back views by default, adding a side view when the user asks or the object needs it. Use for held, recurring, story-critical, or scene-variant objects that Seedance must reproduce.",
       "dependencies": [],
       "source_revision": "workspace",
@@ -336,7 +336,7 @@
     },
     "seedream-storyboard": {
       "kind": "leaf",
-      "description": "Create, revise, and optionally generate production-ready cinematic storyboards\u2014from one hero panel with alternatives to a multi-panel continuity sequence\u2014with BytePlus Seedream. Supports two delivery modes \u2014 single-image grid (one image containing all panels, default) and separate images (one image per panel). Boards are planning and review artifacts, never Seedance references. Use whenever the user asks for storyboards, shot boards, continuity boards, storyboard frames, visual sequences, previsualization, scene panels, or image planning for film, advertising, animation, games, or AI video.",
+      "description": "Write or revise Seedream storyboard prompts for panels, shot sequences, continuity boards and previsualization. Default to one grid or use separate images on request. Exclude assembling existing panels.",
       "readme_summary": "Create, revise, and optionally generate production-ready cinematic storyboards\u2014from one hero panel with alternatives to a multi-panel continuity sequence\u2014with BytePlus Seedream. Boards are planning and review artifacts, never Seedance references.",
       "dependencies": [],
       "source_revision": "workspace",
@@ -354,8 +354,8 @@
     },
     "setup": {
       "kind": "tooling",
-      "description": "Interview users and remember local Studio preferences. Use for /setup, onboarding, changing defaults or remember my preferences. Not for credentials, installing tools or starting production.",
-      "readme_summary": "Interview users and remember safe workspace or production preferences across sessions without starting generation.",
+      "description": "Use /setup, \"run setup\" or \"remember my preferences\" to save prompt-only, end-to-end or step-by-step defaults. Exclude one-off requests, credentials and tool installation.",
+      "readme_summary": "Remember prompts only, end to end or review each step for this workspace or a named project.",
       "dependencies": [],
       "source_revision": "workspace",
       "upstream_hash": null,

@@ -85,8 +85,8 @@ For character sheets, identity sheets, turnaround sheets, or Seedance-facing
 character references, prefer the sibling `seedream-character-sheet` skill rather
 than embedding that workflow here.
 
-If the generated character sheet later needs duplicate-face cleanup, optionally
-compose with the companion `seedream-character-sheet-cleanup` skill.
+If the generated sheet needs duplicate-face cleanup, identify the panel and
+return the requested repair to the caller. The dedicated workflow is unavailable.
 
 For reusable location sheets, prefer `seedream-location-asset`. For prop and
 product identity sheets used as Seedance or storyboard references, prefer

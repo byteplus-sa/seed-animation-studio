@@ -28,6 +28,23 @@ pipeline are not included. No provider connection or global install is configure
 
 ## Start Here
 
+Run **`/setup`** or say **"run setup"**. Pick how you want to work and where
+to remember it. Skip setup to keep the normal workflow.
+
+| Choose | What happens |
+| --- | --- |
+| **Prompts only** | Get paste-ready prompts, ordered references and settings in chat. |
+| **End to end** | The agent chooses passing creative results and continues through the work you authorized. |
+| **Review each step** | The agent recommends a choice and waits for you before the next creative stage. |
+
+Try **"Remember review each step for this workspace"** or **"Use agent mode
+for this task only."** You can also set review depth, speed, language, style,
+prompt detail and model suggestions separately. Confirmed defaults stay in
+ignored `.agents/local/` files in this checkout. A named project can override
+them. Setup leaves active briefs untouched and never grants permission to
+generate or publish. See [workspace preferences](.agents/contracts/workspace-preferences.md)
+for storage, supported systems and safe fallback.
+
 Follow [Getting Started](docs/GETTING_STARTED.md) for a fresh checkout, skill
 discovery, `/setup`, voice selection and choosing a renderer.
 
@@ -76,7 +93,7 @@ to write prompts or run offline metadata checks.
 | **production-localize** | Localize delivered films, shorts and episodes through explicit routes with source preservation and honest language and lip-sync QA. |
 | **hyperframes** | Consolidated composition, motion, design, Studio and scoped audio guidance; preserve film-production ownership, opt-in RicksClips and the canonical brief. |
 | **hyperframes-cli** | HyperFrames checks, snapshots, previews, renders and diagnostics through the pinned workspace entry; verify newer features before use. |
-| **setup** | Interview users and remember safe workspace or production preferences across sessions without starting generation. |
+| **setup** | Remember prompts only, end to end or review each step for this workspace or a named project. |
 | **update** | Preview Git or staged ZIP updates, preserve local work and preferences, and apply only reviewed changes with backups. |
 
 ### Story, Performance And Continuity
@@ -139,7 +156,7 @@ installed, and native audio needs no automatic finishing.
 
 | Skill | Purpose |
 | --- | --- |
-| **ffmpeg** | Video and audio processing with FFmpeg. Use for format conversion, resizing, compression, audio extraction, and preparing assets for editing and assembly. Covers converting GIF to MP4, resizing video, extracting audio, compressing files, and any media transformation task. |
+| **ffmpeg** | Use FFmpeg for clip inspection, conversion, resizing, compression, trimming, audio extraction or Remotion preparation. Also handles clip assembly, crossfades and comparison layouts. |
 | **html-graphic-render** | Author and render exact-size static posters, cards, product grids, UI, and transparent overlays from one project-local HTML entrypoint with CSS/SVG dependencies, exact-copy checks, and schema-valid provenance. |
 | **prompt-review** | Review BytePlus prompts in strict review_mode or for explicit review/required rules; default generation uses minimal inline preflight without full checklists. |
 | **editorial-review** | Review actual cuts and explicit edit snapshots for coverage, pacing and continuity without applying Studio edits. |
