@@ -57,12 +57,14 @@ Read [AGENTS.md](../AGENTS.md) and its canonical guide first.
 Inspect current choices without writing:
 
 ```bash
-uv run --no-sync python -B .agents/scripts/workspace_preferences.py show
+python3 -B .agents/scripts/workspace_preferences.py show
 ```
 
 On a fresh checkout, `"configured": false` is expected. Ask the agent to run
 `/setup` or "run setup" and choose the workspace or an explicitly named
-production. The first interview recommends prompt-only mode.
+production. Choose **Prompts only** (recommended first), **End to end** for
+agent selection, or **Review each step** for your approval before each
+dependent stage. Set review depth separately. One-off overrides stay in chat.
 
 The agent shows the proposed values before saving. Preferences live under
 ignored `.agents/local/`, with production overrides under

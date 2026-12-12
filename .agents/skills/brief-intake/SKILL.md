@@ -17,6 +17,8 @@ HyperFrames `BRIEF.md` adapter is not a second editable brief. Do not overwrite
 an existing user-authored HyperFrames brief; flag conflicts for reconciliation.
 Validated manifest-backed units use generated, hash-bound adapters.
 
+For a new project, apply task choices, then [workspace preferences](../../contracts/workspace-preferences.md).
+Use defaults only for unresolved fields. Preserve active briefs.
 Record `review_mode: default|strict` independently of `approval_mode`. Missing
 means `default` for new actions; invalid values fail. An explicit unit-brief
 override applies only to that unit; shared canon keeps project mode. Default
@@ -187,11 +189,11 @@ exhaustive preset stack. A held two-shot can preserve a relationship with a sing
 | Camera | Choose viewpoint, framing, movement or stillness that reveals the central idea; repetition and variety are both available | `seedance-shot-design`, then `seedance-camera-presets` |
 | Lens | In delegated art direction, propose custom perspective, separation and optical character; preserve source optics and lens locks in scoped edits | `seedance-lens-presets` |
 | Lighting | Motivate a source and its direction, and let it change meaning across the scene | `seedance-shot-design`, then `seedance-lighting-presets` |
-| Grade | Propose a custom look within delegated art direction; preserve approved palettes and ungraded conform/source edits; disclose prompt versus post route | `color-grade-palettes` |
+| Grade | Propose a custom look within delegated art direction; preserve approved palettes and ungraded conform/source edits; disclose prompt versus post route | Return the look specification. A separate palette skill is unavailable. |
 | Pacing | Give the action enough time; stillness, repetition, contrast, and escalation are choices | `seedance-pacing-presets` |
 | Staging | Define geography only when action or relationships depend on it | `blocking-map` |
 | Medium | Preserve requested medium; propose only when the idea benefits from that choice | `seedance-prompt` |
-| Audio | Record the audio route (native, picture only, lip-sync audio, silent); separate lip-sync audio remains opt-in | `seed-audio-prompt` |
+| Audio | Record the audio route (native, picture only, lip-sync audio, silent); separate lip-sync audio remains opt-in | Keep the requested sound intent. Use `seed-audio-15-prompt` only for an explicit 1.5 prompt. |
 
 These hints do not require loading sibling skills. Never require acting for a
 product-only still, a camera move for an audio brief, or a speed ramp because a

@@ -5,10 +5,14 @@ description: Orchestrate cinematic shorts, films, episodic shows, commercials, m
 
 # Film Production
 
-Manage one coherent production run while keeping specialist skills modular. Read
-the project's `project.md` and existing manifests first, inspect the existing
-project before creating anything, and advance only as far as the available
-evidence and mode-authorized decisions permit.
+**Prompt or plan only.** Apply the resolved [workspace preferences](../../contracts/workspace-preferences.md)
+and [generation access](../../contracts/generation-access.md) first. Return the
+requested writing without initializing production or checking provider access.
+Recover existing submissions before any retry.
+
+**Production.** Resume the selected stage. Inspect relevant files before creating
+anything. Under `ask_for_approval`, recommend a result and wait before dependent
+work. Under `approve_for_me`, inspect and record passing choices within scope.
 
 Before dispatching any specialist below, check the destination
 [installed catalog](../../catalog/skills.json) and
@@ -43,17 +47,15 @@ Format, genre, medium, audience,
 language and delivery are independent. Follow the supplied script or treatment;
 do not silently rewrite it into a short-form formula.
 
-Only an explicit micro-drama format or an existing selected `micro-drama`
-workflow delegates episode structure to that orchestrator and its market writer,
-subject to the installed catalog and routing contract.
+Preserve an explicit micro-drama format or existing workflow. This workspace
+has no dedicated episode orchestrator or market writer. Report those gaps.
 An explicit format wins over a workflow hint; changing a conflicting lock still
 requires a recorded, authorized change.
 Without that selection, an unspecified format stays on this general route.
 A landscape cinematic short
 can have quiet held shots, wordless scenes and a resolved ending without
 Hook/Turn/Cliffhanger, a runtime default or a to-be-continued card. Use
-`scene-craft` for scene craft as needed, not `microdrama-story-formats` as
-the generic development fallback.
+`scene-craft` for scene craft as needed.
 
 `project.md` remains the canonical shared brief. Preserve existing locks, optional
 market context and legacy episode fields; a validated `production.json` supplies
@@ -103,9 +105,9 @@ Record capacity gaps and require measured trials; alternate cuts remain deferred
    review decisions. Manifests and the registry win over `handoff.md`. A new
    Studio project initializes review and approval from confirmed
    [workspace preferences](../../contracts/workspace-preferences.md), unless
-   the task specifies otherwise. Without applicable saved choices, use
-   `approval_mode: approve_for_me` and `review_mode: default` in `project.md`,
-   `studio_project.py init <project> [--unit ID]`, then
+   the task specifies otherwise. For unresolved fields only, use
+   `approval_mode: approve_for_me` and `review_mode: default` in `project.md`.
+   For each new Studio project run `studio_project.py init <project> [--unit ID]`, then
    `studio_project.py stage <project> [--unit ID] start brief-development`.
 3. **Never hand-write Studio state** (`stages.json`, `provenance.json`,
    storyboard frames, compositions, render records) or a `showcase.json`. A
@@ -136,7 +138,7 @@ between modalities.
 | --- | --- |
 | Brief intake, directorial defaults, audio route, look intent | `brief-intake` |
 | Reference-led video adaptation or remake | `template-factory` uses direct video reference by default and storyboard mode on explicit request. Both modes use change-specific assets as needed and compare the take with the source. Preserve the selected unit, supplied script, quiet holds, and confirmed format |
-| Explicit micro-drama format | `micro-drama` (with a market writer such as `filipino-micro-drama`) |
+| Explicit micro-drama format | Preserve the supplied format and return supported planning work. Flag missing episode production roles. |
 | General premise, treatment, outline or script-led scene list | `story-development`; preserve supplied writing and compose `scene-craft` separately for scene craft |
 | Character intentions, listening and performance beats | `acting-direction`; required for new or revised character-performance scenes |
 | Seedance performance cue encoding | `seedance-acting-console`; consume the performance plan, not mood labels alone |
@@ -147,8 +149,8 @@ between modalities.
 | Locked-text SRT/WebVTT with measured unit-local timing | `subtitle-sidecars`; shared implementation lives in `.agents/support/subtitles/`, not an installed `microdrama-subtitles` skill |
 | Source-preserving language versions of delivered work | `production-localize`; use the installed generic route, not the uninstalled micro-drama compatibility skill |
 | Character identity asset | `seedream-character-sheet` |
-| Character sheet cleanup | `seedream-character-sheet-cleanup` |
-| Portrait reference or managed character asset | `seedance-virtual-portrait` |
+| Character sheet cleanup | Identify the repair for the caller. The dedicated cleanup workflow is unavailable. |
+| Managed portrait | Report unavailable asset management. A character sheet alone cannot register a portrait. |
 | Location identity asset | `seedream-location-asset` |
 | Prop or product identity asset (acquire an authorized real brand or product first) | `seedream-prop-asset` |
 | Exact static typography, poster, title/end card, UI, product grid, price/CTA treatment, or transparent overlay | `html-graphic-render` |
@@ -160,11 +162,11 @@ between modalities.
 | Per-shot coverage, camera, lens intent and light for a scene | `seedance-shot-design` |
 | Seedance video prompt for any selected model | `seedance-prompt`; preserve the exact model and verify operation-specific controls |
 | Spoken dialogue in any language | `seedance-prompt-25-dialogue` with `seedance-prompt` |
-| Market-specific video dialogue (for example Filipino or Taglish) | The market's dialogue skill, such as `seedance-prompt-25-filipino`, with `seedance-prompt` |
+| Market-specific dialogue | Use the installed dialogue route above and a native-language check. Flag missing market specialists. |
 | Model submission, polling, artifact access, speech-to-text | `ark-mcp` |
 | Animated exact graphics or timed overlays | appropriate HyperFrames skill |
 | Assembly, media transforms, captions, explicitly requested audio edits | appropriate HyperFrames or FFmpeg skill within the requested scope; retain Studio render provenance without requiring audio processing |
-| Studio project, stage gates, review and selection | `studio_project.py` with the consolidated [HyperFrames workspace conventions](../hyperframes/references/animation-workspace.md) and [format contract](../hyperframes/references/format.md); pre-Studio canvas support lives in `.agents/support/showcase-html/`, not an installed `showcase-html` skill |
+| Studio project, stage gates, review and selection | `studio_project.py` with the consolidated [HyperFrames workspace conventions](../hyperframes/references/animation-workspace.md) and [format contract](../hyperframes/references/format.md); use `showcase-html` for optional comparisons or an existing pre-Studio canvas only |
 
 <!-- markdownlint-enable MD013 -->
 

@@ -44,29 +44,26 @@ delta; finalization alone does not permit normalization, muting or retiming.
 3. Choose subtitles only, line-scoped re-voice with preserved soundtrack, or
    full regenerate. Explain what picture/audio changes, available cost estimates and
    lip-sync limitations. Never silently upgrade into a paid route.
-4. For spoken target audio, sequence `seedance-prompt-25-dialogue` for the
-   native-language check; use the actual audio tool's verified language
-   capability for re-voice. Unlisted languages require a recorded experimental
-   or fallback route, never a promise of native speech.
-5. Sequence `subtitle-sidecars` with locked target text and measured timing.
-   Its existing adapter uses `.agents/support/subtitles/`; no micro-drama
-   subtitle skill is required. Subtitle-only delivery does not re-render the
-   unchanged master.
-   For re-voice, sequence audio prompt/tool work only with verified capabilities
-   for the selected voice, preserve background stems and patch changed lines only.
-   If soundtrack preservation or language support is unavailable, leave the
-   spoken route unresolved and return the translation, available sidecars and
-   capability gaps; never silently change routes or replace the soundtrack.
-   For regenerate, sequence the existing installed video workflow with unchanged canon
-   under the [execution profile](../../contracts/seedance-execution-profiles.md).
-   Required native Draft uses both `resolution: "480p"` and `draft: true`,
-   reviewed selection and the [promotion contract](../../contracts/draft-promotion.md).
-   Other exact bindings need verified preview mechanics. Inspect final takes
-   separately; a lower resolution alone does not establish native Draft.
-6. Before any generation, apply the review-mode preflight (full review in strict mode) and durable
-   `prepare_request.py --register`. Reconcile unknown submissions from
-   `task_ids.json`; never duplicate a paid operation or switch transports
-   as a retry. Preserve current authorization and creative scope.
+   For subtitles only, keep the source master and go to step 6.
+4. Before spoken generation, verify the exact model, language and operation.
+   Use `seedance-prompt-25-dialogue` only for an applicable dialogue prompt.
+   Verify re-voice support separately. Keep unsupported languages unresolved
+   or agree on an experimental or fallback route. Apply review-mode preflight,
+   full review in strict mode and `prepare_request.py --register`. Reconcile
+   unknown submissions from `task_ids.json` before retrying and never duplicate a paid operation.
+5. For re-voice, keep the approved speaker and picture. With the authorized
+   line edits, preserve background stems and patch changed lines only.
+   If preservation or support is unresolved, return available
+   translations and evidence gaps without substituting a new soundtrack.
+   For regeneration, use the installed production owner and unchanged canon.
+   Follow the [execution profile](../../contracts/seedance-execution-profiles.md)
+   and [promotion contract](../../contracts/draft-promotion.md). For a required native Draft,
+   pair `resolution: "480p"` with `draft: true`, inspect and select the Draft,
+   then inspect the final separately. Other bindings need verified controls.
+6. For requested subtitles, sequence `subtitle-sidecars` with locked target text
+   and measured timing from the **delivered version**. Recheck after a retime
+   or master change. Its adapter uses `.agents/support/subtitles/`. A subtitle-only
+   delivery requires no re-render.
 7. Inspect the localized output under the shared QA protocol: locked-line
    transcript comparison, listening where audible, full-cut picture/timing,
    soundtrack preservation, subtitle/player checks and honest lip-sync verdict.
