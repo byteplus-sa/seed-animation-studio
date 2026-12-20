@@ -270,9 +270,18 @@ work around an unavailable operation.
   A stale or failing report cannot be ignored because a check was optional.
 - Approve required recurring identity assets before dependent generation.
   Keep shared canon decisions production-scoped and unit selections local.
+- **Current 2.6 routes.** Regular `dreamina-seedance-2-6-261215` and Flash
+  `dreamina-seedance-2-6-flash-261215` use ordinary generation only. Omit
+  `draft` entirely, including false, and never use `draft_task_id`. Verify
+  the exact operation, output and access on the chosen route. Flash needs
+  project-specific access evidence beyond discovery. Keep explicit pins and
+  the existing unpinned default. Future Draft and promotion support must each
+  be verified separately.
+  Bind fresh nonlegacy Seedance execution to verified v2 evidence and an
+  explicit stage. Require a selected source when policy calls for preview.
 - Apply the selected execution profile's native-draft rules in every review
-  mode. Where required, use both explicit 480p resolution and native `draft: true`;
-  plain 480p is not native Draft mode. Persist every returned provider ID through
+  mode. Exact standard 2.5 and Premium require 480p and native `draft: true`.
+  Plain 480p is not native Draft mode. Persist every returned provider ID through
   `operation_store`; future registered native drafts are captured automatically
   in `drafts.json` on acknowledgment or terminal response, including failure.
   Retain failed, rejected, superseded and expired attempts. IDs are immutable;
@@ -280,7 +289,7 @@ work around an unavailable operation.
   backfilled. Use `.agents/scripts/draft_ledger.py` for take/approval/final links
   and explicit recovery if ledger capture fails; the registry is already saved,
   so never resubmit to repair the ledger. Promote only selected eligible drafts
-  within the provider's seven-day window, following the draft contract.
+  within the verified promotion window, seven days for the two retained bindings.
 - Register prepared operations through
   `.agents/scripts/prepare_request.py --register` before submission and record
   provider task IDs promptly. Unknown acceptance is a recovery state, not a

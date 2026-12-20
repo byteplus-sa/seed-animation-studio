@@ -95,7 +95,7 @@ workflow value. The sequence below covers supported generic adaptations only.
    preserving what each input controls. Bind the approved supporting
    assets in order with the selected tool's syntax. Follow the
    [execution profile](../../contracts/seedance-execution-profiles.md) for
-   native Draft or verified preview mechanics. Where native Draft is required,
+   native Draft or verified preview mechanics. For exact standard 2.5 and Premium,
    set both `resolution: "480p"` and `draft: true`; plain 480p is insufficient.
    Registered production uses `prepare_request.py --register` before submission
    and retains provider IDs and recovery state. Follow

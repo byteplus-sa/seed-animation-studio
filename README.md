@@ -61,6 +61,16 @@ explicit scope, current exact-model/tool verification and the retained
 review, draft, persistence and recovery contracts. No credentials are needed
 to write prompts or run offline metadata checks.
 
+**Current 2.6 routes.** Regular `dreamina-seedance-2-6-261215` and Flash
+`dreamina-seedance-2-6-flash-261215` use ordinary generation only. Omit
+`draft` entirely, including false, and never use `draft_task_id`. Verify
+the exact operation, output and access on the chosen route. Flash needs
+project-specific access evidence beyond discovery. Keep explicit pins and
+the existing unpinned default. Future Draft and promotion support must each
+be verified separately.
+See [execution profiles](.agents/contracts/seedance-execution-profiles.md) for
+verified stages and `.agents/contracts/seedance-constraints.json` for release limits.
+
 ## Skills
 
 ### Production And Workspace
@@ -111,7 +121,7 @@ to write prompts or run offline metadata checks.
 | Skill | Purpose |
 | --- | --- |
 | **seedance-character-sheet** | Write video turnaround and performance-card prompts from selected character designs, with separate appearance, performance and voice roles; state studies are explicit and experimental. |
-| **seedance-prompt** | Use unified 2.5-based composition with reference, edit, extension and staging guidance for any selected Seedance model; preserve source locks and caller-owned execution. |
+| **seedance-prompt** | Seedance prompt composition, ordered references, source-preserving edits and extensions for any selected model. Keep source locks and verify execution settings separately. |
 | **seedance-shot-design** | Design requested coverage, resolve difficult staging and preserve the scene’s intended action, sound and source locks. |
 | **seedance-camera-presets** | Compose prompt-only camera moves and framing, including optical zoom, Dutch angle, dolly, orbit, FPV, whip pan, and single, two-shot, over-the-shoulder, point-of-view and insert framing. |
 | **seedance-lens-presets** | Compose lens, focus and sensor intent as visible targets; scope reliability evidence and offer authorized post alternatives without changing the selected model. |

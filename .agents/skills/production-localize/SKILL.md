@@ -44,8 +44,9 @@ delta; finalization alone does not permit normalization, muting or retiming.
 3. Choose subtitles only, line-scoped re-voice with preserved soundtrack, or
    full regenerate. Explain what picture/audio changes, available cost estimates and
    lip-sync limitations. Never silently upgrade into a paid route.
-4. For spoken target audio, sequence `seedance-prompt-25-dialogue` for the
-   native-language check; use the actual audio tool's verified language
+4. For spoken target audio, verify the selected model and operation before
+   the language check. Use `seedance-prompt-25-dialogue` where applicable.
+   Use the actual audio tool's verified language
    capability for re-voice. Unlisted languages require a recorded experimental
    or fallback route, never a promise of native speech.
 5. Sequence `subtitle-sidecars` with locked target text and measured timing.
@@ -59,7 +60,7 @@ delta; finalization alone does not permit normalization, muting or retiming.
    capability gaps; never silently change routes or replace the soundtrack.
    For regenerate, sequence the existing installed video workflow with unchanged canon
    under the [execution profile](../../contracts/seedance-execution-profiles.md).
-   Required native Draft uses both `resolution: "480p"` and `draft: true`,
+   Exact standard 2.5 and Premium require `resolution: "480p"` and `draft: true`,
    reviewed selection and the [promotion contract](../../contracts/draft-promotion.md).
    Other exact bindings need verified preview mechanics. Inspect final takes
    separately; a lower resolution alone does not establish native Draft.

@@ -18,7 +18,7 @@
       "source": "./local",
       "sourceType": "local",
       "skillPath": ".agents/skills/brief-intake/SKILL.md",
-      "computedHash": "51d77f08f2a734ee45e7f5c7af51011a73d2dd810be7ab95a8a30eecb74c2230"
+      "computedHash": "0ffb784e7aa0036f76bc5c50a16f102792f855ce59170407835a949201c36c17"
     },
     "editorial-review": {
       "source": "./local",
@@ -36,7 +36,7 @@
       "source": "./local",
       "sourceType": "local",
       "skillPath": ".agents/skills/film-production/SKILL.md",
-      "computedHash": "0c44b443d691a971aac9fbef551f8b9e90660c7a8e1153bf59c3fa7f5d0b0033"
+      "computedHash": "e73dfe883690ed186d67ad444eb4e3fa36f5be74d5eccabdb7a337407e3340dd"
     },
     "html-graphic-render": {
       "source": "./local",
@@ -66,7 +66,7 @@
       "source": "./local",
       "sourceType": "local",
       "skillPath": ".agents/skills/illustrated-story-short/SKILL.md",
-      "computedHash": "c1ff7b7908360f2320d8b012670728f85c0063ef5f1264576ebdaf8c03f2b5cd"
+      "computedHash": "ffd7bc8fd21dabda5a20edc9d0c8c7a222be7df32e93abaf44abd0b645fb0884"
     },
     "lemo-opuscar": {
       "source": "lemomo-ai/lemo-opuscar",
@@ -86,7 +86,7 @@
       "source": "./local",
       "sourceType": "local",
       "skillPath": ".agents/skills/prompt-review/SKILL.md",
-      "computedHash": "a17dfe33b75e207301d6f7c057711203e38aeb3b615ef35f5dbd20f8c5758f1b"
+      "computedHash": "59f6733c5bca52f95bb94f4d2f856f8ffa0a3db14d51ae0d86e8a19d8ea0369a"
     },
     "ricksclips-video": {
       "source": "./local",
@@ -148,13 +148,13 @@
       "source": "./local",
       "sourceType": "local",
       "skillPath": ".agents/skills/seedance-prompt/SKILL.md",
-      "computedHash": "2e9567796403e4688dd4f01af77d9376923704204e6424673bc42389f546b1d4"
+      "computedHash": "24afa48cf160b57c8694178d1415ccbaae9fe0a0ece0c3ceab9ea7532666cbda"
     },
     "seedance-prompt-25-dialogue": {
       "source": "./local",
       "sourceType": "local",
       "skillPath": ".agents/skills/seedance-prompt-25-dialogue/SKILL.md",
-      "computedHash": "c33ce9f3605d70e400d24e795c849466bac650c6da60309c88cc7a988fa6d9ae"
+      "computedHash": "800c7033866f6a89ec9363cd6ea38fab6a0be40d789afb7f4e0352bced3fa2c0"
     },
     "seedance-shot-design": {
       "source": "./local",
@@ -252,7 +252,7 @@
       "source": "./local",
       "sourceType": "local",
       "skillPath": ".agents/skills/production-localize/SKILL.md",
-      "computedHash": "0f6b37fc7335b1ff8b16f0938a5d56caab29fb36c1c41d55e295ad3c4ff0edc2",
+      "computedHash": "bd4f853fa22ea10596fbb32c8bd12f85bd92cc8c78f5f1a6f3a8db630535ba4c",
       "sourceNotes": "Imported from byteplus-sa/seed-cinema-studio at a16752d0029409de2c0a32f3a21ce5382c011854. Use existing destination localization protocol, runtime and schema; no microdrama-localize dispatch."
     },
     "seed-audio-15-prompt": {
@@ -273,7 +273,7 @@
       "source": "./local",
       "sourceType": "local",
       "skillPath": ".agents/skills/seedance-lens-presets/SKILL.md",
-      "computedHash": "0f29c396e92d92ca994f28d8e98944ea2efb3d6d670c61f1f607f3b8f6750238",
+      "computedHash": "83bc283f68a3f1ac51f307effa0b02f4ae642d35c6230931a299b73cfba5f2c7",
       "sourceNotes": "Imported from byteplus-sa/seed-cinema-studio at a16752d0029409de2c0a32f3a21ce5382c011854. Unchanged complete prompt-only bundle."
     },
     "seedance-lighting-presets": {
@@ -294,7 +294,7 @@
       "source": "./local",
       "sourceType": "local",
       "skillPath": ".agents/skills/template-factory/SKILL.md",
-      "computedHash": "3556aac8e8c968383fe0b476215fe494b82bf6444066cea3e018677796691cc1",
+      "computedHash": "0cdc06010ac84b35869f7f10eb1adbac4a2424953c6144f252f9a4346cee01f9",
       "sourceNotes": "Imported from byteplus-sa/seed-cinema-studio at a16752d0029409de2c0a32f3a21ce5382c011854. Keep direct-video default and explicit storyboard mode; disclose unavailable Seed Genjutsu transformations rather than installing or recreating that specialist."
     }
   }

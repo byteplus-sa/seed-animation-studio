@@ -116,7 +116,7 @@ class CinemaCapabilityImportTests(unittest.TestCase):
         guide = (ROOT / ".agents/AGENTS.md").read_text()
         self.assertIn("outside automated sync allowlists", guide)
 
-    def test_unchanged_prompt_leaves_keep_all_source_bytes(self):
+    def test_prompt_imports_preserve_sources_and_scope_the_local_lens_adaptation(self):
         manifest = json.loads((ROOT / ".agents/catalog/migration.json").read_text())
         for name in (
             "seedance-lens-presets",
@@ -127,6 +127,15 @@ class CinemaCapabilityImportTests(unittest.TestCase):
                     continue
                 relative = path.relative_to(ROOT).as_posix()
                 with self.subTest(path=relative):
+                    if relative == ".agents/skills/seedance-lens-presets/SKILL.md":
+                        source = manifest["imported_files"][relative]
+                        self.assertEqual(
+                            source["source_sha256"],
+                            "0f29c396e92d92ca994f28d8e98944ea2efb3d6d670c61f1f607f3b8f6750238",
+                        )
+                        self.assertEqual(source["source_revision"], SOURCE_REVISION)
+                        self.assertNotIn("480p", path.read_text())
+                        continue
                     self.assertEqual(
                         hashlib.sha256(path.read_bytes()).hexdigest(),
                         manifest["imported_files"][relative]["source_sha256"],
