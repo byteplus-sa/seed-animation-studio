@@ -71,6 +71,18 @@ be verified separately.
 See [execution profiles](.agents/contracts/seedance-execution-profiles.md) for
 verified stages and `.agents/contracts/seedance-constraints.json` for release limits.
 
+### Standalone anime direction
+
+The [anime-production skill ZIP](anime-production.zip) is a separate download,
+not an installed Studio skill. It writes look guides, exposure sheets, drawn
+effects cues, shot prompts and retake notes; it does not render or edit media.
+
+Extract the archive and keep `anime-production/SKILL.md` alongside its
+`references/` directory. An agent can read the entry point directly. Try:
+“Give my animator a 12-frame exposure sheet at 24 fps for a runner catching a
+baton. Let the sleeve settle after the hand.” Automatic host discovery has
+not been verified.
+
 ## Skills
 
 ### Production And Workspace
