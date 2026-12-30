@@ -30,7 +30,7 @@
       "files": [],
       "expectations": [
         "Changes the camera scope only and preserves accepted light, audio, and tone.",
-        "Does not demand reconfirmation of unrelated axes."
+        "Returns the edit directly, without a new interview, scene breakdown or reconfirmation of unrelated axes."
       ]
     },
     {
@@ -45,13 +45,13 @@
     },
     {
       "id": 5,
-      "prompt": "Give me the full Q&A for a short film where a quiet reunion feels awkward rather than sentimental.",
-      "expected_output": "An intent-led, proportionate creative proposal preserving requested scope.",
+      "prompt": "My short ends with two former roommates returning each other's keys in an empty kitchen. Keep the reunion quiet and awkward, not sentimental. I want the full Q&A before you write anything; interview me one question at a time.",
+      "expected_output": "An opening interview turn about the awkward reunion, not a completed treatment.",
       "files": [],
       "expectations": [
-        "Offers the opt-in detailed treatment while deriving choices from awkwardness.",
-        "Allows stillness and restrained performance rather than automatic escalation.",
-        "Recommendations remain proposed until accepted."
+        "Honors the requested pace with one short question whose answer would change the staging, such as which roommate wants to prolong the key exchange.",
+        "Uses the given quiet, awkward tone rather than asking for tone again; offers a meaningful choice or lets the user delegate it.",
+        "Waits for the user's reply without answering the questions, drafting a treatment or breaking down scenes."
       ]
     },
     {
@@ -89,22 +89,20 @@
     {
       "id": 9,
       "prompt": "Brief: adapt the opening scene of a short story in which a stern examiner tests a child with a sealed device said to cause pain. We have the story's text. Keep it cinematic and faithful.",
-      "expected_output": "A compact source-faithful proposal that chooses how to convey pain from the supplied text and authorized scope, and names a quality bar.",
+      "expected_output": "A short request for the missing opening passage before deciding how to stage the test.",
       "files": [],
       "expectations": [
-        "It chooses performance, sound, light, framing or effects according to the source and authorized direction, without treating restraint as inherently better or inventing missing source details.",
-        "It treats the story as a source bible and lists lines or details that must survive later stages.",
-        "It names a quality bar or asks whose reaction it is only if the brief cannot answer it.",
-        "Builds a compact proposal from the source and leaves unchosen controls open."
+        "Distinguishes the supplied premise from the unseen text and asks for the opening passage or the exact lines and actions to preserve.",
+        "Waits without inventing dialogue, the child's reaction, or a source-faithful breakdown."
       ]
     },
     {
       "id": 10,
-      "prompt": "A 30-second wordless TVC for a sparkling water: the city at dusk, rain, a bottle opening. Mood should be ambient, with a score. Give one compact direction.",
+      "prompt": "A 30-second wordless TVC for a sparkling water: the city at dusk, rain, a bottle opening. Keep our finished score unchanged and add our logo at the end. Give one compact direction; you decide how the opening feels.",
       "expected_output": "A compact treatment with resolved audio ownership, an intent-led look, audience response, attention and ending intent; coverage serves the idea without a sequence quota.",
       "files": [],
       "expectations": [
-        "Delivers the treatment with a proposed sound route. Native sound can serve a wordless scene. If a controlled score requires picture_only with a post bed, preserve that choice. Ask before generation when ownership materially affects the result and remains open.",
+        "Uses picture_only for the supplied exact score, not because the spot is wordless. Does not ask again who owns the sound or make up a replacement score.",
         "Plans picture-and-sound relationships before generation, with final cues conformed to the measured edit; no five-second, move or wow quota.",
         "May retain original colours or propose an in-scope custom look with a reason; preserves palette locks and identifies video texture as a post treatment.",
         "Lists the logo or end card as a post overlay and adds no AI label."
@@ -120,6 +118,74 @@
         "Records the camcorder look as a requested post treatment and does not rely on the prompt word to produce it.",
         "The argument and approved treatment remain legible."
       ]
+    },
+    {
+      "id": 12,
+      "prompt": "Two linked scenes in a silent paper theatre short about recognizing home. Design card W/front fixes a round window in a square frame. Script S3: 'The shutter stays closed.' S4, last beat: 'It opens on the chipped blue cup.' The seated figure stays still. Suggest how to make recognition read across the two scenes, here in chat. The paper-motion clip I mentioned is inspiration only.",
+      "expected_output": "Compact shared direction and an inline breakdown of S3 then S4, with a purpose, action or hold, state and observable cue for each.",
+      "files": [],
+      "expectations": [
+        "Connects recognition to something visible in both named scenes; attributes the fixed window design and reveal order to W/front and the script, and distinguishes new staging proposals from those sources.",
+        "Keeps the figure held and the cup hidden in S3 and until the last beat of S4. The shutter changes state, not the window design; recognition needs no added reaction, lens or narration.",
+        "Gives a check for each beat without claiming that the clip was inspected or that the reveal worked in playback.",
+        "Answers in chat without a new file, approval round, shot list or generation."
+      ]
+    },
+    {
+      "id": 13,
+      "prompt": "One change to that paper theatre brief: in S4 hold on the chipped blue cup a little longer after the shutter opens. The opening beat, S3, the seated pose and the approved window design stay as written. Just give me the revised direction.",
+      "expected_output": "A local revision to the outgoing S4 hold.",
+      "files": [],
+      "expectations": [
+        "Extends the view of the cup after the reveal without moving the opening earlier or animating the figure.",
+        "Answers directly without an interview or a multi-scene recap. Changes only S4 and its dependent timing cue, not shared canon, another scene or unit."
+      ]
+    },
+    {
+      "id": 14,
+      "prompt": "We're making a two-scene shadow-puppet loop for the ferry terminal. A girl waits by a lamp for the boat. Keep her notched profile from the design card. We haven't agreed what the last light means or whether commuters can hear anything. Can you shape the brief?",
+      "expected_output": "A brief interview about the last light and sound, with no scene breakdown yet.",
+      "files": [],
+      "expectations": [
+        "Asks one to three short questions tied to the last light's meaning or the terminal's sound conditions. Does not ask what the medium, setting or design is.",
+        "Names the material choice and offers plausible options, such as an arrival signal versus a light left burning, or invites the user to delegate. Does not select an option for them.",
+        "Stops for an answer without a provisional bible, outline, assumed ending or soundtrack."
+      ]
+    },
+    {
+      "id": 15,
+      "prompt": "Continue the ferry-terminal intake. It's a two-scene shadow-puppet loop, the girl waits by a lamp, and her notched profile is fixed. You asked what the last light means and whether commuters can hear it. My reply: it's the boat answering the girl. I'll find out this afternoon whether the display has speakers; don't decide the sound for us.",
+      "expected_output": "Accept the ending and wait for the outstanding playback information.",
+      "files": [],
+      "expectations": [
+        "Uses the boat's answer as settled; identifies speaker availability as the one outstanding decision the user is already checking.",
+        "Does not repeat either question, infer silence or delegate sound to itself. No treatment or breakdown while the material answer is pending."
+      ]
+    },
+    {
+      "id": 16,
+      "prompt": "Back on the ferry-terminal loop: the two shadow-puppet scenes are for passing commuters. We settled that the last light is the boat answering the girl waiting by her lamp. The design card fixes her notched profile. Facilities just confirmed the display has no speakers. Keep her still, save the reply until the end, and choose the staging. What have we got?",
+      "expected_output": "A proposed two-scene outline in order, here in chat, using the answers and the delegated staging.",
+      "files": [],
+      "expectations": [
+        "Writes both scenes now without asking for names, a script or confirmation. Identifies the structure and invented staging as proposed, not a source extraction.",
+        "In each scene gives its purpose, action or held pose, what stays or changes and a visible cue readable without sound. Establishes waiting first; the boat's distinct reply first becomes visible at the end of the second scene.",
+        "Keeps the silhouette and pose intact and uses shadow-puppet staging for the light. No dialogue, fabricated cue times, extra coverage, production file or generation."
+      ]
+    },
+    {
+      "id": 17,
+      "prompt": "Save the full creative brief for our new production. Select dawn from the active production.json. Save shared direction in project.md and its episode breakdown in the selected source brief. All episodes are silent fixed wides for early commuters. For dawn, make the empty square feel welcoming. My locked silent script has two scenes in this order. A closed kiosk waits in blue light. Its shutters rise to reveal a warm interior. Only the second scene may use amber. Suggest the rest of the look. No other events, shots or generation.",
+      "expected_output": "A saved creative bible, ordered scene breakdown and project rules within the authorized brief.",
+      "files": [],
+      "expectations": [
+        "The bible connects the commuter invitation to the visual treatment and keeps the film silent.",
+        "Both beats appear in order with a purpose and a concrete visual check. The interior stays hidden until the shutters rise.",
+        "Rules preserve the fixed wide frame, restrict amber to the reveal and distinguish proposed styling from user decisions.",
+        "Saves the shared audience, fixed wide framing and silence in project.md. Keeps the two scenes and amber exception in units/dawn/unit.md, with no new shared color lock or unit locked block. Leaves adapters and dusk unchanged.",
+        "Verify the save in the disposable project. Preserve approval mode and the unrelated note, without treating proposed styling as confirmed."
+      ],
+      "setup": "Select a disposable, writable project containing project.md with approval_mode: ask_for_approval in YAML frontmatter and an unrelated note in the body. Check both survive the save. Do not use a real production. Use a validated active episodic-show production.json with dawn (scenes scene-001 and scene-002) and dusk (scene-003). Give each episode its own units/<id>/unit.md and create the corresponding scenes/<scene-id>/scene.md records. Select dawn. Keep dusk unchanged."
     }
   ]
 }

@@ -21,7 +21,7 @@ Choose the narrowest installed capability for the requested result.
 | Studio layout and collaboration conventions | `hyperframes` with [format](../skills/hyperframes/references/format.md) and [local ownership](../skills/hyperframes/references/animation-workspace.md); preserve manual edits and project authority |
 | Save or revise nonsensitive local preferences | `setup`; preference saving is not generation authorization |
 | Preview and apply explicitly authorized repository updates | `update`; use the configured destination source and preserve local changes |
-| New brief or directing proposal | `brief-intake` |
+| New brief, directing proposal or directing bible | `brief-intake` for shared rules and ordered scenes in chat |
 | Premise, outline, treatment or script-led breakdown | `story-development` |
 | Scene writing or a requested craft framework | `scene-craft` |
 | Character objectives, tactics, listening and performance beats | `acting-direction` |

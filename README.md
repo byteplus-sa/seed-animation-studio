@@ -93,7 +93,7 @@ verified stages and `.agents/contracts/seedance-constraints.json` for release li
 
 | Skill | Purpose |
 | --- | --- |
-| **brief-intake** | Shape intent-led briefs; hand off footage for native-first, capability-checked analysis while preserving confirmed decisions. |
+| **brief-intake** | Shape briefs and directing bibles for linked scenes; preserve source and design locks and hand off footage for native-first, capability-checked analysis. |
 | **story-development** | Prepare source-preserving premises, treatments, outlines and script-led scene lists without imposing a format formula. |
 | **scene-craft** | Apply the five-element dramatic engine when selected, preserving supplied scripts, alternative narrative structures and intended shot duration. |
 | **acting-direction** | Plan character intentions, listening and performance beats before shot design; prompt-only direction, with no generation or take approval. |

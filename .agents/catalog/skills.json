@@ -21,8 +21,8 @@
     },
     "brief-intake": {
       "kind": "leaf",
-      "description": "Shape intent-led production briefs and directing proposals while preserving confirmed choices and source material. Use for a new brief or scoped revision. Never generates media or invokes other skills.",
-      "readme_summary": "Shape intent-led briefs; hand off footage for native-first, capability-checked analysis while preserving confirmed decisions.",
+      "description": "Interview for material gaps in production briefs, then break down linked scenes. Use for new briefs, directing bibles and scoped revisions. Preserve supplied sources and confirmed choices. No generation.",
+      "readme_summary": "Shape briefs and directing bibles for linked scenes; preserve source and design locks and hand off footage for native-first, capability-checked analysis.",
       "dependencies": [],
       "source_revision": "workspace",
       "upstream_hash": null,
