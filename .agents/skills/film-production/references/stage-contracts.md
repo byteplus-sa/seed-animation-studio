@@ -79,11 +79,21 @@ not replace this checkpoint.
 Entry: user intent or an existing `project.md`, plus the selected unit brief
 when a validated manifest is present.
 
+Use [brief intake](../../brief-intake/SKILL.md) for the conversation. An
+unanswered material question calls for an interview turn, not a default in
+`project.md`. Reuse the answers. Once ready, a multi-scene brief includes
+its ordered scenes inline, even for an original with no scene names yet.
+That outline informs the later production breakdown; it neither completes
+that stage nor requires a separate file or approval.
+
 Required output: independent `approval_mode` and `review_mode`, audience, format, runtime, aspect ratio,
 delivery resolution, story objective, tone, creative constraints, stated use limits and unresolved questions recorded in `project.md`.
-Applicable confirmed directing choices from
-`brief-intake` persisted as a `locked` block in `project.md` frontmatter. The
-brief also records:
+Save the creative bible, ordered scene breakdown and project rules from
+a full multi-scene brief as prose. Only confirmed project-wide choices
+enter `project.md`'s `locked` block. Keep unit-specific direction and
+exceptions in the source brief selected by an active `production.json`,
+or scope them in `project.md` for a standalone project. Preserve shared
+locks. The brief also records:
 
 - the **audio intent**: native sound unchanged by default, or explicitly
   requested post layers, exact master, separate lip-sync audio or silence;

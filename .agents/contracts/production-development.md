@@ -39,6 +39,16 @@ documents identify their source hashes and status (`draft`, `proposed`,
 `confirmed` with actual evidence). These labels do not replace mode-valid
 production decisions. Estimated scene durations never become subtitle timing.
 
+When a directing bible informs a requested scene list, keep the script or
+outline in charge of event order. In the existing scene entry, cite only the
+applicable brief rule or source passage and say how the audience can see or
+hear it. A scene's purpose may be to sustain a state: identical incoming and
+outgoing poses are valid. A design invariant comes from canon; the prop face
+on view and the beat it first becomes visible belong to the selected scene.
+On a local revision, change only the dependent cue and its check, not shared
+design or sibling scenes. This is scene prose, not a second bible or a new
+required field.
+
 Example source inventory:
 
 ```json

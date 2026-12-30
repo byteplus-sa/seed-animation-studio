@@ -1,4 +1,4 @@
 interface:
   display_name: "Brief Intake"
-  short_description: "Shape intent-led briefs; hand off brand-ad footage for visual analysis"
-  default_prompt: "Use $brief-intake to handle this brief intake task."
+  short_description: "Clarify the brief and break down linked scenes"
+  default_prompt: "Use $brief-intake to shape this brief. Ask about material gaps and wait for my answers. Once ready, break down the scenes in order here. For a clear single edit, change only what I asked for."
